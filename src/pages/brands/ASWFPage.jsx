@@ -169,13 +169,13 @@ const ASWFPage = () => {
             <p className="text-slate-700 text-lg leading-relaxed max-w-4xl mb-8">
               Every ASWF film we install and supply, with shade, thickness and measured performance. Spec sheets available on request.
             </p>
-            <div className="overflow-x-auto">
-              <table className="w-full text-sm border-collapse bg-white rounded-lg overflow-hidden">
+            <div className="overflow-x-auto max-w-full border border-slate-200 rounded-lg">
+              <table className="w-full min-w-[1100px] text-sm border-collapse bg-white">
                 <thead>
                   <tr className="bg-slate-900 text-white text-left">
-                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Series</th>
-                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Film</th>
-                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">VLT %</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider whitespace-nowrap">Series</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider whitespace-nowrap sticky left-0 z-10 bg-slate-900">Film</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Shade</th>
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Thickness</th>
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Measured VLT %</th>
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">TSER %</th>
@@ -190,8 +190,8 @@ const ASWFPage = () => {
                     const series = aswfSeries.find((x) => x.id === p.series);
                     return (
                       <tr key={p.series + '-' + p.name + '-' + p.shade + '-' + p.mil + '-' + i} className={i % 2 === 0 ? 'bg-white' : 'bg-slate-50'}>
-                        <td className="px-4 py-3 text-slate-500 font-semibold">{series.name}</td>
-                        <td className="px-4 py-3 font-bold text-slate-900">{p.name}</td>
+                        <td className="px-4 py-3 text-slate-500 font-semibold whitespace-nowrap">{series.name}</td>
+                        <td className={'px-4 py-3 font-bold text-slate-900 whitespace-nowrap sticky left-0 z-10 ' + (i % 2 === 0 ? 'bg-white' : 'bg-slate-50')}>{p.name}</td>
                         <td className="px-4 py-3 text-slate-700">{p.shade ?? '—'}</td>
                         <td className="px-4 py-3 text-slate-700">{p.mil} mil</td>
                         {p.perf ? (
@@ -203,7 +203,7 @@ const ASWFPage = () => {
                             <td className="px-4 py-3 text-slate-700">{p.perf.ext}</td>
                           </>
                         ) : (
-                          <td colSpan={5} className="px-4 py-3 text-slate-500 italic">Spec sheet on request</td>
+                          <td colSpan={5} className="px-4 py-3 text-slate-500 italic">{p.perfText || 'Spec sheet on request'}</td>
                         )}
                         <td className="px-4 py-3 text-slate-700">{p.note || '—'}</td>
                       </tr>

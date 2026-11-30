@@ -18,8 +18,8 @@ export const aswfSeries = [
 export const aswfNfrcUrl = 'https://aswf.com/nfrc-certified/';
 
 export const aswfProducts = [
-  { series: 'exclusive', name: 'Aurora', shade: 40, mil: '1.5', note: 'Premium IR-blocking', perf: { vlt: '47', tser: '62', glare: '47', shgc: '0.38', ext: '14' } },
-  { series: 'exclusive', name: 'Aurora', shade: 70, mil: '1.5', note: 'Premium IR-blocking', perf: { vlt: '70', tser: '50', glare: '25', shgc: '0.51', ext: '8' } },
+  { series: 'exclusive', name: 'Aurora', shade: 40, mil: '1.5', note: 'Premium IR-blocking; IR rejection 94%', perf: { vlt: '47', tser: '62', glare: '47', shgc: '0.38', ext: '14' } },
+  { series: 'exclusive', name: 'Aurora', shade: 70, mil: '1.5', note: 'Premium IR-blocking; IR rejection 91%', perf: { vlt: '70', tser: '50', glare: '25', shgc: '0.51', ext: '8' } },
   { series: 'exclusive', name: 'Twilight', shade: 10, mil: '2.0', note: 'Non-reflective, low absorption', perf: { vlt: '10', tser: '72', glare: '89', shgc: '0.28', ext: '10' } },
   { series: 'exclusive', name: 'Twilight', shade: 20, mil: '2.0', note: 'Non-reflective, low absorption', perf: { vlt: '20', tser: '64', glare: '78', shgc: '0.36', ext: '9' } },
   { series: 'exclusive', name: 'Twilight', shade: 25, mil: '2.0', note: 'Non-reflective, low absorption', perf: null },
@@ -79,6 +79,7 @@ export const aswfProducts = [
     mil: '4',
     note: 'Exterior turf-burn film',
     perf: null,
+    perfText: '70% VLT - see Reflect Guard section above',
     specs: [
       '70% visible light transmission',
       '4 mil',

@@ -660,10 +660,10 @@ export const brands = [
       tech: "Exclusive, dual reflective, solar, design, safety, anti-graffiti and exterior turf-burn films"
     },
     arizonaNote: "Reflect Guard is an exterior film for turf burn caused by reflected sunlight; it is safe on the exterior of Low-E and laminated glass. Spec sheets available on request.",
-    bestFor: ["Turf-burn protection", "Clear safety film 4–24 mil", "Anti-graffiti", "Design and privacy films", "Supply-only and drop-ship orders"],
+    bestFor: ["Turf-burn protection", "Crystal Guard safety film 4–24 mil", "Anti-graffiti", "Design and privacy films", "Supply-only and drop-ship orders"],
     highlights: [
       "Made in the USA — manufactured in Las Vegas, NV",
-      "Clear safety film, 4–24 mil",
+      "Crystal Guard safety film, 4–24 mil",
       "Reflect Guard exterior turf-burn film",
       "Supply-only and drop-ship orders available"
     ],
@@ -672,7 +672,7 @@ export const brands = [
       { name: "ASWF Dual Reflective Series", description: "Illusion (one-way mirror), Daydream (residential) and Sky (commercial)." },
       { name: "ASWF Solar Series", description: "Legacy, Nature, Horizon, Moonlight, Reflection and Firewall." },
       { name: "ASWF Design Series", description: "UV Clear, White Frost, White Out and Black Out." },
-      { name: "ASWF Safety and Solar Safety", description: "Clear safety film from 4 to 24 mil. 8 and 12 mil: ANSI Z97. 16 mil: UL 972. 21 and 24 mil: ASTM F3561 Level 2. Plus solar safety films." },
+      { name: "ASWF Safety and Solar Safety", description: "Crystal Guard clear safety film from 4 to 24 mil. 8 and 12 mil: ANSI Z97. 16 mil: UL 972. 21 and 24 mil: ASTM F3561 Level 2. Plus solar safety films." },
       { name: "ASWF Anti-Graffiti", description: "Clear exterior anti-graffiti film in 4, 6 and 7 mil." },
       { name: "ASWF Reflect Guard", description: "Exterior turf-burn film. 4 mil, 70% visible light transmission, 40% absorption, low interior and exterior reflectivity." }
     ],

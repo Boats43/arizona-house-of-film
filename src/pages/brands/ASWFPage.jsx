@@ -45,8 +45,8 @@ const ASWFPage = () => {
       answer: 'Not without consequences. Any interior film added later voids the Reflect Guard warranty. If you also want interior heat or privacy film, tell us up front so we can plan the glass as a whole.',
     },
     {
-      question: 'Which safety standards apply to ASWF clear safety film?',
-      answer: 'ASWF clear safety film comes in 4, 7, 8, 12, 16, 18, 21 and 24 mil. The 8 and 12 mil films are listed to ANSI Z97, the 16 mil to UL 972, and the 21 and 24 mil to ASTM F3561 Level 2.',
+      question: 'Which safety standards apply to ASWF Crystal Guard safety film?',
+      answer: 'ASWF Crystal Guard safety film comes in 4, 7, 8, 12, 16, 18, 21 and 24 mil. The 8 and 12 mil films are listed to ANSI Z97, the 16 mil to UL 972, and the 21 and 24 mil to ASTM F3561 Level 2.',
     },
   ];
 
@@ -174,7 +174,7 @@ const ASWFPage = () => {
                   <tr className="bg-slate-900 text-white text-left">
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Series</th>
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Film</th>
-                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Shades</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">VLT %</th>
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Thickness</th>
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Notes</th>
                   </tr>

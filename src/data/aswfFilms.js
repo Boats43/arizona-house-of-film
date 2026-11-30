@@ -39,14 +39,14 @@ export const aswfProducts = [
   { series: 'design', name: 'Black Out', note: '', shades: [], mil: '2.0' },
 
   // SAFETY (CLEAR)
-  { series: 'safety', name: 'Clear Safety Film', note: '', shades: [], mil: '4' },
-  { series: 'safety', name: 'Clear Safety Film', note: '', shades: [], mil: '7' },
-  { series: 'safety', name: 'Clear Safety Film', note: 'ANSI Z97', shades: [], mil: '8' },
-  { series: 'safety', name: 'Clear Safety Film', note: 'ANSI Z97', shades: [], mil: '12' },
-  { series: 'safety', name: 'Clear Safety Film', note: 'UL 972', shades: [], mil: '16' },
-  { series: 'safety', name: 'Clear Safety Film', note: '', shades: [], mil: '18' },
-  { series: 'safety', name: 'Clear Safety Film', note: 'ASTM F3561 Level 2', shades: [], mil: '21' },
-  { series: 'safety', name: 'Clear Safety Film', note: 'ASTM F3561 Level 2', shades: [], mil: '24' },
+  { series: 'safety', name: 'Crystal Guard Safety Film', note: '', shades: [], mil: '4' },
+  { series: 'safety', name: 'Crystal Guard Safety Film', note: '', shades: [], mil: '7' },
+  { series: 'safety', name: 'Crystal Guard Safety Film', note: 'ANSI Z97', shades: [], mil: '8' },
+  { series: 'safety', name: 'Crystal Guard Safety Film', note: 'ANSI Z97', shades: [], mil: '12' },
+  { series: 'safety', name: 'Crystal Guard Safety Film', note: 'UL 972', shades: [], mil: '16' },
+  { series: 'safety', name: 'Crystal Guard Safety Film', note: '', shades: [], mil: '18' },
+  { series: 'safety', name: 'Crystal Guard Safety Film', note: 'ASTM F3561 Level 2', shades: [], mil: '21' },
+  { series: 'safety', name: 'Crystal Guard Safety Film', note: 'ASTM F3561 Level 2', shades: [], mil: '24' },
 
   // SOLAR SAFETY
   { series: 'solar-safety', name: 'Solar Safety Silver', note: '', shades: [20], mil: '4' },

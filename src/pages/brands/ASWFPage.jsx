@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import BreadcrumbSchema from '@/components/SEO/BreadcrumbSchema.jsx';
 import EstimatorCTA from '../../components/EstimatorCTA';
 import { Button } from '@/components/ui/button';
-import { aswfSeries, aswfProducts } from '@/data/aswfFilms';
+import { aswfSeries, aswfProducts, aswfNfrcUrl } from '@/data/aswfFilms';
 
 const ASWFPage = () => {
   const pageTitle = 'ASWF Window Film Arizona | American Standard Window Films | ROC #314088';
@@ -68,6 +68,7 @@ const ASWFPage = () => {
     '5 years residential and commercial: Moonlight and Design series.',
     'Anti-Graffiti: 4-year limited (product and labor years 1-2, product only years 3-4).',
     'Reflect Guard: 3-year limited.',
+    'Exterior versions of Crystal Guard, Nature, Legacy and Reflection: 3 years.',
     'Thermal shock fracture and seal failure coverage is available on qualifying films and glass; limits and deductibles apply.',
   ];
 
@@ -166,7 +167,7 @@ const ASWFPage = () => {
               ASWF Product Lines
             </h2>
             <p className="text-slate-700 text-lg leading-relaxed max-w-4xl mb-8">
-              Every ASWF film we install and supply, with available shades and thickness. Spec sheets available on request.
+              Every ASWF film we install and supply, with shade, thickness and measured performance. Spec sheets available on request.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse bg-white rounded-lg overflow-hidden">
@@ -176,6 +177,11 @@ const ASWFPage = () => {
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Film</th>
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">VLT %</th>
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Thickness</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Measured VLT %</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">TSER %</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Glare Reduction %</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">SHGC</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Exterior Reflectance %</th>
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Notes</th>
                   </tr>
                 </thead>
@@ -183,11 +189,22 @@ const ASWFPage = () => {
                   {aswfProducts.map((p, i) => {
                     const series = aswfSeries.find((x) => x.id === p.series);
                     return (
-                      <tr key={p.series + '-' + p.name + '-' + p.mil + '-' + i} className={i % 2 === 0 ? 'bg-white' : 'bg-slate-50'}>
+                      <tr key={p.series + '-' + p.name + '-' + p.shade + '-' + p.mil + '-' + i} className={i % 2 === 0 ? 'bg-white' : 'bg-slate-50'}>
                         <td className="px-4 py-3 text-slate-500 font-semibold">{series.name}</td>
                         <td className="px-4 py-3 font-bold text-slate-900">{p.name}</td>
-                        <td className="px-4 py-3 text-slate-700">{p.shades.length > 0 ? p.shades.join(', ') : '—'}</td>
+                        <td className="px-4 py-3 text-slate-700">{p.shade ?? '—'}</td>
                         <td className="px-4 py-3 text-slate-700">{p.mil} mil</td>
+                        {p.perf ? (
+                          <>
+                            <td className="px-4 py-3 text-slate-700">{p.perf.vlt}</td>
+                            <td className="px-4 py-3 text-slate-700">{p.perf.tser}</td>
+                            <td className="px-4 py-3 text-slate-700">{p.perf.glare}</td>
+                            <td className="px-4 py-3 text-slate-700">{p.perf.shgc}</td>
+                            <td className="px-4 py-3 text-slate-700">{p.perf.ext}</td>
+                          </>
+                        ) : (
+                          <td colSpan={5} className="px-4 py-3 text-slate-500 italic">Spec sheet on request</td>
+                        )}
                         <td className="px-4 py-3 text-slate-700">{p.note || '—'}</td>
                       </tr>
                     );
@@ -195,6 +212,8 @@ const ASWFPage = () => {
                 </tbody>
               </table>
             </div>
+            <p className="text-slate-600 text-sm mt-4">Performance data from ASWF, measured on 1/4-inch clear glass, for comparison purposes.</p>
+            <p className="text-sm mt-2"><a href={aswfNfrcUrl} target="_blank" rel="noopener noreferrer" className="text-green-700 font-bold underline">ASWF NFRC certified films</a></p>
           </div>
         </section>
 

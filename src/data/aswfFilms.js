@@ -1,6 +1,8 @@
-// ASWF — American Standard Window Films. Manufactured in Las Vegas, NV (made in the USA).
-// Source: ASWF Flat Glass Price List, April 2026. Specs only — no prices on the site.
-// shades = available shade numbers; mil = film thickness.
+// ASWF - American Standard Window Films. Manufactured in Las Vegas, NV (made in the USA).
+// Sources: ASWF Flat Glass Price List (April 2026); performance data from ASWF, measured on
+// 1/4-inch clear glass, for comparison purposes. No prices on the site.
+// shade = listed shade number (VLT %); mil = film thickness; perf = measured values (null = spec sheet on request).
+// perf fields: vlt (measured VLT %), tser (%), glare (glare reduction %), shgc, ext (exterior visible reflectance %).
 
 export const aswfSeries = [
   { id: 'exclusive', name: 'Exclusive Series' },
@@ -13,61 +15,70 @@ export const aswfSeries = [
   { id: 'specialty', name: 'Reflect Guard' },
 ];
 
+export const aswfNfrcUrl = 'https://aswf.com/nfrc-certified/';
+
 export const aswfProducts = [
-  // EXCLUSIVE SERIES
-  { series: 'exclusive', name: 'Aurora', note: 'Premium IR-blocking', shades: [40, 70], mil: '1.5' },
-  { series: 'exclusive', name: 'Twilight', note: 'Non-reflective, low absorption', shades: [10, 20, 25], mil: '2.0' },
-  { series: 'exclusive', name: 'Twilight Gray', note: '', shades: [5], mil: '2.0' },
-
-  // DUAL REFLECTIVE SERIES
-  { series: 'dual-reflective', name: 'Illusion', note: 'One-way mirror', shades: [7], mil: '2.0' },
-  { series: 'dual-reflective', name: 'Daydream', note: 'Residential', shades: [5, 15, 25, 35], mil: '1.5' },
-  { series: 'dual-reflective', name: 'Sky', note: 'Commercial', shades: [10, 20, 30, 40], mil: '1.5' },
-
-  // SOLAR SERIES
-  { series: 'solar', name: 'Legacy', note: 'Titanium nitride sputtered', shades: [40, 50, 70], mil: '1.5' },
-  { series: 'solar', name: 'Nature', note: 'Neutral sputtered', shades: [10, 20, 30, 40, 50], mil: '1.5' },
-  { series: 'solar', name: 'Horizon', note: 'Bronze sputtered', shades: [20, 35], mil: '1.5' },
-  { series: 'solar', name: 'Moonlight', note: 'Non-reflective privacy', shades: [5, 10, 25], mil: '1.5' },
-  { series: 'solar', name: 'Reflection', note: 'Silver, reflective both sides', shades: [25, 35, 50], mil: '1.5' },
-  { series: 'solar', name: 'Firewall', note: 'Nano-ceramic IR blocking', shades: [70], mil: '1.5' },
-
-  // DESIGN SERIES
-  { series: 'design', name: 'UV Clear', note: '', shades: [], mil: '1.5' },
-  { series: 'design', name: 'White Frost', note: '', shades: [], mil: '2.0' },
-  { series: 'design', name: 'White Out', note: '', shades: [], mil: '2.0' },
-  { series: 'design', name: 'Black Out', note: '', shades: [], mil: '2.0' },
-
-  // SAFETY (CLEAR)
-  { series: 'safety', name: 'Crystal Guard Safety Film', note: '', shades: [], mil: '4' },
-  { series: 'safety', name: 'Crystal Guard Safety Film', note: '', shades: [], mil: '7' },
-  { series: 'safety', name: 'Crystal Guard Safety Film', note: 'ANSI Z97', shades: [], mil: '8' },
-  { series: 'safety', name: 'Crystal Guard Safety Film', note: 'ANSI Z97', shades: [], mil: '12' },
-  { series: 'safety', name: 'Crystal Guard Safety Film', note: 'UL 972', shades: [], mil: '16' },
-  { series: 'safety', name: 'Crystal Guard Safety Film', note: '', shades: [], mil: '18' },
-  { series: 'safety', name: 'Crystal Guard Safety Film', note: 'ASTM F3561 Level 2', shades: [], mil: '21' },
-  { series: 'safety', name: 'Crystal Guard Safety Film', note: 'ASTM F3561 Level 2', shades: [], mil: '24' },
-
-  // SOLAR SAFETY
-  { series: 'solar-safety', name: 'Solar Safety Silver', note: '', shades: [20], mil: '4' },
-  { series: 'solar-safety', name: 'Solar Safety Silver', note: '', shades: [20], mil: '8' },
-  { series: 'solar-safety', name: 'Solar Safety Nature', note: '', shades: [20, 40], mil: '4' },
-  { series: 'solar-safety', name: 'Solar Safety Nature', note: '', shades: [20, 40], mil: '8' },
-  { series: 'solar-safety', name: 'Solar Safety Daydream', note: '', shades: [25], mil: '9' },
-  { series: 'solar-safety', name: 'Solar Safety Legacy', note: '', shades: [50], mil: '10' },
-
-  // ANTI-GRAFFITI (CLEAR, EXTERIOR)
-  { series: 'anti-graffiti', name: 'Anti-Graffiti Film', note: 'Clear, exterior', shades: [], mil: '4' },
-  { series: 'anti-graffiti', name: 'Anti-Graffiti Film', note: 'Clear, exterior', shades: [], mil: '6' },
-  { series: 'anti-graffiti', name: 'Anti-Graffiti Film', note: 'Clear, exterior', shades: [], mil: '7' },
-
-  // REFLECT GUARD
+  { series: 'exclusive', name: 'Aurora', shade: 40, mil: '1.5', note: 'Premium IR-blocking', perf: { vlt: '47', tser: '62', glare: '47', shgc: '0.38', ext: '14' } },
+  { series: 'exclusive', name: 'Aurora', shade: 70, mil: '1.5', note: 'Premium IR-blocking', perf: { vlt: '70', tser: '50', glare: '25', shgc: '0.51', ext: '8' } },
+  { series: 'exclusive', name: 'Twilight', shade: 10, mil: '2.0', note: 'Non-reflective, low absorption', perf: { vlt: '10', tser: '72', glare: '89', shgc: '0.28', ext: '10' } },
+  { series: 'exclusive', name: 'Twilight', shade: 20, mil: '2.0', note: 'Non-reflective, low absorption', perf: { vlt: '20', tser: '64', glare: '78', shgc: '0.36', ext: '9' } },
+  { series: 'exclusive', name: 'Twilight', shade: 25, mil: '2.0', note: 'Non-reflective, low absorption', perf: null },
+  { series: 'exclusive', name: 'Twilight Gray', shade: 5, mil: '2.0', note: '', perf: null },
+  { series: 'dual-reflective', name: 'Illusion', shade: 7, mil: '2.0', note: 'One-way mirror', perf: { vlt: '7', tser: '85', glare: '92', shgc: '0.15', ext: '54' } },
+  { series: 'dual-reflective', name: 'Daydream', shade: 5, mil: '1.5', note: 'Residential', perf: { vlt: '6', tser: '80', glare: '92', shgc: '0.20', ext: '50' } },
+  { series: 'dual-reflective', name: 'Daydream', shade: 15, mil: '1.5', note: 'Residential', perf: { vlt: '17', tser: '71', glare: '81', shgc: '0.29', ext: '37' } },
+  { series: 'dual-reflective', name: 'Daydream', shade: 25, mil: '1.5', note: 'Residential', perf: { vlt: '28', tser: '64', glare: '68', shgc: '0.36', ext: '31' } },
+  { series: 'dual-reflective', name: 'Daydream', shade: 35, mil: '1.5', note: 'Residential', perf: { vlt: '38', tser: '52', glare: '57', shgc: '0.48', ext: '18' } },
+  { series: 'dual-reflective', name: 'Sky', shade: 10, mil: '1.5', note: 'Commercial', perf: { vlt: '8', tser: '83', glare: '91', shgc: '0.17', ext: '54' } },
+  { series: 'dual-reflective', name: 'Sky', shade: 20, mil: '1.5', note: 'Commercial', perf: { vlt: '23', tser: '70', glare: '74', shgc: '0.30', ext: '33' } },
+  { series: 'dual-reflective', name: 'Sky', shade: 30, mil: '1.5', note: 'Commercial', perf: { vlt: '30', tser: '65', glare: '66', shgc: '0.35', ext: '34' } },
+  { series: 'dual-reflective', name: 'Sky', shade: 40, mil: '1.5', note: 'Commercial', perf: { vlt: '37', tser: '55', glare: '52', shgc: '0.45', ext: '28' } },
+  { series: 'solar', name: 'Legacy', shade: 40, mil: '1.5', note: 'Titanium nitride sputtered; Also available in exterior', perf: { vlt: '45', tser: '56', glare: '52', shgc: '0.44', ext: '13' } },
+  { series: 'solar', name: 'Legacy', shade: 50, mil: '1.5', note: 'Titanium nitride sputtered', perf: { vlt: '51', tser: '49', glare: '43', shgc: '0.51', ext: '12' } },
+  { series: 'solar', name: 'Legacy', shade: 70, mil: '1.5', note: 'Titanium nitride sputtered', perf: { vlt: '66', tser: '38', glare: '28', shgc: '0.62', ext: '8' } },
+  { series: 'solar', name: 'Nature', shade: 10, mil: '1.5', note: 'Neutral sputtered', perf: { vlt: '9', tser: '75', glare: '89', shgc: '0.25', ext: '43' } },
+  { series: 'solar', name: 'Nature', shade: 20, mil: '1.5', note: 'Neutral sputtered; Also available in exterior', perf: { vlt: '24', tser: '65', glare: '73', shgc: '0.35', ext: '28' } },
+  { series: 'solar', name: 'Nature', shade: 30, mil: '1.5', note: 'Neutral sputtered; Also available in exterior', perf: { vlt: '30', tser: '61', glare: '65', shgc: '0.39', ext: '25' } },
+  { series: 'solar', name: 'Nature', shade: 40, mil: '1.5', note: 'Neutral sputtered', perf: { vlt: '43', tser: '50', glare: '51', shgc: '0.50', ext: '17' } },
+  { series: 'solar', name: 'Nature', shade: 50, mil: '1.5', note: 'Neutral sputtered', perf: { vlt: '49', tser: '40', glare: '46', shgc: '0.60', ext: '14' } },
+  { series: 'solar', name: 'Horizon', shade: 20, mil: '1.5', note: 'Bronze sputtered', perf: { vlt: '18', tser: '80', glare: '80', shgc: '0.20', ext: '35' } },
+  { series: 'solar', name: 'Horizon', shade: 35, mil: '1.5', note: 'Bronze sputtered', perf: { vlt: '33', tser: '66', glare: '63', shgc: '0.34', ext: '23' } },
+  { series: 'solar', name: 'Moonlight', shade: 5, mil: '1.5', note: 'Non-reflective privacy', perf: { vlt: '6', tser: '70', glare: '93', shgc: '0.30', ext: '13' } },
+  { series: 'solar', name: 'Moonlight', shade: 10, mil: '1.5', note: 'Non-reflective privacy', perf: { vlt: '10', tser: '64', glare: '89', shgc: '0.36', ext: '12' } },
+  { series: 'solar', name: 'Moonlight', shade: 25, mil: '1.5', note: 'Non-reflective privacy', perf: { vlt: '24', tser: '60', glare: '73', shgc: '0.40', ext: '12' } },
+  { series: 'solar', name: 'Reflection', shade: 25, mil: '1.5', note: 'Silver, reflective both sides', perf: null },
+  { series: 'solar', name: 'Reflection', shade: 35, mil: '1.5', note: 'Silver, reflective both sides; Also available in exterior', perf: { vlt: '33', tser: '65', glare: '63', shgc: '0.35', ext: '42' } },
+  { series: 'solar', name: 'Reflection', shade: 50, mil: '1.5', note: 'Silver, reflective both sides', perf: { vlt: '48', tser: '55', glare: '47', shgc: '0.45', ext: '28' } },
+  { series: 'solar', name: 'Firewall', shade: 70, mil: '1.5', note: 'Nano-ceramic IR blocking', perf: { vlt: '69', tser: '43', glare: '24', shgc: '0.56', ext: '8' } },
+  { series: 'design', name: 'UV Clear', shade: null, mil: '1.5', note: '', perf: { vlt: '89', tser: '16', glare: '1', shgc: '0.84', ext: '9' } },
+  { series: 'design', name: 'White Frost', shade: null, mil: '2.0', note: '', perf: { vlt: '75', tser: '27', glare: '17', shgc: '0.73', ext: '22' } },
+  { series: 'design', name: 'White Out', shade: null, mil: '2.0', note: '', perf: null },
+  { series: 'design', name: 'Black Out', shade: null, mil: '2.0', note: '', perf: null },
+  { series: 'safety', name: 'Crystal Guard Safety Film', shade: null, mil: '4', note: '', perf: { vlt: '89', tser: '16', glare: '1', shgc: '0.84', ext: '10' } },
+  { series: 'safety', name: 'Crystal Guard Safety Film', shade: null, mil: '7', note: 'Also available in exterior', perf: { vlt: '88', tser: '18', glare: '2', shgc: '0.82', ext: '10' } },
+  { series: 'safety', name: 'Crystal Guard Safety Film', shade: null, mil: '8', note: 'ANSI Z97; Also available in exterior', perf: { vlt: '87', tser: '18', glare: '1', shgc: '0.82', ext: '8' } },
+  { series: 'safety', name: 'Crystal Guard Safety Film', shade: null, mil: '12', note: 'ANSI Z97; Also available in exterior', perf: { vlt: '87', tser: '19', glare: '1', shgc: '0.81', ext: '8' } },
+  { series: 'safety', name: 'Crystal Guard Safety Film', shade: null, mil: '16', note: 'UL 972', perf: { vlt: '87', tser: '19', glare: '1', shgc: '0.81', ext: '8' } },
+  { series: 'safety', name: 'Crystal Guard Safety Film', shade: null, mil: '18', note: '', perf: { vlt: '87', tser: '19', glare: '1', shgc: '0.81', ext: '8' } },
+  { series: 'safety', name: 'Crystal Guard Safety Film', shade: null, mil: '21', note: 'ASTM F3561 Level 2', perf: { vlt: '87', tser: '19', glare: '1', shgc: '0.81', ext: '8' } },
+  { series: 'safety', name: 'Crystal Guard Safety Film', shade: null, mil: '24', note: 'ASTM F3561 Level 2', perf: { vlt: '87', tser: '19', glare: '1', shgc: '0.81', ext: '8' } },
+  { series: 'solar-safety', name: 'Solar Safety Silver', shade: 20, mil: '4', note: '', perf: null },
+  { series: 'solar-safety', name: 'Solar Safety Silver', shade: 20, mil: '8', note: '', perf: null },
+  { series: 'solar-safety', name: 'Solar Safety Nature', shade: '20, 40', mil: '4', note: '', perf: null },
+  { series: 'solar-safety', name: 'Solar Safety Nature', shade: 20, mil: '8', note: '', perf: { vlt: '24', tser: '62', glare: '73', shgc: '0.38', ext: '28' } },
+  { series: 'solar-safety', name: 'Solar Safety Nature', shade: 40, mil: '8', note: '', perf: { vlt: '43', tser: '50', glare: '51', shgc: '0.50', ext: '17' } },
+  { series: 'solar-safety', name: 'Solar Safety Daydream', shade: 25, mil: '9', note: '', perf: { vlt: '28', tser: '64', glare: '68', shgc: '0.36', ext: '31' } },
+  { series: 'solar-safety', name: 'Solar Safety Legacy', shade: 50, mil: '10', note: '', perf: null },
+  { series: 'anti-graffiti', name: 'Anti-Graffiti Film', shade: null, mil: '4', note: 'Clear, exterior', perf: { vlt: '89', tser: '16', glare: '1', shgc: '0.84', ext: '10' } },
+  { series: 'anti-graffiti', name: 'Anti-Graffiti Film', shade: null, mil: '6', note: 'Clear, exterior', perf: { vlt: '89', tser: '17', glare: '1', shgc: '0.83', ext: '10' } },
+  { series: 'anti-graffiti', name: 'Anti-Graffiti Film', shade: null, mil: '7', note: 'Clear, exterior', perf: { vlt: '88', tser: '18', glare: '2', shgc: '0.82', ext: '10' } },
   {
     series: 'specialty',
     name: 'Reflect Guard',
-    note: 'Exterior turf-burn film',
-    shades: [70],
+    shade: 70,
     mil: '4',
+    note: 'Exterior turf-burn film',
+    perf: null,
     specs: [
       '70% visible light transmission',
       '4 mil',

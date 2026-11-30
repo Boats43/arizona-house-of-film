@@ -656,24 +656,25 @@ export const brands = [
     description: "ASWF (American Standard Window Films) manufactures architectural, solar, safety, anti-graffiti and design window films in Las Vegas, Nevada, plus Reflect Guard, an exterior turf-burn film. Arizona House of Film installs and supplies ASWF films across Arizona; supply-only and drop-ship orders are available.",
     relatedFilms: ["safety", "anti-graffiti", "decorative"],
     specs: {
-      warranty: "Reflect Guard: 3-year warranty",
-      tech: "Architectural, solar, safety, anti-graffiti and design films"
+      warranty: "Varies by series — see the ASWF warranty section",
+      tech: "Exclusive, dual reflective, solar, design, safety, anti-graffiti and exterior turf-burn films"
     },
     arizonaNote: "Reflect Guard is an exterior film for turf burn caused by reflected sunlight; it is safe on the exterior of Low-E and laminated glass. Spec sheets available on request.",
-    bestFor: ["Turf-burn protection", "Safety film 4–24 mil", "Anti-graffiti", "Design and privacy films", "Supply-only and drop-ship orders"],
+    bestFor: ["Turf-burn protection", "Clear safety film 4–24 mil", "Anti-graffiti", "Design and privacy films", "Supply-only and drop-ship orders"],
     highlights: [
       "Made in the USA — manufactured in Las Vegas, NV",
-      "Crystal Guard safety film, 4–24 mil",
+      "Clear safety film, 4–24 mil",
       "Reflect Guard exterior turf-burn film",
       "Supply-only and drop-ship orders available"
     ],
     filmSeries: [
-      { name: "ASWF Premium Architectural", description: "Exclusive, Aurora and Twilight." },
-      { name: "ASWF Solar", description: "Legacy, Nature, Daydream, Sky, Illusion, Moonlight, Reflection, Horizon and Firewall." },
-      { name: "ASWF Crystal Guard / Solar Safety", description: "Safety film from 4 to 24 mil. 8 and 12 mil: ANSI Z97. 16 mil: UL 972. 21 and 24 mil: ASTM F3561 Level 2." },
-      { name: "ASWF Anti-Graffiti", description: "Anti-graffiti series. Spec sheet available on request." },
-      { name: "ASWF Design", description: "White Frost, White Out, Black Out, UV Clear, Removable White Frost and Removable Black Out." },
-      { name: "ASWF Reflect Guard", description: "Exterior turf-burn film. 70% visible light transmission, 40% absorption, low interior and exterior reflectivity, 3-year warranty." }
+      { name: "ASWF Exclusive Series", description: "Aurora (premium IR-blocking), Twilight and Twilight Gray." },
+      { name: "ASWF Dual Reflective Series", description: "Illusion (one-way mirror), Daydream (residential) and Sky (commercial)." },
+      { name: "ASWF Solar Series", description: "Legacy, Nature, Horizon, Moonlight, Reflection and Firewall." },
+      { name: "ASWF Design Series", description: "UV Clear, White Frost, White Out and Black Out." },
+      { name: "ASWF Safety and Solar Safety", description: "Clear safety film from 4 to 24 mil. 8 and 12 mil: ANSI Z97. 16 mil: UL 972. 21 and 24 mil: ASTM F3561 Level 2. Plus solar safety films." },
+      { name: "ASWF Anti-Graffiti", description: "Clear exterior anti-graffiti film in 4, 6 and 7 mil." },
+      { name: "ASWF Reflect Guard", description: "Exterior turf-burn film. 4 mil, 70% visible light transmission, 40% absorption, low interior and exterior reflectivity." }
     ],
     faqs: [
       { question: "What is ASWF window film?", answer: "ASWF stands for American Standard Window Films, manufactured in Las Vegas, Nevada and made in the USA." },

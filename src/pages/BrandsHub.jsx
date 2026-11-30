@@ -55,6 +55,7 @@ const categories = [
       { display: 'XPEL', slug: 'xpel' },
       { display: 'Madico', slug: 'madico' },
       { display: 'Hanita Tek', slug: 'hanitatek' },
+      { display: 'ASWF', slug: 'aswf' },
     ],
   },
   {
@@ -74,6 +75,7 @@ const categories = [
       { display: 'Gila', slug: 'gila' },
       { display: 'SimGlas', slug: 'simglas' },
       { display: 'Concord', slug: 'concord' },
+      { display: 'ASWF', slug: 'aswf' },
     ],
   },
   {
@@ -90,6 +92,7 @@ const categories = [
       { display: 'Rockrose', slug: 'rockrose' },
       { display: 'TERMINAX', slug: 'terminax' },
       { display: 'SunTek', slug: 'suntek' },
+      { display: 'ASWF', slug: 'aswf' },
     ],
   },
 ];
@@ -343,6 +346,7 @@ const BrandsHub = () => (
             { brand: 'XPEL', slug: 'xpel', desc: 'VISION Clear View Ceramic, Alloy, and Clear View Plus solar. Security Clear, 8mil Silver, Neutral. White Frost, White Out, Black Out decorative.', tag: 'Solar \u00B7 Security \u00B7 Decorative' },
             { brand: 'Madico', slug: 'madico', desc: 'Nova, Optivision, Reflective Silver, Solar Bronze, Solar Grey series. Anti-graffiti 4M and 6M. UV Gard specialty film.', tag: 'Solar \u00B7 Anti-Graffiti \u00B7 Decorative' },
             { brand: 'SunTek', slug: 'suntek', desc: 'Ultra-Vision, Symphony, Infinity, Silver DS, Dual-Reflective \u2014 20+ SKUs with exact NFRC specs. 10 SRP-eligible films listed.', tag: 'Solar \u00B7 Specialty' },
+            { brand: 'ASWF', slug: 'aswf', desc: 'Made in the USA. Exclusive, dual-reflective and solar series, clear safety film (4–24 mil), anti-graffiti, design films and Reflect Guard.', tag: 'Solar · Safety · Specialty' },
             { brand: 'Flexfilm', slug: 'flexfilm', desc: 'Architectural decorative and specialty films. Pattern, frosted, gradient, and privacy applications.', tag: 'Decorative \u00B7 Privacy' },
           ].map((b, i) => (
             <Link key={i} to={`/brands/${b.slug}`} className="border border-slate-200 rounded-lg p-4 bg-white hover:border-green-500 hover:shadow-md transition-all group">

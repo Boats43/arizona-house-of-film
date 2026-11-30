@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom';
 import BreadcrumbSchema from '@/components/SEO/BreadcrumbSchema.jsx';
 import EstimatorCTA from '../../components/EstimatorCTA';
 import { Button } from '@/components/ui/button';
-import { aswfCategories, aswfProducts } from '@/data/aswfFilms';
+import { aswfSeries, aswfProducts } from '@/data/aswfFilms';
 
 const ASWFPage = () => {
   const pageTitle = 'ASWF Window Film Arizona | American Standard Window Films | ROC #314088';
@@ -30,7 +30,7 @@ const ASWFPage = () => {
   const faqData = [
     {
       question: 'What is ASWF window film?',
-      answer: 'ASWF stands for American Standard Window Films. The films are manufactured in Las Vegas, Nevada and made in the USA. The range covers premium architectural, solar, safety, anti-graffiti and design films, plus Reflect Guard, an exterior turf-burn film.',
+      answer: 'ASWF stands for American Standard Window Films. The films are manufactured in Las Vegas, Nevada and made in the USA. The range covers Exclusive, Dual Reflective, Solar and Design series, clear and solar safety film, anti-graffiti film, and Reflect Guard, an exterior turf-burn film.',
     },
     {
       question: 'Does Arizona House of Film install and supply ASWF films?',
@@ -38,15 +38,15 @@ const ASWFPage = () => {
     },
     {
       question: 'What is Reflect Guard film?',
-      answer: 'Reflect Guard is an ASWF exterior film for turf burn — damage to artificial turf and other surfaces caused by sunlight reflected off windows. It has 70% visible light transmission, 40% absorption and low interior and exterior reflectivity, and carries a 3-year warranty. It is safe on the exterior of Low-E and laminated glass.',
+      answer: 'Reflect Guard is an ASWF exterior film for turf burn — damage to artificial turf and other surfaces caused by sunlight reflected off windows. It is a 4 mil film with 70% visible light transmission, 40% absorption and low interior and exterior reflectivity, and carries a 3-year limited warranty. It is safe on the exterior of Low-E and laminated glass.',
     },
     {
       question: 'Can I add interior window film over Reflect Guard?',
       answer: 'Not without consequences. Any interior film added later voids the Reflect Guard warranty. If you also want interior heat or privacy film, tell us up front so we can plan the glass as a whole.',
     },
     {
-      question: 'Which safety standards apply to ASWF Crystal Guard?',
-      answer: 'Crystal Guard comes in 4, 7, 8, 11, 12, 14, 16, 18, 21 and 24 mil. The 8 and 12 mil films are listed to ANSI Z97, the 16 mil to UL 972, and the 21 and 24 mil to ASTM F3561 Level 2. Spec sheets for other thicknesses are available on request.',
+      question: 'Which safety standards apply to ASWF clear safety film?',
+      answer: 'ASWF clear safety film comes in 4, 7, 8, 12, 16, 18, 21 and 24 mil. The 8 and 12 mil films are listed to ANSI Z97, the 16 mil to UL 972, and the 21 and 24 mil to ASTM F3561 Level 2.',
     },
   ];
 
@@ -61,6 +61,15 @@ const ASWFPage = () => {
   };
 
   const reflectGuard = aswfProducts.find((p) => p.name === 'Reflect Guard');
+
+  const warrantyItems = [
+    'Residential: lifetime (original owner) on Exclusive, Dual Reflective, Solar (except Moonlight), Safety and Solar Safety films.',
+    'Commercial: 15 years for Aurora, Nature, Horizon and Reflection; 10 years for Twilight, Illusion, Daydream, Sky, Legacy, Firewall, Safety and Solar Safety.',
+    '5 years residential and commercial: Moonlight and Design series.',
+    'Anti-Graffiti: 4-year limited (product and labor years 1-2, product only years 3-4).',
+    'Reflect Guard: 3-year limited.',
+    'Thermal shock fracture and seal failure coverage is available on qualifying films and glass; limits and deductibles apply.',
+  ];
 
   return (
     <>
@@ -124,7 +133,7 @@ const ASWFPage = () => {
               About ASWF
             </h2>
             <p className="text-slate-700 text-lg leading-relaxed max-w-4xl mb-4">
-              ASWF is American Standard Window Films, manufactured in Las Vegas, Nevada and made in the USA. The range covers premium architectural, solar, safety, anti-graffiti and design films, plus Reflect Guard, an exterior film for turf burn.
+              ASWF is American Standard Window Films, manufactured in Las Vegas, Nevada and made in the USA. The range covers Exclusive, Dual Reflective, Solar and Design series, clear and solar safety film, anti-graffiti film, and Reflect Guard, an exterior film for turf burn.
             </p>
             <p className="text-slate-700 text-lg leading-relaxed max-w-4xl">
               ASWF films we install and supply across Arizona. Homeowners, property managers and contractors can request installation, or supply-only and drop-ship orders. Call <a href="tel:480-788-1591" className="text-green-700 font-bold">480-788-1591</a> or use the <Link to="/get-a-quote" className="text-green-700 font-bold underline">quote form</Link>.
@@ -157,34 +166,52 @@ const ASWFPage = () => {
               ASWF Product Lines
             </h2>
             <p className="text-slate-700 text-lg leading-relaxed max-w-4xl mb-8">
-              The full ASWF range we install and supply. Listed standards are shown where available; for everything else, spec sheets are available on request.
+              Every ASWF film we install and supply, with available shades and thickness. Spec sheets available on request.
             </p>
             <div className="overflow-x-auto">
               <table className="w-full text-sm border-collapse bg-white rounded-lg overflow-hidden">
                 <thead>
                   <tr className="bg-slate-900 text-white text-left">
-                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Category</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Series</th>
                     <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Film</th>
-                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Specs</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Shades</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Thickness</th>
+                    <th className="px-4 py-3 font-black uppercase text-xs tracking-wider">Notes</th>
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-100">
-                  {aswfCategories.flatMap((c) =>
-                    aswfProducts
-                      .filter((p) => p.category === c.id)
-                      .map((p, i) => (
-                        <tr key={`${c.id}-${p.name}`} className={i % 2 === 0 ? 'bg-white' : 'bg-slate-50'}>
-                          <td className="px-4 py-3 text-slate-500 font-semibold">{c.name}</td>
-                          <td className="px-4 py-3 font-bold text-slate-900">{p.name}</td>
-                          <td className="px-4 py-3 text-slate-700">
-                            {p.specs.length > 0 ? p.specs.join(' • ') : 'Spec sheet available on request.'}
-                          </td>
-                        </tr>
-                      ))
-                  )}
+                  {aswfProducts.map((p, i) => {
+                    const series = aswfSeries.find((x) => x.id === p.series);
+                    return (
+                      <tr key={p.series + '-' + p.name + '-' + p.mil + '-' + i} className={i % 2 === 0 ? 'bg-white' : 'bg-slate-50'}>
+                        <td className="px-4 py-3 text-slate-500 font-semibold">{series.name}</td>
+                        <td className="px-4 py-3 font-bold text-slate-900">{p.name}</td>
+                        <td className="px-4 py-3 text-slate-700">{p.shades.length > 0 ? p.shades.join(', ') : '—'}</td>
+                        <td className="px-4 py-3 text-slate-700">{p.mil} mil</td>
+                        <td className="px-4 py-3 text-slate-700">{p.note || '—'}</td>
+                      </tr>
+                    );
+                  })}
                 </tbody>
               </table>
             </div>
+          </div>
+        </section>
+
+        {/* WARRANTY */}
+        <section className="py-16 bg-slate-50">
+          <div className="max-w-7xl mx-auto px-6 lg:px-8">
+            <h2 className="text-3xl md:text-4xl font-black text-slate-950 uppercase tracking-tighter mb-6">
+              ASWF Warranty
+            </h2>
+            <ul className="space-y-3 max-w-4xl mb-8">
+              {warrantyItems.map((w) => (
+                <li key={w} className="border-l-4 border-green-500 p-4 bg-white text-slate-800 text-sm font-semibold">{w}</li>
+              ))}
+            </ul>
+            <p className="max-w-4xl border-2 border-slate-900 bg-white p-5 text-slate-900 font-black">
+              ASWF&rsquo;s warranty applies only when the film is installed by a professional installer. Supply-only orders installed by the buyer are not covered by the manufacturer&rsquo;s warranty.
+            </p>
           </div>
         </section>
 
@@ -241,7 +268,7 @@ const ASWFPage = () => {
             <div className="flex flex-wrap gap-3 text-sm">
               <Link to="/brands" className="text-green-700 underline">All Film Brands</Link>
               <Link to="/security-window-film-phoenix" className="text-green-700 underline">Security Window Film</Link>
-              <Link to="/anti-graffiti" className="text-green-700 underline">Anti-Graffiti Film</Link>
+              <Link to="/anti-graffiti-film-phoenix" className="text-green-700 underline">Anti-Graffiti Film</Link>
               <Link to="/glare-reduction-window-film-phoenix" className="text-green-700 underline">Glare Reduction Film</Link>
               <Link to="/window-film-distributor-phoenix" className="text-green-700 underline">Window Film Distributor Phoenix</Link>
               <Link to="/ai-window-film-estimator" className="text-green-700 underline">AI Estimator</Link>

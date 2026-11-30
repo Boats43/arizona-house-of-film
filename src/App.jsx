@@ -59,6 +59,7 @@ const SunTekPage = lazy(() => import("@/pages/brands/SunTekPage"));
 const HuperOptikPage = lazy(() => import("@/pages/brands/HuperOptikPage"));
 const SolarGardPage = lazy(() => import("@/pages/brands/SolarGardPage"));
 const NexfilPage = lazy(() => import("@/pages/brands/NexfilPage"));
+const ASWFPage = lazy(() => import("@/pages/brands/ASWFPage"));
 const FilmQuoteRequest = lazy(() => import("@/pages/FilmQuoteRequest"));
 const Store = lazy(() => import("@/pages/Store"));
 const SupportingPage = lazy(() => import("@/pages/SupportingPage"));
@@ -340,6 +341,7 @@ function AppRoutes() {
           <Route path="/brands/huper-optik" element={<HuperOptikPage />} />
           <Route path="/brands/solar-gard" element={<SolarGardPage />} />
           <Route path="/brands/nexfil" element={<NexfilPage />} />
+          <Route path="/brands/aswf" element={<ASWFPage />} />
           <Route path="/brands/:slug" element={<BrandPage />} />
 
           {/* INFORMATIONAL */}

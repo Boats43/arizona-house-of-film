@@ -647,6 +647,40 @@ export const brands = [
     ]
   },
   {
+    name: "ASWF (American Standard Window Films)",
+    slug: "aswf",
+    category: "Major Manufacturers",
+    tagline: "Made in the USA — Las Vegas, NV",
+    logo: "",
+    headquarters: "Las Vegas, NV",
+    description: "ASWF (American Standard Window Films) manufactures architectural, solar, safety, anti-graffiti and design window films in Las Vegas, Nevada, plus Reflect Guard, an exterior turf-burn film. Arizona House of Film installs and supplies ASWF films across Arizona; supply-only and drop-ship orders are available.",
+    relatedFilms: ["safety", "anti-graffiti", "decorative"],
+    specs: {
+      warranty: "Reflect Guard: 3-year warranty",
+      tech: "Architectural, solar, safety, anti-graffiti and design films"
+    },
+    arizonaNote: "Reflect Guard is an exterior film for turf burn caused by reflected sunlight; it is safe on the exterior of Low-E and laminated glass. Spec sheets available on request.",
+    bestFor: ["Turf-burn protection", "Safety film 4–24 mil", "Anti-graffiti", "Design and privacy films", "Supply-only and drop-ship orders"],
+    highlights: [
+      "Made in the USA — manufactured in Las Vegas, NV",
+      "Crystal Guard safety film, 4–24 mil",
+      "Reflect Guard exterior turf-burn film",
+      "Supply-only and drop-ship orders available"
+    ],
+    filmSeries: [
+      { name: "ASWF Premium Architectural", description: "Exclusive, Aurora and Twilight." },
+      { name: "ASWF Solar", description: "Legacy, Nature, Daydream, Sky, Illusion, Moonlight, Reflection, Horizon and Firewall." },
+      { name: "ASWF Crystal Guard / Solar Safety", description: "Safety film from 4 to 24 mil. 8 and 12 mil: ANSI Z97. 16 mil: UL 972. 21 and 24 mil: ASTM F3561 Level 2." },
+      { name: "ASWF Anti-Graffiti", description: "Anti-graffiti series. Spec sheet available on request." },
+      { name: "ASWF Design", description: "White Frost, White Out, Black Out, UV Clear, Removable White Frost and Removable Black Out." },
+      { name: "ASWF Reflect Guard", description: "Exterior turf-burn film. 70% visible light transmission, 40% absorption, low interior and exterior reflectivity, 3-year warranty." }
+    ],
+    faqs: [
+      { question: "What is ASWF window film?", answer: "ASWF stands for American Standard Window Films, manufactured in Las Vegas, Nevada and made in the USA." },
+      { question: "Does Arizona House of Film supply ASWF film?", answer: "Yes. We install and supply ASWF films across Arizona. Supply-only and drop-ship orders are available — contact us." }
+    ]
+  },
+  {
     slug: "llumar",
     name: "LLumar",
     category: "Major Manufacturers",

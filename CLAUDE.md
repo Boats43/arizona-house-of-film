@@ -13,7 +13,7 @@
 - **Method**: `scripts/prerender.js` — Vite SSR + `renderToString`, no Puppeteer
 - **Trigger**: `"postbuild": "node scripts/prerender.js && node scripts/generate-sitemaps.js"` in package.json — `generate-sitemaps.js` runs automatically on every build
 - **Sitemap generation**: `scripts/generate-sitemaps.js` dynamically writes `public/sitemap-films.xml` (and `dist/sitemap-films.xml`) with all 618 Solyx SKU URLs + 8 category hubs (626 total) — never hand-edit sitemap-films.xml
-- **Result**: 982 routes prerendered (~50KB each vs 6KB SPA shell) — includes all 618 Solyx SKU pages under `/films/:categorySlug/:productSlug` and all 8 canonical film category hubs at `/films/:categorySlug`
+- **Result**: 997 routes prerendered (~50KB each vs 6KB SPA shell) — includes all 618 Solyx SKU pages under `/films/:categorySlug/:productSlug` and all 8 canonical film category hubs at `/films/:categorySlug`
 - **Key fix**: Load `HelmetProvider` via `vite.ssrLoadModule('react-helmet-async')` inside `main()`, NOT as a top-level import — prevents module identity mismatch
 - **Vite config**: `ssr: { noExternal: ['react-helmet-async', 'react-helmet'] }` required in `createServer()`
 - **SKU routes**: `scripts/prerender.js` imports `solyxProducts` + `solyxToFilmsCategory` from `src/data/solyxFilms.js` and spreads generated SKU URLs into `ROUTES` — never hand-list SKUs
@@ -34,14 +34,14 @@
 - `vercel.json` — 84 redirects (incl. 16 legacy SKU category 301s + 4 stale category-alias 301s) + SPA rewrite fallback + security headers
 
 ## Page Counts
-- **Total prerendered**: 982
+- **Total prerendered**: 997
 - **Sitemap URLs**: 962 (across 8 sitemap files; sitemap-films.xml = 626 dynamically generated; sitemap-countertop.xml = 11)
 - **Countertop regional pages**: 11 (dynamic via CountertopProtectionPage.jsx + countertopRegions.js)
 - **Ahrefs health score**: 97
 - **Page JSX files**: 114 (47 root + 27 locations + 22 informational + 6 solutions + 8 brands + 2 films) — `HomePage.jsx` and `ProductDetailPage.jsx` removed as dead code on 2026-04-19
 - **Blog posts**: 38 (in blogPosts.jsx)
 - **Components**: ~33 (16 top-level + 5 contact + 2 SEO + 10 ui)
-- **Brand pages**: 36 (8 dedicated + 28 dynamic)
+- **Brand pages**: 37 (10 dedicated incl. Nexfil + ASWF; rest dynamic)
 - **Service area pages**: 100+ (dynamic via CityPage)
 - **Film SKUs**: 618 Solyx + EWF catalog
 
@@ -79,7 +79,7 @@
 - Film category slugs in solyxFilms.js differ from route slugs — use `categoryRoutes` map in chat.js
 - Node ESM: use `react-router-dom/server.js` (needs `.js` extension) for SSR
 - Never expose API keys in client code — all secrets are server-side `process.env` only
-- Build must pass 982/982 prerender before pushing
+- Build must pass 997/997 prerender before pushing
 
 ## Open Items (as of April 4, 2026)
 - `/residential-window-tinting-phoenix` now internally linked from Home, Residential, and WindowFilmPhoenix — verify GSC pickup

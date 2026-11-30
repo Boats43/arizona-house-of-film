@@ -117,7 +117,7 @@ const BrandPage = () => {
               <div className="lg:col-span-2 prose prose-slate max-w-none">
                 <h2 className="text-4xl font-black uppercase italic tracking-tighter mb-8">Engineering the <span className="text-red-600">Arizona Standard</span></h2>
                 <div className="text-lg font-medium text-slate-700 space-y-6">
-                  <p>Arizona House of Film is a factory-certified installer of <strong>{brand.name}</strong> window films. In our desert climate, where surface temperatures can exceed 160°F, we choose {brand.name} for its industry-leading thermal stability and molecular-level UV inhibitors.</p>
+                  <p>These are the {brand.name} films we install. In our desert climate, where surface temperatures can exceed 160°F, we choose {brand.name} for its molecular-level UV inhibitors.</p>
                   <p>Whether you are targeting massive HVAC savings or protecting high-end interiors from solar degradation, {brand.name} provides the nanotechnology required for long-term performance in Phoenix and Scottsdale.</p>
                 </div>
                 {relatedFilmCategories.length > 0 && (

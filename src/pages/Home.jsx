@@ -86,7 +86,7 @@ const Home = () => {
         <title>Arizona House of Film | Licensed Window Film Contractor</title>
         <meta name="description" content="Arizona's licensed window film contractor — commercial, residential, security & decorative film across Phoenix, Scottsdale & all Arizona. ROC #314088. Free estimate." />
         <link rel="canonical" href="https://arizonahouseoffilm.com/" />
-        <meta property="og:title" content="Arizona Window Film | Phoenix's #1 Rated Installer Since 2017" />
+        <meta property="og:title" content="Arizona House of Film | Licensed Window Film Contractor" />
         <meta property="og:description" content="Arizona's trusted window film installer since 2017. 713+ projects. Residential, commercial, security & decorative film. Phoenix, Scottsdale & all AZ. Licensed ROC #314088." />
         <meta property="og:url" content="https://arizonahouseoffilm.com/" />
         <meta property="og:image" content={ogImage} />

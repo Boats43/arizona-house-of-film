@@ -121,7 +121,7 @@ const Industries = () => {
               Industries We Serve
             </h1>
             <p className="text-xl text-slate-300 max-w-3xl leading-relaxed">
-              Since 2012, Arizona House of Film has delivered commercial window film solutions across every major industry sector in Arizona. Licensed ROC #314088 — we understand the unique requirements of each environment we work in.
+              Since 2017, Arizona House of Film has delivered commercial window film solutions across every major industry sector in Arizona. Licensed ROC #314088 — we understand the unique requirements of each environment we work in.
             </p>
           </div>
         </section>

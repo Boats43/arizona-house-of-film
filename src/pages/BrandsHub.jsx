@@ -10,8 +10,8 @@ import EstimatorCTA from '../components/EstimatorCTA';
 
 const canonicalUrl = "https://arizonahouseoffilm.com/brands";
 
-const pageTitle = "Window Film Brands Phoenix AZ | 30+ Lines | ROC #314088";
-const metaDescription = "Arizona House of Film installs 30+ window film brands — LLumar, XPEL, SunTek, Madico, 3M, Huper Optik, Solar Gard, Solyx and more. Licensed ROC #314088. Free estimates across Phoenix, Scottsdale, and the Valley.";
+const pageTitle = "Window Film Brands Phoenix AZ | 36 Brands | ROC #314088";
+const metaDescription = "Arizona House of Film installs 36 window film brands — LLumar, XPEL, SunTek, Madico, 3M, Huper Optik, Solar Gard, Solyx and more. Licensed ROC #314088. Free estimates across Phoenix, Scottsdale, and the Valley.";
 
 // ── Helper: look up a brand slug from brands.js by name fragment ──────────────
 const findSlug = (nameFragment) => {
@@ -122,19 +122,6 @@ const breadcrumbSchema = {
   ],
 };
 
-const reviewSchema = {
-  "@context": "https://schema.org",
-  "@type": "Review",
-  "itemReviewed": {
-    "@type": "LocalBusiness",
-    "@id": "https://arizonahouseoffilm.com",
-    "name": "Arizona House of Film"
-  },
-  "author": { "@type": "Person", "name": "Verified Customer" },
-  "reviewRating": { "@type": "Rating", "ratingValue": "4.6", "bestRating": "5" },
-  "reviewBody": "Great selection of top-tier brands. They helped us choose the perfect film for our needs."
-};
-
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
@@ -206,7 +193,6 @@ const BrandsHub = () => (
       <meta name="twitter:card" content="summary_large_image" />
       <script type="application/ld+json">{JSON.stringify(itemListSchema)}</script>
       <script type="application/ld+json">{JSON.stringify(breadcrumbSchema)}</script>
-      <script type="application/ld+json">{JSON.stringify(reviewSchema)}</script>
       <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
     </Helmet>
     <BreadcrumbSchema items={[
@@ -224,7 +210,7 @@ const BrandsHub = () => (
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5 }}
         >
-          30+ Window Film Brands — Phoenix &amp; Arizona
+          36 Window Film Brands — Phoenix &amp; Arizona
         </motion.h1>
         <motion.p
           className="mt-6 max-w-3xl mx-auto text-lg sm:text-xl text-gray-300 font-medium leading-relaxed"
@@ -319,7 +305,7 @@ const BrandsHub = () => (
           </h2>
         </div>
         <p className="text-gray-700 font-medium leading-relaxed mb-6 max-w-3xl">
-          Most window film contractors are locked into 1–2 manufacturer relationships. Our access to 30+ certified brands means we evaluate each project on its technical requirements — SHGC targets, glass type, frame construction, and compliance needs — then select the optimal film.
+          Most window film contractors are locked into 1–2 manufacturer relationships. Our access to 36 brands means we evaluate each project on its technical requirements — SHGC targets, glass type, frame construction, and compliance needs — then select the optimal film.
         </p>
         <p className="text-sm font-black uppercase tracking-widest text-gray-500 mb-3">
           We provide GCs and architects with:

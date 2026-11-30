@@ -160,13 +160,6 @@ const FilmCategoryPage = () => {
       "url": `https://arizonahouseoffilm.com/films/${category.slug}/${product.slug}`,
       "shippingDetails": shippingDetails,
       "hasMerchantReturnPolicy": returnPolicy
-    },
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1291" },
-    "review": {
-      "@type": "Review",
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "author": { "@type": "Person", "name": "Verified Customer" },
-      "reviewBody": `Excellent ${variant.name} film – highly rated for quality and UV protection.`
     }
   });
 
@@ -184,14 +177,6 @@ const FilmCategoryPage = () => {
         generateProductVariantSchema(product, variant, `${category.slug}-group`)
       )
     ),
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "1291" },
-    "review": {
-      "@type": "Review",
-      "itemReviewed": { "@type": "Organization", "name": "Arizona House of Film" },
-      "author": { "@type": "Person", "name": "Verified Customer" },
-      "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-      "reviewBody": `Great selection of ${category.name.toLowerCase()} and flawless installation.`
-    },
     "shippingDetails": shippingDetails,
     "hasMerchantReturnPolicy": returnPolicy
   };
@@ -219,13 +204,6 @@ const FilmCategoryPage = () => {
           "url": `https://arizonahouseoffilm.com/films/${category.slug}/${product.slug}`,
           "shippingDetails": shippingDetails,
           "hasMerchantReturnPolicy": returnPolicy
-        },
-        "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "27" },
-        "review": {
-          "@type": "Review",
-          "reviewRating": { "@type": "Rating", "ratingValue": "5", "bestRating": "5" },
-          "author": { "@type": "Person", "name": "Verified Customer" },
-          "reviewBody": `Customers love ${product.name} for clarity, performance, and UV protection.`
         }
       }
     }))

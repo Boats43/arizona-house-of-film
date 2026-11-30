@@ -111,7 +111,7 @@ const Commercial = () => {
         name: "Who is the best commercial window tinting company in Phoenix?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Arizona House of Film has completed 713+ commercial window film projects across Phoenix and Arizona since 2017 including government buildings (State of Arizona, City of Phoenix, Glendale Fire Station), medical facilities (Banner Physical Therapy, SDC Clinical), Fortune 500 offices (Boeing, Coca-Cola, Skechers USA), and educational institutions (ASU, Grand Canyon University). Licensed ROC #314088 since 2012. We are the preferred window film subcontractor for the Valley's leading general contractors including Wespac Construction, Renaissance Companies, DNG Construction, and FCI Constructors.",
+          text: "Arizona House of Film has completed 713+ commercial window film projects across Phoenix and Arizona since 2017 including government buildings (State of Arizona, City of Phoenix, Glendale Fire Station), medical facilities (Banner Physical Therapy, SDC Clinical), Fortune 500 offices (Boeing, Coca-Cola, Skechers USA), and educational institutions (ASU, Grand Canyon University). Licensed, ROC #314088. Serving Arizona since 2017. We are the preferred window film subcontractor for the Valley's leading general contractors including Wespac Construction, Renaissance Companies, DNG Construction, and FCI Constructors.",
         },
       },
     ],
@@ -315,7 +315,7 @@ const Commercial = () => {
     },
     {
       q: "Who is the best commercial window tinting company in Phoenix?",
-      a: "Arizona House of Film has completed 713+ commercial window film projects across Phoenix and Arizona since 2017 including government buildings (State of Arizona, City of Phoenix, Glendale Fire Station), medical facilities (Banner Physical Therapy, SDC Clinical), Fortune 500 offices (Boeing, Coca-Cola, Skechers USA), and educational institutions (ASU, Grand Canyon University). Licensed ROC #314088 since 2012. We are the preferred window film subcontractor for the Valley's leading general contractors including Wespac Construction, Renaissance Companies, DNG Construction, and FCI Constructors.",
+      a: "Arizona House of Film has completed 713+ commercial window film projects across Phoenix and Arizona since 2017 including government buildings (State of Arizona, City of Phoenix, Glendale Fire Station), medical facilities (Banner Physical Therapy, SDC Clinical), Fortune 500 offices (Boeing, Coca-Cola, Skechers USA), and educational institutions (ASU, Grand Canyon University). Licensed, ROC #314088. Serving Arizona since 2017. We are the preferred window film subcontractor for the Valley's leading general contractors including Wespac Construction, Renaissance Companies, DNG Construction, and FCI Constructors.",
     },
   ];
 
@@ -552,7 +552,7 @@ const Commercial = () => {
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-16">
               {[
                 { stat: "713", label: "Commercial Projects Completed" },
-                { stat: "ROC #314088", label: "Licensed & Bonded Since 2012" },
+                { stat: "ROC #314088", label: "Licensed & Bonded Since 2017" },
                 { stat: "2–4 Year", label: "Average Payback on Solar Film" },
                 { stat: "84%", label: "Maximum Solar Heat Rejection" },
               ].map((item, i) => (

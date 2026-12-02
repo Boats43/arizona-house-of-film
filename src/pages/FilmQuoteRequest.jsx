@@ -107,11 +107,12 @@ const FilmQuoteRequest = () => {
       timeline: fd.get('timeline') || '',
       preferredContact: fd.get('preferredContact') || '',
       heardAboutUs: fd.get('heardAboutUs') || '',
+      referralSource: fd.get('heardAboutUs') || '',
       notes: fd.get('notes') || '',
       windowMeasurements: windowSummary,
       totalWindows: windows.length,
       source: 'film-quote-request',
-      message: `Film Quote Request\n\nCategory: ${selectedCategory}\nProperty: ${fd.get('propertyType')}\nGlass: ${fd.get('glassType')}\nExisting film: ${fd.get('existingFilm')}\nHOA: ${fd.get('hoaRestrictions')}\nTimeline: ${fd.get('timeline')}\nRoll width: ${fd.get('rollWidth')}\nHeard about us: ${fd.get('heardAboutUs')}\n\nWindows:\n${windowSummary}\n\nNotes: ${fd.get('notes') || 'None'}`,
+      message: `Film Quote Request\n\nCategory: ${selectedCategory}\nProperty: ${fd.get('propertyType')}\nCompany: ${fd.get('company') || 'None'}\nPreferred contact: ${fd.get('preferredContact')}\nGlass: ${fd.get('glassType')}\nExisting film: ${fd.get('existingFilm')}\nHOA: ${fd.get('hoaRestrictions')}\nTimeline: ${fd.get('timeline')}\nRoll width: ${fd.get('rollWidth')}\nHeard about us: ${fd.get('heardAboutUs')}\n\nWindows:\n${windowSummary}\n\nNotes: ${fd.get('notes') || 'None'}`,
     };
 
     try {

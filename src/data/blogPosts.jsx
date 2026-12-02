@@ -692,7 +692,7 @@ const allBlogData = [
   {
     slug: 'srp-rebate-window-film-2026',
     title: 'SRP Window Film Rebate 2026 | Up to $1/sqft + Paperwork Done',
-    excerpt: 'SRP pays $0.75–$1.00 per sqft on qualifying window film in 2026. We handle all NFRC and rebate paperwork for you. See if your home qualifies.',
+    excerpt: 'SRP pays $1 per sq ft on qualifying residential window film. We handle all NFRC and rebate paperwork for you. See if your home qualifies.',
     date: '2026-04-04',
     alt: 'SRP rebate application form with window film installation documentation.',
     keywords: 'SRP window film rebate 2026, SRP rebate window tinting, APS window film rebate Arizona',
@@ -702,7 +702,7 @@ const allBlogData = [
     faqs: [
       {
         question: 'What is the SRP window film rebate for 2026?',
-        answer: 'SRP offers $1.00 per square foot for residential customers and $0.60 per square foot for commercial customers who install qualifying solar control window film. The film must have an NFRC-rated SHGC of 0.45 or lower to qualify. Applications for 2026 must be submitted by April 30, 2026 for the current program cycle.'
+        answer: 'SRP offers $1.00 per square foot for residential customers and $0.60 per square foot for commercial customers who install qualifying solar control window film. The film must have an NFRC-rated SHGC of 0.45 or lower to qualify. Film must be installed by April 30, 2027; submit within 6 months of installation.'
       },
       {
         question: 'What NFRC rating does window film need for the SRP rebate?',
@@ -714,7 +714,7 @@ const allBlogData = [
       },
       {
         question: 'How do I apply for the SRP window film rebate?',
-        answer: 'After installation, submit your SRP rebate application with the NFRC data sheet, paid invoice, and proof of SRP account. Arizona House of Film provides the NFRC documentation — you submit directly to SRP. Applications must be filed within 90 days of installation.'
+        answer: 'After installation, submit your SRP rebate application with the NFRC data sheet, paid invoice, and proof of SRP account. Arizona House of Film provides the NFRC documentation — you submit directly to SRP. Applications must be filed within 6 months of installation.'
       },
       {
         question: 'Which window film brands qualify for SRP rebates?',
@@ -722,15 +722,15 @@ const allBlogData = [
       },
       {
         question: 'What is the SRP rebate deadline for 2026?',
-        answer: 'The current SRP program cycle requires applications to be submitted by April 30, 2026. Program funding is limited and may close early. Contact SRP or schedule your installation early to ensure rebate availability. Arizona House of Film can typically schedule within one week.'
+        answer: 'The current SRP program cycle requires film to be installed by April 30, 2027; submit within 6 months of installation. Program funding is limited and may close early. Contact SRP or schedule your installation early to ensure rebate availability. Arizona House of Film can typically schedule within one week.'
       }
     ],
     ctaCity: 'Phoenix',
     customContent: `
-    <p class="lead">Salt River Project (SRP) offers window film rebates to Arizona customers who install qualifying solar control film — but the program has specific NFRC requirements, deadlines, and documentation that most homeowners don't know about until it's too late. This guide covers the full 2026 SRP rebate program: what qualifies, how much you get back, the April 30 deadline, and exactly how to apply. Arizona House of Film (ROC #314088) has helped hundreds of Phoenix-area property owners navigate SRP and APS rebate applications since 2017.</p>
+    <p class="lead">Salt River Project (SRP) offers window film rebates to Arizona customers who install qualifying solar control film — but the program has specific NFRC requirements, deadlines, and documentation that most homeowners don't know about until it's too late. This guide covers the full 2026 SRP rebate program: what qualifies, how much you get back, the April 30, 2027 install deadline, and exactly how to apply. Arizona House of Film (ROC #314088) has helped hundreds of Phoenix-area property owners navigate SRP and APS rebate applications since 2017.</p>
 
     <h2>2026 SRP Window Film Rebate — Program Overview</h2>
-    <p>SRP's energy efficiency rebate program pays Arizona customers to install solar control window film that reduces cooling loads. The rebate applies to both residential and commercial SRP customers. The current 2026 program cycle has an <strong>April 30, 2026 application deadline</strong>, though funding may close earlier if the budget is exhausted.</p>
+    <p>SRP's energy efficiency rebate program pays Arizona customers to install solar control window film that reduces cooling loads. The rebate applies to both residential and commercial SRP customers. For the current program cycle, film must be <strong>installed by April 30, 2027; submit within 6 months of installation</strong>. Funding may close earlier if the budget is exhausted.</p>
     <p>Residential SRP customers receive <strong>$1.00 per square foot</strong> of qualifying film installed. Commercial SRP customers receive <strong>$0.60 per square foot</strong>. For a typical 2,000-square-foot Phoenix home with 300–500 square feet of filmed glass, this translates to $300–$500 back from SRP — often covering 15–25% of total installation cost.</p>
 
     <h2>NFRC Requirements — What Qualifies</h2>
@@ -748,7 +748,7 @@ const allBlogData = [
     <ol>
       <li><strong>Schedule your installation</strong> — Contact Arizona House of Film at (480) 788-1591 or <a href="/get-a-quote">request a quote online</a>. We confirm rebate eligibility during your free glass assessment.</li>
       <li><strong>Get your film installed</strong> — We install the qualifying film and provide you with the manufacturer's NFRC data sheet, a paid invoice showing film specifications, and a certificate of completion.</li>
-      <li><strong>Submit to SRP</strong> — You file the rebate application directly with SRP, attaching the NFRC data sheet, paid invoice, and proof of your SRP account. Applications must be submitted within 90 days of installation.</li>
+      <li><strong>Submit to SRP</strong> — You file the rebate application directly with SRP, attaching the NFRC data sheet, paid invoice, and proof of your SRP account. Applications must be submitted within 6 months of installation.</li>
       <li><strong>Receive your rebate</strong> — SRP processes applications within 6–8 weeks. Rebate is credited to your SRP account or mailed as a check.</li>
     </ol>
 
@@ -770,19 +770,19 @@ const allBlogData = [
     <ul>
       <li><strong>Film SHGC above 0.45</strong> — The most common issue. Verify the NFRC data sheet before installation, not after.</li>
       <li><strong>Missing NFRC documentation</strong> — SRP requires manufacturer NFRC certification, not just spec sheet claims. Arizona House of Film provides official NFRC data sheets with every qualifying installation.</li>
-      <li><strong>Late application</strong> — Applications must be filed within 90 days of installation AND before the program deadline (April 30, 2026). Don't wait.</li>
+      <li><strong>Late application</strong> — Film must be installed by April 30, 2027; submit within 6 months of installation. Don't wait.</li>
       <li><strong>Non-SRP account</strong> — The rebate is only available to SRP customers. Verify your utility provider before assuming eligibility.</li>
     </ul>
 
-    <h2>Deadline Alert: April 30, 2026</h2>
-    <p>The current SRP rebate program cycle closes <strong>April 30, 2026</strong>. Program funding is limited and may be exhausted before the deadline. If you're planning a window film installation in Phoenix, Scottsdale, Mesa, Chandler, Gilbert, or anywhere in the SRP service area, schedule your installation now to ensure rebate availability.</p>
+    <h2>Deadline Alert: April 30, 2027</h2>
+    <p>For the current SRP rebate program cycle, film must be <strong>installed by April 30, 2027; submit within 6 months of installation</strong>. Program funding is limited and may be exhausted before the deadline. If you're planning a window film installation in Phoenix, Scottsdale, Mesa, Chandler, Gilbert, or anywhere in the SRP service area, schedule your installation now to ensure rebate availability.</p>
     <p>Arizona House of Film typically schedules installations within 3–7 days. Call <a href="tel:480-788-1591">(480) 788-1591</a> or <a href="/get-a-quote">request a quote online</a>.</p>
 
     <h2>Frequently Asked Questions</h2>
     <div class="faq-section space-y-4">
       <div>
         <h3>What is the SRP window film rebate for 2026?</h3>
-        <p>SRP offers $1.00 per square foot for residential customers and $0.60 per square foot for commercial customers who install qualifying solar control window film. The film must have an NFRC-rated SHGC of 0.45 or lower to qualify. Applications for 2026 must be submitted by April 30, 2026 for the current program cycle.</p>
+        <p>SRP offers $1.00 per square foot for residential customers and $0.60 per square foot for commercial customers who install qualifying solar control window film. The film must have an NFRC-rated SHGC of 0.45 or lower to qualify. Film must be installed by April 30, 2027; submit within 6 months of installation.</p>
       </div>
       <div>
         <h3>What NFRC rating does window film need for the SRP rebate?</h3>
@@ -794,7 +794,7 @@ const allBlogData = [
       </div>
       <div>
         <h3>How do I apply for the SRP window film rebate?</h3>
-        <p>After installation, submit your SRP rebate application with the NFRC data sheet, paid invoice, and proof of SRP account. Arizona House of Film provides the NFRC documentation — you submit directly to SRP. Applications must be filed within 90 days of installation.</p>
+        <p>After installation, submit your SRP rebate application with the NFRC data sheet, paid invoice, and proof of SRP account. Arizona House of Film provides the NFRC documentation — you submit directly to SRP. Applications must be filed within 6 months of installation.</p>
       </div>
       <div>
         <h3>Which window film brands qualify for SRP rebates?</h3>
@@ -802,7 +802,7 @@ const allBlogData = [
       </div>
       <div>
         <h3>What is the SRP rebate deadline for 2026?</h3>
-        <p>The current SRP program cycle requires applications to be submitted by April 30, 2026. Program funding is limited and may close early. Contact SRP or schedule your installation early to ensure rebate availability. Arizona House of Film can typically schedule within one week.</p>
+        <p>The current SRP program cycle requires film to be installed by April 30, 2027; submit within 6 months of installation. Program funding is limited and may close early. Contact SRP or schedule your installation early to ensure rebate availability. Arizona House of Film can typically schedule within one week.</p>
       </div>
     </div>
 

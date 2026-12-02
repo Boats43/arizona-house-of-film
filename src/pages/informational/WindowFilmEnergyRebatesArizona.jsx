@@ -51,14 +51,6 @@ const faqSchema = {
         text: "After installation, you submit a rebate application to SRP with NFRC-rated technical data sheets, proof of professional installation, and a paid invoice. Applications must be submitted within 6 months of installation. Arizona House of Film provides all required NFRC documentation.",
       },
     },
-    {
-      "@type": "Question",
-      name: "Can I get a federal tax credit for window film?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. Under the Energy Efficient Home Improvement Credit (25C), qualifying window film may be eligible for a federal tax credit of 30% of installation cost, up to $600 per year. The film must meet ENERGY STAR requirements. Consult your tax advisor for eligibility.",
-      },
-    },
   ],
 };
 
@@ -68,7 +60,6 @@ export default function WindowFilmEnergyRebatesArizona() {
   const [orientations, setOrientations] = useState([]);
   const [sqFt, setSqFt] = useState("");
   const [selectedFilm, setSelectedFilm] = useState(null);
-  const [installCost, setInstallCost] = useState("");
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -88,11 +79,6 @@ export default function WindowFilmEnergyRebatesArizona() {
       : 1.0;
 
   const rebateAmount = sqFtNum * rebatePerSqFt;
-
-  const defaultInstallCost = sqFtNum * 14;
-  const installCostNum = parseFloat(installCost) || defaultInstallCost;
-  const federalCredit = Math.min(installCostNum * 0.3, 600);
-  const totalSavings = rebateAmount + federalCredit;
 
   const toggleOrientation = (dir) => {
     setOrientations((prev) =>
@@ -190,12 +176,19 @@ export default function WindowFilmEnergyRebatesArizona() {
               APS: $1/sq ft AHOF Credit
             </span>
           </div>
-          <p className="text-sm text-slate-500 mb-4">
-            Federal tax credit: 30% of installation cost, up to $600 additional savings
-          </p>
           <div className="bg-amber-50 border border-amber-300 text-amber-800 rounded-lg px-5 py-3 text-sm font-semibold">
-            ⚡ SRP deadline: April 30, 2026 — submit rebate within 6 months of installation
+            ⚡ SRP deadline: installed by April 30, 2027; submit within 6 months of installation
           </div>
+          <p className="text-sm mt-3">
+            <a
+              href="https://www.srpnet.com/energy-savings-rebates/home/rebates/shade-screen"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-green-700 underline font-semibold"
+            >
+              SRP shade screen and window film rebate (official)
+            </a>
+          </p>
         </section>
 
         {/* ── CALCULATOR ── */}
@@ -384,41 +377,17 @@ export default function WindowFilmEnergyRebatesArizona() {
                 )}
               </div>
 
-              <div className="border-t border-green-300 pt-5 mb-6">
-                <p className="font-bold text-slate-800 mb-2">Federal Tax Credit Estimate</p>
-                <div className="flex flex-col sm:flex-row gap-3 items-start sm:items-center">
-                  <label className="text-sm text-slate-600 whitespace-nowrap">
-                    Estimated installation cost ($):
-                  </label>
-                  <input
-                    type="number"
-                    min="0"
-                    value={installCost || defaultInstallCost}
-                    onChange={(e) => setInstallCost(e.target.value)}
-                    className="border border-slate-300 rounded-lg px-3 py-2 w-40 text-sm focus:outline-none focus:ring-2 focus:ring-green-500"
-                  />
-                </div>
-                <p className="text-lg mt-3 text-slate-700">
-                  Est. federal tax credit:{" "}
-                  <span className="font-black text-green-800">
-                    ${federalCredit.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
-                  </span>{" "}
-                  <span className="text-sm text-slate-500">(30% of cost, capped at $600)</span>
-                </p>
-              </div>
-
               <div className="border-t border-green-300 pt-5">
                 <div className="flex justify-between items-center">
                   <span className="text-xl font-bold text-green-900">Total Estimated Savings</span>
                   <span className="text-3xl font-black text-green-800">
-                    ${totalSavings.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                    ${rebateAmount.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
                   </span>
                 </div>
               </div>
 
               <p className="text-xs text-slate-500 mt-6">
-                Rebate amounts are estimates. SRP rebate subject to program terms. Federal tax
-                credit subject to IRS eligibility. Arizona House of Film provides NFRC documentation
+                Rebate amounts are estimates. SRP rebate subject to program terms. Arizona House of Film provides NFRC documentation
                 — customers submit rebate applications directly to SRP.
               </p>
             </div>
@@ -441,7 +410,7 @@ export default function WindowFilmEnergyRebatesArizona() {
               <p className="text-sm">
                 In the meantime, download the SRP rebate application:{" "}
                 <a
-                  href="https://srpnet.com/energy-savings-rebates/home/rebates/shade-screen"
+                  href="https://www.srpnet.com/energy-savings-rebates/home/rebates/shade-screen"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline font-semibold"
@@ -645,13 +614,8 @@ export default function WindowFilmEnergyRebatesArizona() {
                 </tr>
                 <tr>
                   <td className="border border-slate-200 px-4 py-3 font-semibold">Deadline</td>
-                  <td className="border border-slate-200 px-4 py-3">April 30, 2026</td>
+                  <td className="border border-slate-200 px-4 py-3">Installed by April 30, 2027; submit within 6 months of installation</td>
                   <td className="border border-slate-200 px-4 py-3">No deadline</td>
-                </tr>
-                <tr>
-                  <td className="border border-slate-200 px-4 py-3 font-semibold">Federal tax credit</td>
-                  <td className="border border-slate-200 px-4 py-3">Yes — 30% up to $600</td>
-                  <td className="border border-slate-200 px-4 py-3">Yes — 30% up to $600</td>
                 </tr>
               </tbody>
             </table>

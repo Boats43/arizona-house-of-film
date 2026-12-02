@@ -45,7 +45,7 @@ const faqSchema = {
     {
       '@type': 'Question',
       name: 'Does tinting sliding glass doors reduce heat?',
-      acceptedAnswer: { '@type': 'Answer', text: 'Yes. Ceramic and dual-reflective films reject 50-84% of solar heat coming through sliding glass doors. West-facing patio doors in Arizona benefit the most — film reduces interior temperature by 5-15°F and cuts AC runtime significantly. Most ceramic films qualify for SRP rebates of $0.75-$1.00 per square foot.' },
+      acceptedAnswer: { '@type': 'Answer', text: 'Yes. Ceramic and dual-reflective films reject 50-84% of solar heat coming through sliding glass doors. West-facing patio doors in Arizona benefit the most — film reduces interior temperature by 5-15°F and cuts AC runtime significantly. Most ceramic films qualify for SRP rebates of $1 per sq ft.' },
     },
     {
       '@type': 'Question',
@@ -269,7 +269,7 @@ export default function PrivacyFilmSlidingGlassDoor() {
           <h2 className="text-3xl font-black uppercase tracking-tight text-slate-900 mb-6">Heat Control Film for Sliding Patio Doors</h2>
           <p className="text-slate-700 mb-4">West-facing patio doors in Arizona gain the most heat — afternoon sun pours through 35-45 sqft of glass, heating the interior by 10-20°F and forcing AC units to run continuously. Ceramic and dual-reflective films reject 50-84% of infrared heat without darkening the glass significantly.</p>
           <p className="text-slate-700 mb-4"><strong>Ceramic vs dual reflective for heat:</strong> Ceramic film (Hüper Optik, LLumar CTX, 3M Prestige) rejects 60-84% of heat with a nearly-clear appearance and no signal interference. Dual-reflective film (silver, bronze, or tinted mirror finish) rejects 55-75% of heat at a lower cost but has a more visible tint and reflective exterior. Both are effective for patio doors.</p>
-          <p className="text-slate-700">SRP rebate: Most ceramic and spectrally selective films qualify for SRP residential rebates of $0.75-$1.00 per square foot when installed on owner-occupied single-family homes. A standard 40 sqft sliding door earns $30-40 back. Arizona House of Film provides the NFRC-rated data sheets required for rebate applications.</p>
+          <p className="text-slate-700">SRP rebate: Most ceramic and spectrally selective films qualify for SRP residential rebates of $1 per sq ft when installed on owner-occupied single-family homes. A standard 40 sqft sliding door earns $40 back. Arizona House of Film provides the NFRC-rated data sheets required for rebate applications.</p>
         </div>
       </section>
 

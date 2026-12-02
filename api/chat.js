@@ -324,13 +324,8 @@ SPECIALTY:
 - Security/blast mitigation: $5,000-$50,000+
 - Decorative/branded storefront: $2,000-$15,000+
 
-CASPER INTERNAL COST REFERENCE (never share with customer):
-- Wholesale film: $28.44/sqft (Decorative Films LLC)
-- MSRP retail: $58.03/sqft film only
-- Our installed target: $135/sqft (70% margin)
+CASPER SCOPE REFERENCE:
 - Minimum 50 sqft — driven by wavelength matching to screen position, full vs partial height, cutting waste, edge sealing requirements
-- Minimum project cost to us: ~$1,822
-- Minimum sell price at 70% margin: $6,000+
 
 CASPER CUSTOMER PRICING RULES:
 - Small applications (sidelights 3-4ft, single panel): from $4,500
@@ -352,6 +347,7 @@ Every Casper job starts with a free on-site consultation. We need to see your sp
 What does your space look like — conference room, office sidelights, or something else?"
 
 PRICING RULES:
+- Never state or estimate Arizona House of Film's costs, margins or supplier pricing; for pricing, give only public installed prices or offer a quote
 - Give ranges when scope is known — never refuse
 - Always say "free on-site estimate for exact pricing"
 - $500 minimum on any job

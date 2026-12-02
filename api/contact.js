@@ -118,7 +118,7 @@ Source: ${d.source || 'website'}
   ${(d.message || d.notes) ? `
   <div style="background: white; padding: 24px; border-radius: 8px; margin-bottom: 16px;">
     <h2 style="color: #333; font-size: 16px; margin: 0 0 12px 0;">MESSAGE / NOTES</h2>
-    <p style="color: #555; font-size: 14px; line-height: 1.6; margin: 0;">${esc(d.message || d.notes)}</p>
+    <p style="color: #555; font-size: 14px; line-height: 1.6; margin: 0; white-space: pre-line;">${esc(d.message || d.notes)}</p>
   </div>
   ` : ''}
 

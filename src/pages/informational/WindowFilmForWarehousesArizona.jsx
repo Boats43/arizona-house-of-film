@@ -21,7 +21,7 @@ export default function WindowFilmForWarehousesArizona() {
       {
         "@type": "Question",
         "name": "Does warehouse window film qualify for SRP or APS energy rebates?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying solar control film on Arizona industrial and warehouse facilities meets SRP Business Solutions and APS energy efficiency rebate requirements. Rebate amounts scale with square footage — large warehouse installations can generate substantial rebates. We provide NFRC documentation during your free estimate." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying solar control film on Arizona industrial and warehouse facilities meets SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Rebate amounts scale with square footage — large warehouse installations can generate substantial rebates. We provide NFRC documentation during your free estimate." }
       },
       {
         "@type": "Question",
@@ -63,7 +63,7 @@ export default function WindowFilmForWarehousesArizona() {
 
         <section className="mb-12">
           <h2 className="text-2xl font-black uppercase tracking-tight mb-4">Solar Control for Warehouse and Distribution Facilities</h2>
-          <p className="text-lg text-slate-700 mb-4">Spectrally selective and nano-ceramic film installed on warehouse glass reduces solar heat gain by up to 84%. For large industrial facilities, the combined reduction in HVAC load and improved worker comfort represents significant operational savings. SRP Business Solutions and APS rebate programs apply to qualifying commercial industrial installations — rebate amounts scale with square footage.</p>
+          <p className="text-lg text-slate-700 mb-4">Spectrally selective and nano-ceramic film installed on warehouse glass reduces solar heat gain by up to 84%. For large industrial facilities, the combined reduction in HVAC load and improved worker comfort represents significant operational savings. SRP Business Solutions rebate programs apply to qualifying commercial industrial installations — rebate amounts scale with square footage. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
         </section>
 
         <section className="mb-12">
@@ -78,7 +78,7 @@ export default function WindowFilmForWarehousesArizona() {
 
         <section className="mb-12">
           <h2 className="text-2xl font-black uppercase tracking-tight mb-4">Energy Savings for Arizona Warehouses</h2>
-          <p className="text-lg text-slate-700 mb-4">Large warehouse facilities with significant glass exposure — skylights, clerestory windows, office glass — can realize substantial energy savings from solar control film. Reduced HVAC load translates directly to lower utility costs. Combined with SRP and APS rebate programs, the return on investment for warehouse window film installations is typically 2–4 years.</p>
+          <p className="text-lg text-slate-700 mb-4">Large warehouse facilities with significant glass exposure — skylights, clerestory windows, office glass — can realize substantial energy savings from solar control film. Reduced HVAC load translates directly to lower utility costs. Combined with SRP rebate programs, the return on investment for warehouse window film installations is typically 2–4 years. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
         </section>
 
         <section className="mb-12">

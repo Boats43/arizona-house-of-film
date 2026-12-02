@@ -48,7 +48,7 @@ export const brands = [
     ],
     faqs: [
       { question: "What is the difference between LLumar and Vista film?", answer: "Both are made by Eastman Chemical Company. LLumar is our commercial line — optimized for large perimeters, SHGC compliance, and multi-location specification. Vista is our premium residential line, engineered for optical clarity and minimal exterior reflectivity in HOA-sensitive Arizona neighborhoods." },
-      { question: "Does LLumar film qualify for SRP or APS rebates in Arizona?", answer: "Select LLumar commercial films with qualifying SHGC ratings meet SRP Business Solutions and APS energy efficiency rebate program requirements. We provide the NFRC-rated data sheets required for rebate applications during your free estimate." },
+      { question: "Does LLumar film qualify for SRP or APS rebates in Arizona?", answer: "Select LLumar commercial films with qualifying SHGC ratings meet SRP Business Solutions rebate program requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide the NFRC-rated data sheets required for rebate applications during your free estimate." },
       { question: "How long does LLumar window film last in Arizona heat?", answer: "LLumar commercial and residential films carry factory-backed warranties and are engineered for high-heat climates. In Arizona conditions, properly installed LLumar ceramic films typically perform 15–20 years without delamination, bubbling, or significant fade." }
     ]
   },
@@ -121,7 +121,7 @@ export const brands = [
       { name: "XPEL VISION Series", description: "Commercial solar control with NFRC documentation for compliance projects." }
     ],
     faqs: [
-      { question: "Does XPEL film qualify for SRP or APS rebates?", answer: "Select XPEL VISION series films with qualifying SHGC ratings meet rebate program requirements. We provide the required NFRC data sheets during your free estimate." }
+      { question: "Does XPEL film qualify for SRP or APS rebates?", answer: "Select XPEL VISION series films with qualifying SHGC ratings meet SRP rebate program requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide the required NFRC data sheets during your free estimate." }
     ]
   },
   {
@@ -144,7 +144,7 @@ export const brands = [
       { name: "Madico Decorative Series", description: "Architectural privacy films. Rice paper, rain glass, geometric patterns for commercial interiors." }
     ],
     faqs: [
-      { question: "Does Madico film qualify for SRP or APS rebates?", answer: "Select Madico Sunscape series films with qualifying SHGC ratings meet SRP Business Solutions and APS rebate program requirements. We provide the NFRC data sheets required for rebate applications during your free estimate." },
+      { question: "Does Madico film qualify for SRP or APS rebates?", answer: "Select Madico Sunscape series films with qualifying SHGC ratings meet SRP Business Solutions rebate program requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide the NFRC data sheets required for rebate applications during your free estimate." },
       { question: "What Madico films do you install in Phoenix and Scottsdale?", answer: "We install the Madico Sunscape ceramic series for commercial solar control and the Madico decorative series for tenant improvement and medical privacy applications. Both lines are available for residential and commercial projects across the Phoenix metro." },
       { question: "Is Madico window film durable in Arizona's extreme heat?", answer: "Yes. Madico uses sputtered metal and dielectric construction that handles Arizona's 115°F heat loads without delamination. The Sunscape ceramic series is specifically rated for high-solar-load climates and carries a lifetime residential warranty." }
     ]
@@ -315,7 +315,7 @@ export const brands = [
       tech: "Year-Round Low-E"
     },
     arizonaNote: "EnerLogic is our specification for Arizona properties where dual-season performance matters. For Phoenix and Scottsdale homes, EnerLogic 35 reduces summer cooling loads by blocking solar heat gain while the low-e coating retains interior heat on winter nights — when Phoenix temperatures drop to 35–45°F. For Flagstaff, Prescott, Sedona, and other high-elevation Arizona properties where heating costs are significant, EnerLogic delivers the strongest year-round ROI of any window film we install. Authorized Arizona installer — free estimate at (480) 788-1591.",
-    bestFor: ["Year-round energy savings", "High-elevation Arizona — Flagstaff, Prescott, Sedona", "Phoenix homes with high heating bills", "Dual-season performance", "Low-e glass compatible installs", "SRP and APS rebate-qualifying projects"],
+    bestFor: ["Year-round energy savings", "High-elevation Arizona — Flagstaff, Prescott, Sedona", "Phoenix homes with high heating bills", "Dual-season performance", "Low-e glass compatible installs", "SRP rebate-qualifying projects"],
     filmSeries: [
       { name: "EnerLogic 35", description: "Dual-season low-e film with 35% VLT. Reduces solar heat gain in Arizona summers, retains interior heat in winter nights. Primary specification for Phoenix and Scottsdale residential." },
       { name: "EnerLogic 20", description: "Higher heat rejection version — 20% VLT. South and west-facing glass in extreme heat zones. Maximum summer performance with winter heat retention." },
@@ -324,7 +324,7 @@ export const brands = [
     faqs: [
       { question: "Does EnerLogic film work in Arizona winters?", answer: "Yes — EnerLogic low-e technology reflects interior heat back into the room in winter, reducing heating costs. For Phoenix this benefit is meaningful on nights when temperatures drop to 35–45°F. For Flagstaff, Prescott, and Sedona where winter heating costs are significant, EnerLogic delivers measurable year-round ROI that standard solar films cannot match." },
       { question: "What is the difference between EnerLogic and standard solar film?", answer: "Standard solar films reject summer heat only — they have no winter performance benefit. EnerLogic's low-e coating provides dual-season performance: blocking solar heat gain in summer and reflecting interior heat back into the room in winter. For Arizona properties at elevation or with high heating bills, this dual-season benefit significantly improves the ROI calculation." },
-      { question: "Does EnerLogic qualify for SRP or APS energy rebates in Arizona?", answer: "EnerLogic films may qualify for SRP Business Solutions and APS energy efficiency rebate programs depending on the specific film's SHGC rating and your property type. We review qualifying films and provide the NFRC data sheets needed for rebate applications during your free estimate. Call (480) 788-1591." },
+      { question: "Does EnerLogic qualify for SRP or APS energy rebates in Arizona?", answer: "EnerLogic films may qualify for SRP Business Solutions rebate programs depending on the specific film's SHGC rating and your property type. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We review qualifying films and provide the NFRC data sheets needed for rebate applications during your free estimate. Call (480) 788-1591." },
       { question: "Is EnerLogic worth it for a Phoenix home?", answer: "Yes — especially for homes with high winter heating bills or west and south-facing glass. EnerLogic 35 blocks summer solar heat like a standard ceramic film while adding low-e winter performance. For most Phoenix homes the dual-season benefit adds 15–25% to the overall energy savings ROI compared to solar-only film." },
       { question: "Where is EnerLogic window film installed in Arizona?", answer: "Arizona House of Film installs EnerLogic window film throughout Phoenix, Scottsdale, Tempe, Chandler, Gilbert, and the full Arizona metro including high-elevation communities like Flagstaff, Prescott, and Sedona. Licensed ROC #314088. Free estimates — call (480) 788-1591." }
     ]
@@ -592,7 +592,7 @@ export const brands = [
     description: "Solar Gard's flagship spectrally selective architectural film line — high visible light transmission with aggressive solar heat gain rejection for commercial glazing.",
     url: "https://www.solargard.com/architectural-films/panorama/",
     relatedFilms: ["commercial", "energy-saving", "solar"],
-    arizonaNote: "Panorama is our go-to spectrally selective film for Phoenix and Scottsdale commercial perimeters where tenants demand maximum daylight without the heat. Carries full NFRC certification for COMcheck compliance and SRP/APS energy rebate documentation.",
+    arizonaNote: "Panorama is our go-to spectrally selective film for Phoenix and Scottsdale commercial perimeters where tenants demand maximum daylight without the heat. Carries full NFRC certification for COMcheck compliance and SRP energy rebate documentation.",
     bestFor: ["Commercial perimeter glazing", "High-VLT solar control", "NFRC-rated installs", "Energy rebate compliance"],
     filmSeries: [
       { name: "Panorama Solar Bronze", description: "Bronze-tinted spectrally selective film for hot Arizona facades requiring aggressive heat rejection." },
@@ -601,7 +601,7 @@ export const brands = [
     ],
     faqs: [
       { question: "Is Panorama window film made by Solar Gard?", answer: "Yes — Panorama is Solar Gard's premium spectrally selective architectural film line, manufactured by Saint-Gobain Performance Plastics. Arizona House of Film is an authorized Solar Gard installer in Phoenix and Scottsdale." },
-      { question: "Does Panorama film qualify for SRP and APS energy rebates?", answer: "Yes. Panorama films carry NFRC certification with documented SHGC and U-factor values that meet SRP and APS commercial energy rebate requirements. We provide all compliance documentation with every install." }
+      { question: "Does Panorama film qualify for SRP and APS energy rebates?", answer: "Yes. Panorama films carry NFRC certification with documented SHGC and U-factor values that meet SRP commercial energy rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide all compliance documentation with every install." }
     ]
   },
   {
@@ -697,8 +697,8 @@ export const brands = [
       warranty: "Lifetime Residential",
       tech: "Nano-Ceramic + Dual-Reflective"
     },
-    arizonaNote: "LLumar is our primary commercial spec when the project needs NFRC documentation for SRP/APS rebate applications or COMcheck compliance. CTX nano-ceramic handles high-end residential without signal interference, ATC is the workhorse non-reflective ceramic, and Affinity dual-reflective covers daytime-privacy commercial storefronts.",
-    bestFor: ["NFRC-documented commercial projects", "SRP/APS energy rebates", "HOA-friendly residential", "Signal-sensitive installations", "Dual-pane safe applications"],
+    arizonaNote: "LLumar is our primary commercial spec when the project needs NFRC documentation for SRP rebate applications or COMcheck compliance. CTX nano-ceramic handles high-end residential without signal interference, ATC is the workhorse non-reflective ceramic, and Affinity dual-reflective covers daytime-privacy commercial storefronts.",
+    bestFor: ["NFRC-documented commercial projects", "SRP energy rebates", "HOA-friendly residential", "Signal-sensitive installations", "Dual-pane safe applications"],
     highlights: [
       "CTX nano-ceramic — signal-friendly high performance",
       "ATC ceramic — non-reflective heat rejection",
@@ -716,7 +716,7 @@ export const brands = [
     faqs: [
       { question: "Is LLumar made by Eastman?", answer: "Yes. LLumar is manufactured by Eastman Performance Films in Martinsville, Virginia. Eastman also makes Vista (premium residential), SunTek (high-performance), and several automotive lines. Arizona House of Film is an authorized LLumar installer." },
       { question: "Does LLumar CTX film interfere with GPS or cellular signals?", answer: "No. CTX nano-ceramic is non-metallic and does not interfere with GPS, cellular, WiFi, or Bluetooth signals. This makes it the preferred LLumar choice for corporate offices, medical facilities, and homes with heavy signal-dependent devices." },
-      { question: "Does LLumar qualify for SRP or APS rebates in Arizona?", answer: "Select LLumar commercial films with qualifying SHGC ratings meet SRP Business Solutions and APS energy efficiency rebate requirements. We provide NFRC-rated data sheets during the free estimate." }
+      { question: "Does LLumar qualify for SRP or APS rebates in Arizona?", answer: "Select LLumar commercial films with qualifying SHGC ratings meet SRP Business Solutions rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC-rated data sheets during the free estimate." }
     ]
   },
   {

@@ -80,7 +80,7 @@ const faqSchema = {
       name: "Does commercial window film qualify for Arizona utility rebates?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes. SRP and APS offer commercial rebate programs for qualifying energy-saving window film installations. We provide all required documentation and can help you navigate the rebate application process. Ask our team during your free site assessment.",
+        text: "Yes. SRP offers a commercial rebate program for qualifying energy-saving window film installations. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide all required documentation and can help you navigate the rebate application process. Ask our team during your free site assessment.",
       },
     },
   ],

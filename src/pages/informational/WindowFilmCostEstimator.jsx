@@ -267,7 +267,7 @@ export default function WindowFilmCostEstimator() {
         name: "Are there rebates for window film in Arizona?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "SRP and APS rebate programs may apply to qualifying solar control and dual reflective film installations. We provide the NFRC documentation required for rebate applications. Ask about eligible films during your free estimate.",
+          text: "SRP rebate programs may apply to qualifying solar control and dual reflective film installations. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide the NFRC documentation required for rebate applications. Ask about eligible films during your free estimate.",
         },
       },
       {
@@ -295,7 +295,7 @@ export default function WindowFilmCostEstimator() {
         <title>Window Film Cost Estimator — Arizona Pricing Calculator | ROC #314088</title>
         <meta
           name="description"
-          content="Estimate your window film installation cost in Arizona. Compare solar, dual reflective, security, and decorative film average pricing per sq ft. SRP & APS rebate eligible. Free calculator."
+          content="Estimate your window film installation cost in Arizona. Compare solar, dual reflective, security, and decorative film average pricing per sq ft. SRP rebate eligible. Free calculator."
         />
         <link rel="canonical" href="https://arizonahouseoffilm.com/window-film-cost-estimator" />
         <meta property="og:title" content="Window Film Cost Estimator — Arizona Pricing Calculator" />
@@ -632,7 +632,7 @@ export default function WindowFilmCostEstimator() {
                         <div style={{ fontSize: "10px", color: "#555", marginTop: "2px" }}>avg. installed</div>
                         {(film.srpEligible || film.apsEligible) && (
                           <div style={{ fontSize: "10px", color: "#4a7a52", marginTop: "2px" }}>
-                            SRP/APS rebate eligible
+                            SRP rebate eligible
                           </div>
                         )}
                       </div>
@@ -830,8 +830,8 @@ export default function WindowFilmCostEstimator() {
                     color: "#5a9a62",
                   }}
                 >
-                  ⚡ SRP & APS rebate programs may apply to qualifying film installations — ask about eligible
-                  films during your free estimate.
+                  ⚡ SRP rebate programs may apply to qualifying film installations — ask about eligible
+              films during your free estimate. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.
                 </div>
               )}
 
@@ -1081,7 +1081,7 @@ export default function WindowFilmCostEstimator() {
           </Link>
           <span style={{ color: "#333" }}> · </span>
           <Link to="/window-film-energy-rebates-arizona" style={{ color: "#6b8f71", textDecoration: "none" }}>
-            SRP & APS Rebates
+            SRP Rebates & APS Credit
           </Link>
           <span style={{ color: "#333" }}> · </span>
           <Link to="/best-window-film-arizona-heat" style={{ color: "#6b8f71", textDecoration: "none" }}>

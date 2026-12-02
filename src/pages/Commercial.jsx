@@ -263,7 +263,7 @@ const Commercial = () => {
         "Sun Eagle Corporation",
       ],
       solution:
-        "Bulk pricing for 10+ units, consistent ceramic film specification, SRP/APS energy rebates",
+        "Bulk pricing for 10+ units, consistent ceramic film specification, SRP energy rebates, APS $1/sq ft invoice credit",
     },
   ];
 
@@ -522,7 +522,7 @@ const Commercial = () => {
           <div className="max-w-7xl mx-auto px-6 lg:px-8">
             <h2 className="text-3xl font-black uppercase tracking-tighter mb-8">Energy Savings for Arizona Businesses</h2>
             <p className="text-white/90 text-lg font-medium leading-relaxed max-w-4xl mb-10">
-              Commercial buildings in Arizona can reduce cooling costs by 20–30% with solar control window film. For a 10,000 sq ft office building, that translates to $3,000–$8,000 in annual energy savings. SRP and APS offer commercial rebate programs for qualifying installations.
+              Commercial buildings in Arizona can reduce cooling costs by 20–30% with solar control window film. For a 10,000 sq ft office building, that translates to $3,000–$8,000 in annual energy savings. SRP offers a commercial rebate program for qualifying installations. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.
             </p>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
               {[
@@ -572,7 +572,7 @@ const Commercial = () => {
               <div className="bg-slate-900 border border-slate-800 p-8">
                 <h3 className="text-lg font-black text-white uppercase mb-4">Utility Rebate Expertise</h3>
                 <p className="text-slate-400 text-sm leading-relaxed font-medium">
-                  We help commercial clients navigate SRP and APS commercial rebate programs — often securing thousands in cash back for qualifying energy-efficient film upgrades. We handle the documentation and submit on your behalf.
+                  We help commercial clients navigate SRP commercial rebate programs — often securing thousands in cash back for qualifying energy-efficient film upgrades. We handle the documentation and submit on your behalf. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.
                 </p>
               </div>
               <div className="bg-slate-900 border border-slate-800 p-8">
@@ -714,7 +714,7 @@ const Commercial = () => {
               </table>
             </div>
             <p className="text-slate-500 text-sm leading-relaxed">
-              All projects quoted after free site assessment. Licensed ROC #314088. We provide NFRC documentation, energy rebate support for SRP and APS programs, and full project closeout packages for GC and institutional clients.
+              All projects quoted after free site assessment. Licensed ROC #314088. We provide NFRC documentation, energy rebate support for SRP programs, a $1 per sq ft invoice credit for APS customers, and full project closeout packages for GC and institutional clients.
             </p>
           </div>
         </section>

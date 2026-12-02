@@ -96,7 +96,7 @@ const ResidentialPhoenix = () => {
         name: 'What is the SRP window film rebate for Phoenix homes?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'SRP (Salt River Project) offers $0.75-$1.00 per square foot rebate on qualifying NFRC-certified residential window film installations. Arizona House of Film provides all required NFRC documentation, manufacturer spec sheets, and installed square footage verification for your SRP rebate application. Homeowners submit directly to SRP after installation and receive rebate checks within 4-8 weeks. Typical Phoenix home rebate: $150-$400.',
+          text: 'SRP (Salt River Project) offers $1 per sq ft rebate on qualifying NFRC-certified residential window film installations. Arizona House of Film provides all required NFRC documentation, manufacturer spec sheets, and installed square footage verification for your SRP rebate application. Homeowners submit directly to SRP after installation and receive rebate checks within 4-8 weeks. Typical Phoenix home rebate: $150-$400.',
         },
       },
       {
@@ -373,7 +373,7 @@ const ResidentialPhoenix = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div>
                 <p className="text-green-100 text-base md:text-lg leading-relaxed font-medium mb-4">
-                  Salt River Project (SRP) offers residential rebates for qualifying window film installations — typically <strong>$0.75–$1.00 per square foot</strong> for NFRC-certified solar control film.
+                  Salt River Project (SRP) offers residential rebates for qualifying window film installations — typically <strong>$1 per sq ft</strong> for NFRC-certified solar control film.
                 </p>
                 <p className="text-green-100 text-base md:text-lg leading-relaxed font-medium mb-4">
                   Arizona House of Film provides all required documentation for SRP rebate applications including NFRC certification labels, manufacturer spec sheets, and installed square footage verification.

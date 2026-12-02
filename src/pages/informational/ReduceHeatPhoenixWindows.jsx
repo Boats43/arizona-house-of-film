@@ -21,7 +21,7 @@ export default function ReduceHeatPhoenixWindows() {
       {
         "@type": "Question",
         "name": "Does window film for heat reduction qualify for SRP or APS rebates in Phoenix?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying nano-ceramic and spectrally selective window film installations meet SRP Business Solutions and APS energy efficiency rebate requirements. We provide NFRC-rated data sheets for rebate applications during your free estimate. Call (480) 788-1591." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying nano-ceramic and spectrally selective window film installations meet SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC-rated data sheets for rebate applications during your free estimate. Call (480) 788-1591." }
       },
       {
         "@type": "Question",
@@ -74,7 +74,7 @@ export default function ReduceHeatPhoenixWindows() {
             <li><strong>10–15°F reduction</strong> in temperature near south and west-facing windows</li>
             <li><strong>$250–$725 annual reduction</strong> in cooling costs for an average Phoenix home</li>
             <li><strong>HVAC runtime reduction of 20–30%</strong> during peak summer months</li>
-            <li><strong>SRP and APS utility rebates</strong> available for qualifying installations — reducing effective installation cost</li>
+            <li><strong>SRP utility rebates</strong> available for qualifying installations — reducing effective installation cost. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</li>
           </ul>
         </section>
 
@@ -92,7 +92,7 @@ export default function ReduceHeatPhoenixWindows() {
         <section className="mb-12">
           <h2 className="text-2xl font-black uppercase tracking-tight mb-4">Heat Reduction for Phoenix Commercial Buildings</h2>
           <p className="text-lg text-slate-700 mb-4">Commercial properties in Phoenix face the same solar heat problems at a larger scale — with the added complexity of building codes, COMcheck compliance, and NFRC documentation requirements. We install commercial-grade solar control film for office buildings, retail centers, medical facilities, and government buildings throughout Phoenix.</p>
-          <p className="text-lg text-slate-700">All commercial installations include NFRC data sheets for SRP Business Solutions and APS energy efficiency rebate applications. Licensed ROC #314088.</p>
+          <p className="text-lg text-slate-700">All commercial installations include NFRC data sheets for SRP Business Solutions energy efficiency rebate applications. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Licensed ROC #314088.</p>
         </section>
 
         <section className="mb-12">

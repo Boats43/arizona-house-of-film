@@ -39,7 +39,7 @@ export default function CommercialWindowTintingPeoria() {
         name: 'Does commercial window film in Peoria qualify for SRP or APS rebates?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. Qualifying commercial window film installations in Peoria meet SRP Business Solutions and APS energy efficiency rebate requirements. We provide NFRC-rated data sheets for rebate applications during your free estimate.',
+          text: 'Yes. Qualifying commercial window film installations in Peoria meet SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC-rated data sheets for SRP rebate applications during your free estimate.',
         },
       },
       {
@@ -168,7 +168,7 @@ export default function CommercialWindowTintingPeoria() {
                   <h3 className="text-base font-black text-slate-950 uppercase">Energy Rebates</h3>
                 </div>
                 <p className="text-slate-600 text-sm leading-relaxed">
-                  Qualifying commercial window film installations in Peoria meet SRP Business Solutions and APS energy efficiency rebate requirements. We provide NFRC-rated data sheets and assist with rebate applications — documenting projected energy savings for your building.
+                  Qualifying commercial window film installations in Peoria meet SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC-rated data sheets and assist with rebate applications — documenting projected energy savings for your building.
                 </p>
               </div>
               <div className="bg-slate-50 border-l-4 border-green-500 p-8">

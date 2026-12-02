@@ -65,7 +65,7 @@ const WindowTintingPhoenix = () => {
         name: 'Does window tinting reduce air conditioning costs in Phoenix?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. Quality window tinting reduces solar heat gain through glass, which is one of the largest sources of cooling load in Phoenix homes. High-performance solar control films can reduce heat gain through glass by 50–80%, directly lowering air conditioning demand during peak summer months. Some Arizona utility providers including SRP and APS offer rebates for qualifying energy-efficient window film installations.',
+          text: 'Yes. Quality window tinting reduces solar heat gain through glass, which is one of the largest sources of cooling load in Phoenix homes. High-performance solar control films can reduce heat gain through glass by 50–80%, directly lowering air conditioning demand during peak summer months. Some Arizona utility providers including SRP, offer rebates for qualifying energy-efficient window film installations. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.',
         },
       },
       {

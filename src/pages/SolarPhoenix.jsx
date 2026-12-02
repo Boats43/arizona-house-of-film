@@ -111,7 +111,7 @@ const SolarPhoenix = () => {
     { icon: Zap,         title: 'New Construction',     body: 'Builder glass solar control. Film at fraction of window upgrade cost. Pre-move-in or post-occupancy.' },
     { icon: Shield,      title: 'HOA Communities',      body: 'Multi-home coordinated installs. Uniform film spec. HOA approval support and documentation.' },
     { icon: Eye,         title: 'Retail & Restaurant',  body: 'Storefront solar control without excessive reflectivity. Patron comfort, merchandise UV protection, lower cooling costs.' },
-    { icon: BarChart2,   title: 'Energy Audit Support', body: 'Before/after thermal documentation. APS/SRP utility rebate project support. Energy savings reporting.' },
+    { icon: BarChart2,   title: 'Energy Audit Support', body: 'Before/after thermal documentation. SRP utility rebate project support. Energy savings reporting.' },
   ];
 
   const projects = [
@@ -266,7 +266,7 @@ const SolarPhoenix = () => {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
               <div>
                 <p className="text-green-100 text-base md:text-lg leading-relaxed font-medium mb-4">
-                  Salt River Project (SRP) offers commercial and residential rebates for qualifying window film installations — typically <strong>$0.75–$1.00 per square foot</strong> for NFRC-certified solar control film.
+                  Salt River Project (SRP) offers commercial and residential rebates for qualifying window film installations — <strong>$1 per sq ft</strong> for residential NFRC-certified solar control film.
                 </p>
                 <p className="text-green-100 text-base md:text-lg leading-relaxed font-medium mb-4">
                   Arizona House of Film provides all required documentation for SRP rebate applications including NFRC certification labels, manufacturer spec sheets, and installed square footage verification.
@@ -376,7 +376,7 @@ const SolarPhoenix = () => {
               </table>
             </div>
             <p className="text-slate-400 text-sm mt-6 text-center">
-              All film types block 99%+ UV and qualify for SRP/APS energy efficiency rebates when NFRC-certified. Arizona House of Film provides detailed spec sheets and performance data for every installation.
+              All film types block 99%+ UV and qualify for SRP energy efficiency rebates when NFRC-certified. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Arizona House of Film provides detailed spec sheets and performance data for every installation.
             </p>
           </div>
         </section>

@@ -17,7 +17,7 @@ function getPageContext() {
   };
   if (path.includes('/energy-rebates')) return {
     trigger: 'auto', delay: 12000,
-    opener: "The SRP rebate deadline is April 30, 2026. Are you an SRP customer? I can tell you exactly which films qualify.",
+    opener: "SRP rebate deadline: installed by April 30, 2027; submit within 6 months of installation. Are you an SRP customer? I can tell you exactly which films qualify.",
   };
   if (path.includes('/security-film-vs-tempered') || path.includes('/shatterproof')) return {
     trigger: 'auto', delay: 15000,

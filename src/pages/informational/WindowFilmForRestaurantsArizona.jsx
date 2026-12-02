@@ -26,7 +26,7 @@ export default function WindowFilmForRestaurantsArizona() {
       {
         "@type": "Question",
         "name": "Does restaurant window film qualify for SRP or APS energy rebates in Arizona?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying solar control film on Arizona restaurant commercial properties meets SRP Business Solutions and APS energy efficiency rebate requirements. We provide NFRC documentation for rebate applications during your free estimate." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying solar control film on Arizona restaurant commercial properties meets SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC documentation for rebate applications during your free estimate." }
       }
     ]
   };
@@ -83,7 +83,7 @@ export default function WindowFilmForRestaurantsArizona() {
 
         <section className="mb-12">
           <h2 className="text-2xl font-black uppercase tracking-tight mb-4">Cost of Restaurant Window Film in Arizona</h2>
-          <p className="text-lg text-slate-700 mb-4">Restaurant window film is quoted by scope, glass area, and film specification. Most restaurant installations are completed in one day with minimal disruption to operations. SRP and APS energy rebates apply to qualifying solar control installations. Contact us for a free on-site assessment and estimate.</p>
+          <p className="text-lg text-slate-700 mb-4">Restaurant window film is quoted by scope, glass area, and film specification. Most restaurant installations are completed in one day with minimal disruption to operations. SRP energy rebates apply to qualifying solar control installations. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Contact us for a free on-site assessment and estimate.</p>
         </section>
 
         <EstimatorCTA />

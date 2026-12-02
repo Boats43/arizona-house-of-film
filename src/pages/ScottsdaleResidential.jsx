@@ -378,7 +378,7 @@ const ScottsdaleResidential = () => {
               </div>
             </div>
             <p className="text-slate-600 text-sm">
-              SRP and APS residential energy rebates available for qualifying Scottsdale film installations. We provide NFRC documentation. Customers submit directly to their utility provider.
+              SRP residential energy rebates available for qualifying Scottsdale film installations. We provide NFRC documentation. Customers submit directly to SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.
             </p>
           </div>
         </section>
@@ -563,7 +563,7 @@ const ScottsdaleResidential = () => {
               on the primary west and south-facing glass of a Scottsdale home typically reduces cooling
               load by 20–30%. On a home running $300–$500/month in summer cooling costs, that is
               $60–$150/month in savings — a typical payback period of 18–36 months depending on
-              installation scope. SRP and APS both offer energy efficiency rebates. Ask about
+              installation scope. SRP offers energy efficiency rebates. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Ask about
               rebate eligibility during your free on-site estimate.
             </p>
           </div>

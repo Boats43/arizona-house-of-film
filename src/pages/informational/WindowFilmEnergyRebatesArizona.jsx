@@ -16,7 +16,7 @@ const faqSchema = {
       name: "Do I qualify for a window film rebate in Arizona?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes — if you are an SRP or APS customer and install qualifying window film on west, south, or east-facing windows. Films must meet SHGC performance thresholds. North-facing windows do not qualify. Arizona House of Film identifies eligible windows and films during your free assessment.",
+        text: "Yes — if you are an SRP customer and install qualifying window film on west, south, or east-facing windows. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Films must meet SHGC performance thresholds. North-facing windows do not qualify. Arizona House of Film identifies eligible windows and films during your free assessment.",
       },
     },
     {
@@ -24,7 +24,7 @@ const faqSchema = {
       name: "How much is the SRP window film rebate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "SRP offers $1.00 per square foot for residential customers and $0.60 per square foot for commercial customers on qualifying window film installations. The rebate is paid directly by SRP after you submit your application with NFRC documentation.",
+        text: "SRP offers $1.00 per square foot for residential customers on qualifying window film installations. SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP. The rebate is paid directly by SRP after you submit your application with NFRC documentation.",
       },
     },
     {
@@ -32,7 +32,7 @@ const faqSchema = {
       name: "Does APS offer a window film rebate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "APS does not currently offer a direct window film rebate. However, Arizona House of Film honors a $1.00 per square foot credit applied directly to your invoice for APS customers — both residential and commercial.",
+        text: "APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. This applies to both residential and commercial customers.",
       },
     },
     {
@@ -75,7 +75,7 @@ export default function WindowFilmEnergyRebatesArizona() {
 
   const rebatePerSqFt =
     selectedUtility === "srp" && customerType === "commercial"
-      ? 0.6
+      ? 0.75
       : 1.0;
 
   const rebateAmount = sqFtNum * rebatePerSqFt;
@@ -121,7 +121,7 @@ export default function WindowFilmEnergyRebatesArizona() {
         <title>SRP Window Film Rebate Calculator Arizona | $1/sq ft | ROC #314088</title>
         <meta
           name="description"
-          content="SRP customers save $1 per sq ft on qualifying window film. APS customers — Arizona House of Film honors $1/sq ft directly. Calculate your rebate instantly. Licensed ROC #314088."
+          content="SRP customers save $1 per sq ft on qualifying window film. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Calculate your rebate instantly. Licensed ROC #314088."
         />
         <link
           rel="canonical"
@@ -130,7 +130,7 @@ export default function WindowFilmEnergyRebatesArizona() {
         <meta property="og:title" content="SRP Window Film Rebate Calculator Arizona | $1/sq ft" />
         <meta
           property="og:description"
-          content="SRP customers save $1 per sq ft on qualifying window film. APS customers — Arizona House of Film honors $1/sq ft directly. Calculate your rebate instantly."
+          content="SRP customers save $1 per sq ft on qualifying window film. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Calculate your rebate instantly."
         />
         <meta
           property="og:url"
@@ -142,7 +142,7 @@ export default function WindowFilmEnergyRebatesArizona() {
         <meta name="twitter:title" content="SRP Window Film Rebate Calculator Arizona | $1/sq ft" />
         <meta
           name="twitter:description"
-          content="SRP customers save $1 per sq ft on qualifying window film. APS customers receive $1/sq ft AHOF credit. Calculate instantly."
+          content="SRP customers save $1 per sq ft on qualifying window film. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Calculate instantly."
         />
         <meta name="twitter:image" content="https://arizonahouseoffilm.com/og-image.jpg" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
@@ -165,8 +165,7 @@ export default function WindowFilmEnergyRebatesArizona() {
             Arizona Window Film Rebate Calculator
           </h1>
           <p className="text-lg text-slate-700 mb-6">
-            SRP customers receive $1/sq ft from SRP. APS customers receive $1/sq ft directly from
-            Arizona House of Film. Calculate your savings instantly.
+            SRP customers receive $1/sq ft from SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Calculate your savings instantly.
           </p>
           <div className="flex flex-wrap gap-3 mb-4">
             <span className="inline-block bg-green-100 text-green-800 font-bold text-sm px-4 py-2 rounded-full">
@@ -218,7 +217,7 @@ export default function WindowFilmEnergyRebatesArizona() {
               >
                 <span className="block text-lg font-black">APS Customer</span>
                 <span className="block text-sm text-slate-600 mt-1">
-                  Rebate credited by Arizona House of Film — $1/sq ft applied to your invoice
+                  APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.
                 </span>
               </button>
             </div>
@@ -252,7 +251,7 @@ export default function WindowFilmEnergyRebatesArizona() {
               </div>
               {customerType === "commercial" && (
                 <p className="text-sm text-slate-500 mt-3">
-                  Commercial SRP rate: $0.60/sq ft from SRP | APS: $1/sq ft AHOF credit
+                  SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.
                 </p>
               )}
             </div>
@@ -599,7 +598,7 @@ export default function WindowFilmEnergyRebatesArizona() {
                 </tr>
                 <tr>
                   <td className="border border-slate-200 px-4 py-3 font-semibold">Commercial film rebate</td>
-                  <td className="border border-slate-200 px-4 py-3">$0.60/sq ft</td>
+                  <td className="border border-slate-200 px-4 py-3">SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP.</td>
                   <td className="border border-slate-200 px-4 py-3">$1/sq ft AHOF credit</td>
                 </tr>
                 <tr>

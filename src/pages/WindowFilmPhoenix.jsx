@@ -44,7 +44,7 @@ const WindowFilmPhoenix = () => {
     },
     {
       question: 'Does window film qualify for SRP or APS rebates in Phoenix?',
-      answer: 'Yes. SRP residential customers may qualify for $1 per square foot on qualifying solar films. SRP commercial customers qualify for $0.60 per square foot. APS customers may qualify for energy efficiency credits. Arizona House of Film provides all NFRC documentation required for rebate applications.',
+      answer: 'Yes. SRP residential customers may qualify for $1 per square foot on qualifying solar films. SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Arizona House of Film provides all NFRC documentation required for SRP rebate applications.',
     },
     {
       question: 'How long does window film last in Phoenix?',
@@ -124,7 +124,7 @@ const WindowFilmPhoenix = () => {
     {
       icon: Zap,
       title: 'Energy Saving Film',
-      desc: 'NFRC-certified films qualifying for SRP and APS energy rebates. Reduces HVAC load and extends equipment life.',
+      desc: 'NFRC-certified films qualifying for SRP energy rebates. Reduces HVAC load and extends equipment life.',
       link: '/energy-saving-window-films',
       linkText: 'Energy Film & Rebates \u2192',
     },
@@ -396,7 +396,7 @@ const WindowFilmPhoenix = () => {
               ))}
             </div>
             <p className="text-slate-600 text-sm">
-              SRP and APS energy rebates available for qualifying installations. Free on-site estimate &mdash; call{' '}
+              SRP energy rebates available for qualifying installations. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Free on-site estimate &mdash; call{' '}
               <a href="tel:480-788-1591" className="text-green-700 font-bold">(480) 788-1591</a> or{' '}
               <Link to="/get-a-quote" className="text-green-700 font-bold underline">request a quote online</Link>.
             </p>

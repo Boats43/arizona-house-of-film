@@ -112,7 +112,7 @@ const ScottsdaleCommercial = () => {
         name: 'Does commercial window film in Scottsdale qualify for SRP or APS rebates?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. Qualifying commercial window film installations in Scottsdale meet SRP Business Solutions and APS energy efficiency rebate requirements. Arizona House of Film provides NFRC-rated data sheets required for rebate applications. Customers submit directly to their utility provider.',
+          text: 'Yes. Qualifying commercial window film installations in Scottsdale meet SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Arizona House of Film provides NFRC-rated data sheets required for rebate applications. Customers submit directly to their utility provider.',
         },
       },
       {
@@ -507,7 +507,7 @@ const ScottsdaleCommercial = () => {
                 <div className="text-sm text-slate-600">Multi-story office, full building perimeter, hospitality properties. Custom specification required.</div>
               </div>
             </div>
-            <p className="text-slate-600 text-sm">SRP Business Solutions and APS energy efficiency rebates available for qualifying Scottsdale commercial installations. We provide NFRC documentation. Customers submit directly to their utility provider.</p>
+            <p className="text-slate-600 text-sm">SRP Business Solutions energy efficiency rebates available for qualifying Scottsdale commercial installations. We provide NFRC documentation. Customers submit directly to SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
           </div>
         </section>
 

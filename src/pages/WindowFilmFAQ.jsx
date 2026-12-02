@@ -109,15 +109,11 @@ const sections = [
     faqs: [
       {
         q: 'What is the SRP window film rebate?',
-        a: <>SRP Business Solutions offers <strong>$1 per square foot</strong> on qualifying solar film installations for commercial properties. Film must meet SHGC ≤ 0.45 and be NFRC-rated. Arizona House of Film provides the required NFRC technical data sheets for rebate applications. The current deadline is April 30, 2026. Learn more on our <Link to="/window-film-energy-rebates-arizona" className="text-blue-700 underline hover:text-blue-900">energy rebates page</Link>.</>,
+        a: <>SRP Business Solutions offers <strong>$1 per square foot</strong> on qualifying solar film installations for commercial properties. Film must meet SHGC ≤ 0.45 and be NFRC-rated. Arizona House of Film provides the required NFRC technical data sheets for rebate applications. Current deadline: installed by April 30, 2027; submit within 6 months of installation. Learn more on our <Link to="/window-film-energy-rebates-arizona" className="text-blue-700 underline hover:text-blue-900">energy rebates page</Link>.</>,
       },
       {
         q: 'Does window film qualify for APS rebates?',
-        a: <>APS offers energy efficiency credits for qualifying window film installations. Arizona House of Film honors $1 per square foot APS credit on invoice for qualifying commercial projects. Film must meet energy efficiency thresholds. We provide NFRC-rated documentation required for APS rebate applications.</>,
-      },
-      {
-        q: 'Does window film qualify for the federal tax credit?',
-        a: <>Qualifying energy-efficient window film may be eligible for the <strong>federal 30% energy efficiency tax credit</strong> up to $600 for residential installations. The film must meet IRS energy efficiency requirements. Consult your tax advisor to confirm eligibility for your specific installation.</>,
+        a: <>APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</>,
       },
       {
         q: 'What NFRC rating is needed for SRP rebates?',
@@ -143,7 +139,7 @@ const sections = [
       },
       {
         q: 'What is SunTek window film?',
-        a: <><Link to="/brands/suntek" className="text-blue-700 underline hover:text-blue-900">SunTek</Link> is a premium window film brand known for its CXP ceramic series and carbon films. Arizona House of Film carries SunTek in stock for same-week residential and commercial installations. SunTek films are NFRC-certified and SRP/APS rebate eligible.</>,
+        a: <><Link to="/brands/suntek" className="text-blue-700 underline hover:text-blue-900">SunTek</Link> is a premium window film brand known for its CXP ceramic series and carbon films. Arizona House of Film carries SunTek in stock for same-week residential and commercial installations. SunTek films are NFRC-certified and SRP rebate eligible.</>,
       },
     ],
   },

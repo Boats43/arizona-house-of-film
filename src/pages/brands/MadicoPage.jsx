@@ -41,7 +41,7 @@ const MadicoPage = () => {
     },
     {
       question: 'Does Madico window film qualify for the SRP rebate?',
-      answer: 'Yes — qualifying Madico solar control films with SHGC of 0.45 or lower qualify for the SRP residential rebate of $1 per square foot. Arizona House of Film provides all required NFRC documentation. Commercial SRP customers qualify for $0.60 per square foot.',
+      answer: 'Yes — qualifying Madico solar control films with SHGC of 0.45 or lower qualify for the SRP residential rebate of $1 per square foot. Arizona House of Film provides all required NFRC documentation. SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP.',
     },
     {
       question: 'What warranty does Madico window film carry?',

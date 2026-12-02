@@ -20,7 +20,7 @@ export default function HighRiseCommercialWindowTintingPhoenix() {
       {
         "@type": "Question",
         "name": "Does high-rise window film qualify for energy rebates in Arizona?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying commercial films installed on high-rise buildings can qualify for SRP Business Solutions and APS energy efficiency rebate programs. We provide NFRC-certified documentation required for rebate applications." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying commercial films installed on high-rise buildings can qualify for SRP Business Solutions energy efficiency rebate programs. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC-certified documentation required for rebate applications." }
       },
       {
         "@type": "Question",
@@ -64,7 +64,7 @@ export default function HighRiseCommercialWindowTintingPhoenix() {
         <section className="mb-12">
           <h2 className="text-2xl font-black uppercase tracking-tight mb-4">Solar Control for Commercial High-Rises</h2>
           <p className="text-lg text-slate-700 mb-4">Large glass facades on Phoenix high-rises generate extreme heat loads. Spectrally selective films — Solar Gard Panorama, LLumar commercial series — provide aggressive SHGC reduction while maintaining natural light and exterior appearance. NFRC-certified documentation provided for energy code compliance.</p>
-          <p className="text-lg text-slate-700">Qualifying films meet SRP Business Solutions and APS energy efficiency rebate requirements. We identify rebate-eligible specifications during your free commercial assessment.</p>
+          <p className="text-lg text-slate-700">Qualifying films meet SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We identify rebate-eligible specifications during your free commercial assessment.</p>
         </section>
 
         <section className="mb-12">

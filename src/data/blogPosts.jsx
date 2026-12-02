@@ -361,11 +361,11 @@ const allBlogData = [
   <div class="space-y-2 text-sm">
     <div class="flex justify-between py-2 border-b border-green-200 text-green-800">
       <span>SRP rebate rate (qualifying solar film)</span>
-      <span class="font-bold">$0.75–$1.00 per sqft</span>
+      <span class="font-bold">$1 per sq ft</span>
     </div>
     <div class="flex justify-between py-2 border-b border-green-200 text-green-800">
       <span>Typical home — 15 windows (≈200 sqft)</span>
-      <span class="font-bold">$150–$200 cashback</span>
+      <span class="font-bold">$200 cashback</span>
     </div>
     <div class="flex justify-between py-2 border-b border-green-200 text-green-800">
       <span>Requirement</span>
@@ -606,7 +606,7 @@ const allBlogData = [
       },
       {
         question: 'Does SRP or APS offer rebates for window film?',
-        answer: 'While direct residential rebates are rare, the energy savings are substantial. For commercial projects, window film can contribute to LEED certification and other green building incentives.'
+        answer: 'SRP offers window film rebates. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. The energy savings are also substantial. For commercial projects, window film can contribute to LEED certification and other green building incentives.'
       }
     ],
     ctaCity: 'Phoenix'
@@ -702,7 +702,7 @@ const allBlogData = [
     faqs: [
       {
         question: 'What is the SRP window film rebate for 2026?',
-        answer: 'SRP offers $1.00 per square foot for residential customers and $0.60 per square foot for commercial customers who install qualifying solar control window film. The film must have an NFRC-rated SHGC of 0.45 or lower to qualify. Film must be installed by April 30, 2027; submit within 6 months of installation.'
+        answer: 'SRP offers $1.00 per square foot for residential customers who install qualifying solar control window film. SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP. The film must have an NFRC-rated SHGC of 0.45 or lower to qualify. Film must be installed by April 30, 2027; submit within 6 months of installation.'
       },
       {
         question: 'What NFRC rating does window film need for the SRP rebate?',
@@ -710,7 +710,7 @@ const allBlogData = [
       },
       {
         question: 'Does APS offer a window film rebate in 2026?',
-        answer: 'APS offers energy efficiency incentives that may include window film installations meeting specific performance criteria. APS commercial customers may qualify for custom efficiency project rebates. Contact APS directly for current program details — Arizona House of Film provides all required NFRC documentation.'
+        answer: 'APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.'
       },
       {
         question: 'How do I apply for the SRP window film rebate?',
@@ -727,11 +727,11 @@ const allBlogData = [
     ],
     ctaCity: 'Phoenix',
     customContent: `
-    <p class="lead">Salt River Project (SRP) offers window film rebates to Arizona customers who install qualifying solar control film — but the program has specific NFRC requirements, deadlines, and documentation that most homeowners don't know about until it's too late. This guide covers the full 2026 SRP rebate program: what qualifies, how much you get back, the April 30, 2027 install deadline, and exactly how to apply. Arizona House of Film (ROC #314088) has helped hundreds of Phoenix-area property owners navigate SRP and APS rebate applications since 2017.</p>
+    <p class="lead">Salt River Project (SRP) offers window film rebates to Arizona customers who install qualifying solar control film — but the program has specific NFRC requirements, deadlines, and documentation that most homeowners don't know about until it's too late. This guide covers the full 2026 SRP rebate program: what qualifies, how much you get back, the April 30, 2027 install deadline, and exactly how to apply. Arizona House of Film (ROC #314088) has helped hundreds of Phoenix-area property owners navigate SRP rebate applications since 2017. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
 
     <h2>2026 SRP Window Film Rebate — Program Overview</h2>
     <p>SRP's energy efficiency rebate program pays Arizona customers to install solar control window film that reduces cooling loads. The rebate applies to both residential and commercial SRP customers. For the current program cycle, film must be <strong>installed by April 30, 2027; submit within 6 months of installation</strong>. Funding may close earlier if the budget is exhausted.</p>
-    <p>Residential SRP customers receive <strong>$1.00 per square foot</strong> of qualifying film installed. Commercial SRP customers receive <strong>$0.60 per square foot</strong>. For a typical 2,000-square-foot Phoenix home with 300–500 square feet of filmed glass, this translates to $300–$500 back from SRP — often covering 15–25% of total installation cost.</p>
+    <p>Residential SRP customers receive <strong>$1.00 per square foot</strong> of qualifying film installed. SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP. For a typical 2,000-square-foot Phoenix home with 300–500 square feet of filmed glass, this translates to $300–$500 back from SRP — often covering 15–25% of total installation cost.</p>
 
     <h2>NFRC Requirements — What Qualifies</h2>
     <p>Not all window film qualifies for SRP rebates. The critical metric is the <strong>Solar Heat Gain Coefficient (SHGC)</strong>, which must be <strong>0.45 or lower</strong> as certified by the National Fenestration Rating Council (NFRC). This rating measures how much solar heat passes through the filmed glass — lower numbers mean more heat rejection.</p>
@@ -752,9 +752,9 @@ const allBlogData = [
       <li><strong>Receive your rebate</strong> — SRP processes applications within 6–8 weeks. Rebate is credited to your SRP account or mailed as a check.</li>
     </ol>
 
-    <h2>APS Rebate Program — 2026 Details</h2>
-    <p>Arizona Public Service (APS) offers energy efficiency incentives through their commercial and residential programs. While APS does not always list window film as a standalone rebate category, qualifying installations may fall under their <strong>custom efficiency project</strong> program for commercial customers. APS residential customers should contact APS directly for current program details.</p>
-    <p>Arizona House of Film provides NFRC documentation compatible with both SRP and APS programs. If you're an APS customer, we'll help you determine if your project qualifies.</p>
+    <h2>APS Customers — $1 per Sq Ft Invoice Credit</h2>
+    <p>APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
+    <p>Arizona House of Film provides NFRC documentation for SRP rebate applications.</p>
 
     <h2>Which Films Offer the Best Rebate ROI?</h2>
     <p>The highest-value rebate installations combine high heat rejection (low SHGC) with reasonable cost. Based on our Phoenix installations, the best ROI options are:</p>
@@ -782,7 +782,7 @@ const allBlogData = [
     <div class="faq-section space-y-4">
       <div>
         <h3>What is the SRP window film rebate for 2026?</h3>
-        <p>SRP offers $1.00 per square foot for residential customers and $0.60 per square foot for commercial customers who install qualifying solar control window film. The film must have an NFRC-rated SHGC of 0.45 or lower to qualify. Film must be installed by April 30, 2027; submit within 6 months of installation.</p>
+        <p>SRP offers $1.00 per square foot for residential customers who install qualifying solar control window film. SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP. The film must have an NFRC-rated SHGC of 0.45 or lower to qualify. Film must be installed by April 30, 2027; submit within 6 months of installation.</p>
       </div>
       <div>
         <h3>What NFRC rating does window film need for the SRP rebate?</h3>
@@ -790,7 +790,7 @@ const allBlogData = [
       </div>
       <div>
         <h3>Does APS offer a window film rebate in 2026?</h3>
-        <p>APS offers energy efficiency incentives that may include window film installations meeting specific performance criteria. APS commercial customers may qualify for custom efficiency project rebates. Contact APS directly for current program details — Arizona House of Film provides all required NFRC documentation.</p>
+        <p>APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
       </div>
       <div>
         <h3>How do I apply for the SRP window film rebate?</h3>
@@ -895,11 +895,11 @@ const allBlogData = [
     <ul>
       <li><strong>Film grade required is higher</strong> — Budget films that work in Seattle don't survive Phoenix summers. Adhesive failure, delamination, and color shift are common with inferior products in 115°F+ heat.</li>
       <li><strong>Dual-pane compatibility</strong> — Most Phoenix homes built after 2000 have dual-pane windows. Not all films are safe for IGU glass — improper film can cause thermal stress cracking. Compatible films cost more.</li>
-      <li><strong>SHGC certification for rebates</strong> — If you want SRP/APS rebate eligibility, the film must have NFRC-certified SHGC ≤ 0.45. These certified films are in the ceramic/spectrally selective price tier.</li>
+      <li><strong>SHGC certification for rebates</strong> — If you want SRP rebate eligibility, the film must have NFRC-certified SHGC ≤ 0.45. These certified films are in the ceramic/spectrally selective price tier. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</li>
     </ul>
 
     <h2>SRP Rebate — Getting Money Back</h2>
-    <p>SRP residential customers receive <strong>$1.00 per square foot</strong> back for qualifying film (SHGC ≤ 0.45). SRP commercial customers receive $0.60/sq ft. For a typical 300 sq ft residential installation, that's $300 back — reducing net cost by 10–20%. See our full <a href="/blog/srp-rebate-window-film-2026">SRP rebate guide</a> for details and the April 30, 2026 deadline.</p>
+    <p>SRP residential customers receive <strong>$1.00 per square foot</strong> back for qualifying film (SHGC ≤ 0.45). SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP. For a typical 300 sq ft residential installation, that's $300 back — reducing net cost by 10–20%. See our full <a href="/blog/srp-rebate-window-film-2026">SRP rebate guide</a> for details and the deadline (installed by April 30, 2027; submit within 6 months of installation).</p>
 
     <h2>How to Get an Accurate Quote</h2>
     <p>Phone and online estimates are unreliable for window tinting because cost depends on factors you can't assess remotely: glass type, coating, orientation, accessibility, and framing. Arizona House of Film provides <strong>free on-site estimates</strong> where we measure every window, assess your glass, and provide a written quote with specific film recommendations.</p>
@@ -2053,7 +2053,7 @@ const allBlogData = [
       <li><strong>Eligibility</strong> — Your home must be in SRP's service territory (most Scottsdale addresses qualify — check your utility bill). The film must meet SRP's Solar Heat Gain Coefficient (SHGC) threshold. Ceramic and dual-reflective films from Hüper Optik, LLumar, and 3M qualify.</li>
       <li><strong>Rebate amount</strong> — $1.00/sq ft of film installed. A 15-window home with 200 sq ft of glass typically receives a $200 rebate. Larger homes with 400+ sq ft of glass receive $400+.</li>
       <li><strong>Process</strong> — Arizona House of Film handles the rebate paperwork. We submit the application with proof of installation and qualifying film specifications. SRP processes the rebate within 4–8 weeks.</li>
-      <li><strong>APS customers</strong> — If your Scottsdale address is served by APS instead of SRP, APS does not currently offer a window film rebate. We can still document your energy savings for tax purposes.</li>
+      <li><strong>APS customers</strong> — If your Scottsdale address is served by APS instead of SRP, APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</li>
     </ul>
     <p>Full details in our <a href="/blog/srp-rebate-window-film-2026">2026 SRP rebate guide</a>.</p>
 
@@ -2106,7 +2106,7 @@ const allBlogData = [
       </div>
       <div>
         <h3>Do Scottsdale homeowners qualify for SRP window film rebates?</h3>
-        <p>Most Scottsdale addresses in SRP territory qualify for $1.00/sq ft rebates on qualifying solar film. We handle the paperwork. APS customers do not currently have a window film rebate program.</p>
+        <p>Most Scottsdale addresses in SRP territory qualify for $1.00/sq ft rebates on qualifying solar film. We handle the paperwork. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
       </div>
       <div>
         <h3>How long does residential window film last in Scottsdale's heat?</h3>
@@ -2122,7 +2122,7 @@ const allBlogData = [
   {
     slug: 'commercial-window-tinting-cost-phoenix-2026',
     title: 'Commercial Window Tinting Cost Phoenix 2026 | What to Expect',
-    excerpt: 'What commercial window tinting actually costs in Phoenix 2026 — project tiers from small office suites to multi-floor buildings, film technology premiums, SRP/APS rebate eligibility, and why per-sqft quotes mislead.',
+    excerpt: 'What commercial window tinting actually costs in Phoenix 2026 — project tiers from small office suites to multi-floor buildings, film technology premiums, SRP rebate eligibility, and why per-sqft quotes mislead.',
     date: '2026-04-20',
     alt: 'Commercial window film installed on a multi-story office building in Phoenix Arizona.',
     keywords: 'commercial window tinting cost, how much does commercial window tinting cost, window tinting cost business phoenix, commercial window film pricing phoenix',
@@ -2141,7 +2141,7 @@ const allBlogData = [
       },
       {
         question: 'Do commercial buildings qualify for SRP or APS window film rebates?',
-        answer: 'SRP offers a Business Solutions rebate program that includes window film under energy-efficiency measures for qualifying commercial accounts in SRP territory. Eligibility depends on your meter type, the film SHGC rating, and pre-approval. APS has run Solutions for Business incentives that sometimes cover window film. Arizona House of Film verifies current program availability and handles the rebate paperwork on qualifying commercial projects.'
+        answer: 'SRP offers a Business Solutions rebate program that includes window film under energy-efficiency measures for qualifying commercial accounts in SRP territory. Eligibility depends on your meter type, the film SHGC rating, and pre-approval. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Arizona House of Film verifies current SRP program availability and handles the rebate paperwork on qualifying commercial projects.'
       },
       {
         question: 'How long does a commercial window film install take?',
@@ -2155,7 +2155,7 @@ const allBlogData = [
     customContent: `
     <h2>Commercial Window Tinting Cost in Phoenix — 2026 Guide</h2>
 
-    <p class="lead">Commercial window tinting in Phoenix is not priced off a single per-square-foot number. Project scope — film technology, access, glass area, tenant coordination, rebate documentation — drives final cost more than the film itself. This 2026 guide covers what actually shows up on a commercial window film quote, what qualifies for SRP and APS rebates, and how a Phoenix business should plan for the install. Arizona House of Film (ROC #314088) has completed commercial window film projects across the Phoenix metro since 2017 — from single-suite law offices to multi-floor government buildings.</p>
+    <p class="lead">Commercial window tinting in Phoenix is not priced off a single per-square-foot number. Project scope — film technology, access, glass area, tenant coordination, rebate documentation — drives final cost more than the film itself. This 2026 guide covers what actually shows up on a commercial window film quote, what qualifies for SRP rebates, and how a Phoenix business should plan for the install. Arizona House of Film (ROC #314088) has completed commercial window film projects across the Phoenix metro since 2017 — from single-suite law offices to multi-floor government buildings.</p>
 
     <h2>What Drives Commercial Window Film Pricing</h2>
     <p>Five factors move the price of a commercial window film quote up or down. Understanding them lets you plan — and lets you compare competing quotes on the same footing:</p>
@@ -2188,12 +2188,11 @@ const allBlogData = [
       <li><strong>Decorative and frosted film</strong> — Conference rooms, interior office partitions, branding. 618-SKU Solyx library covers frosted, patterned, colored, and branded designs.</li>
     </ul>
 
-    <h2>SRP and APS Rebate Eligibility for Commercial Projects</h2>
-    <p>Phoenix commercial buildings served by SRP or APS may qualify for energy-efficiency rebates that include window film. Details shift year to year — confirm current program terms during your site survey:</p>
+    <h2>SRP Rebates and the APS Credit for Commercial Projects</h2>
+    <p>Phoenix commercial buildings served by SRP may qualify for energy-efficiency rebates that include window film. Details shift year to year — confirm current program terms during your site survey:</p>
     <ul>
       <li><strong>SRP Business Solutions</strong> — Includes window film under energy-efficiency measures. Requires pre-approval, qualifying SHGC, and post-install verification. Rebate is tiered by kWh savings modeled from the install.</li>
-      <li><strong>APS Solutions for Business</strong> — Historically includes window film under the building-envelope category. Eligibility depends on meter class and building use.</li>
-      <li><strong>Federal deductions</strong> — Section 179D and related energy-efficient commercial building deductions may apply. Your CPA confirms eligibility — we supply installation documentation.</li>
+      <li><strong>APS customers</strong> — APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</li>
     </ul>
     <p>Full residential rebate details in our <a href="/blog/srp-rebate-window-film-2026">SRP rebate guide</a>. For commercial-specific rebate paperwork, we handle the submission in-house.</p>
 
@@ -2221,7 +2220,7 @@ const allBlogData = [
       </div>
       <div>
         <h3>Do commercial buildings qualify for SRP or APS window film rebates?</h3>
-        <p>Yes, under SRP Business Solutions and APS Solutions for Business energy-efficiency programs. Eligibility depends on SHGC, meter class, and pre-approval. We handle the rebate paperwork on qualifying projects.</p>
+        <p>Yes, under SRP Business Solutions energy-efficiency programs. Eligibility depends on SHGC, meter class, and pre-approval. We handle the rebate paperwork on qualifying projects. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
       </div>
       <div>
         <h3>How long does a commercial window film install take?</h3>
@@ -2644,7 +2643,7 @@ const allBlogData = [
       },
       {
         question: 'Do Phoenix office buildings qualify for SRP commercial rebates?',
-        answer: 'Yes. SRP Business Solutions includes window film under energy-efficiency measures for qualifying commercial accounts in SRP service territory. Eligibility depends on your meter type, film SHGC rating, and pre-approval submitted before installation. APS Solutions for Business has historically also included window film. Arizona House of Film handles the rebate paperwork — pre-approval submission, proof of installation, and post-install verification — for qualifying office building projects.'
+        answer: 'Yes. SRP Business Solutions includes window film under energy-efficiency measures for qualifying commercial accounts in SRP service territory. Eligibility depends on your meter type, film SHGC rating, and pre-approval submitted before installation. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Arizona House of Film handles the rebate paperwork — pre-approval submission, proof of installation, and post-install verification — for qualifying office building projects.'
       },
       {
         question: 'Can window film qualify for LEED credit on office projects?',
@@ -2658,7 +2657,7 @@ const allBlogData = [
     customContent: `
     <h2>Window Film for Office Buildings in Phoenix — Heat, Glare & Privacy Solutions</h2>
 
-    <p class="lead">Office buildings in Phoenix face three distinct window problems — solar heat through west and south-facing floors, glare on monitors and video conference cameras, and privacy through glass partitions in open-office layouts. Window film solves all three, and on qualifying SRP or APS commercial accounts the install can be partially rebated. This 2026 guide covers what actually works for Phoenix office buildings: which films to specify, how to handle dual-pane IG glass, what LEED credit is available, and how to plan tenant coordination. Arizona House of Film (ROC #314088) has installed window film on Phoenix office buildings since 2017. Arizona House of Film has installed office window film for Boeing, ASU MacroTechnology Works, the State of Arizona, and the Frank Lloyd Wright Foundation.</p>
+    <p class="lead">Office buildings in Phoenix face three distinct window problems — solar heat through west and south-facing floors, glare on monitors and video conference cameras, and privacy through glass partitions in open-office layouts. Window film solves all three, and on qualifying SRP commercial accounts the install can be partially rebated. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. This 2026 guide covers what actually works for Phoenix office buildings: which films to specify, how to handle dual-pane IG glass, what LEED credit is available, and how to plan tenant coordination. Arizona House of Film (ROC #314088) has installed window film on Phoenix office buildings since 2017. Arizona House of Film has installed office window film for Boeing, ASU MacroTechnology Works, the State of Arizona, and the Frank Lloyd Wright Foundation.</p>
 
     <h2>The Three Office Window Film Problems</h2>
     <p>Every office building window film project we quote maps to one or more of these three problems:</p>
@@ -3004,7 +3003,7 @@ const allBlogData = [
 
     <h2>5. SRP Rebate Eligibility</h2>
     <p>Salt River Project (SRP) offers rebates for solar control window film installed on owner-occupied single-family homes. Most ceramic and spectrally selective performance films we install qualify. The rebate amount depends on the film's SHGC (Solar Heat Gain Coefficient) and the qualifying square footage. We provide the manufacturer-stamped spec sheet and energy performance data the SRP application requires.</p>
-    <p>For 2026 rebate amounts and qualifying criteria, see our <a href="/blog/srp-rebate-window-film-2026">SRP rebate window film 2026 guide</a>. APS does not currently offer a comparable rebate program for residential film, so SRP customers in north Phoenix, Anthem, and parts of Glendale on SRP service have a meaningful incremental incentive that APS-served customers do not.</p>
+    <p>For 2026 rebate amounts and qualifying criteria, see our <a href="/blog/srp-rebate-window-film-2026">SRP rebate window film 2026 guide</a>. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
 
     <h2>6. What a Phoenix Performance Film Project Costs</h2>
     <table>
@@ -3173,7 +3172,7 @@ const allBlogData = [
       <li>Pre-approval required before install — application turn typically 2–4 weeks</li>
       <li>SRP trade ally documentation submitted by us at no charge to the customer</li>
     </ul>
-    <p>For a typical 25,000 sqft Phoenix office curtain wall retrofit, SRP rebate dollars usually land between $8,000 and $22,000 depending on baseline glass and film SHGC. APS-served customers do not have a comparable program; if your building is on APS service, the project economics rely on energy savings alone (which still pencil — typical payback 36–60 months).</p>
+    <p>For a typical 25,000 sqft Phoenix office curtain wall retrofit, SRP rebate dollars usually land between $8,000 and $22,000 depending on baseline glass and film SHGC. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Beyond that credit, the project economics rely on energy savings (which still pencil — typical payback 36–60 months).</p>
 
     <h2>7. Documentation We Provide</h2>
     <ol>
@@ -3390,7 +3389,7 @@ const allBlogData = [
       },
       {
         question: 'Does my Goodyear home qualify for the SRP rebate?',
-        answer: 'It depends on which utility serves your home. Goodyear is split between SRP and APS service territories — most Estrella and PebbleCreek homes are on APS, while parts of central Goodyear and the I-10 corridor are on SRP. SRP customers qualify for the residential window film rebate on most ceramic and spectrally selective products we install. APS does not currently offer a comparable rebate. Check the back of your power bill or call us with your address — we can identify your utility before we quote.'
+        answer: 'It depends on which utility serves your home. Goodyear is split between SRP and APS service territories — most Estrella and PebbleCreek homes are on APS, while parts of central Goodyear and the I-10 corridor are on SRP. SRP customers qualify for the residential window film rebate on most ceramic and spectrally selective products we install. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Check the back of your power bill or call us with your address — we can identify your utility before we quote.'
       },
       {
         question: 'How much does window tinting cost in Goodyear?',
@@ -3452,7 +3451,7 @@ const allBlogData = [
     <p>Goodyear is split between SRP and APS service territories. The dividing line runs roughly along Estrella Parkway, with most newer west-side subdivisions (Estrella, PebbleCreek) on APS and parts of central and east Goodyear on SRP.</p>
     <ul>
       <li><strong>SRP customers</strong> qualify for the residential window film rebate on qualifying ceramic and spectrally selective films. We provide the manufacturer spec sheet the rebate application requires.</li>
-      <li><strong>APS customers</strong> do not have a comparable rebate program. The economic case rests on energy savings (typically 12–22% reduction in summer cooling load on filmed elevations) and comfort, not utility incentive.</li>
+      <li><strong>APS customers</strong> — APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Beyond that credit, the economic case rests on energy savings (typically 12–22% reduction in summer cooling load on filmed elevations) and comfort, not utility incentive.</li>
     </ul>
     <p>If you do not know your utility, check the back of your power bill or call us with your address. We confirm before we quote.</p>
 
@@ -3499,7 +3498,7 @@ const allBlogData = [
       </div>
       <div>
         <h3>Does my Goodyear home qualify for the SRP rebate?</h3>
-        <p>Depends on utility — Goodyear is split between SRP and APS. SRP customers qualify; APS does not have a comparable program. We confirm utility before we quote.</p>
+        <p>Depends on utility — Goodyear is split between SRP and APS. SRP customers qualify. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We confirm utility before we quote.</p>
       </div>
       <div>
         <h3>How much does window tinting cost in Goodyear?</h3>
@@ -3680,7 +3679,7 @@ const allBlogData = [
   {
     slug: 'window-tinting-avondale-az-guide',
     title: 'Window Tinting Avondale AZ | 2026 Residential & Commercial Guide',
-    excerpt: 'Window film for Avondale AZ homes and businesses — West Valley sun load, residential ceramic spec, commercial scopes, HOA-compliant films, APS rebate eligibility, and same-week installation across Coldwater Springs, Garden Lakes, and Crystal Gardens.',
+    excerpt: 'Window film for Avondale AZ homes and businesses — West Valley sun load, residential ceramic spec, commercial scopes, HOA-compliant films, APS customer credit, and same-week installation across Coldwater Springs, Garden Lakes, and Crystal Gardens.',
     date: '2026-04-28',
     alt: 'A new-build Avondale home in Coldwater Springs with ceramic window film installed on west and south elevations.',
     keywords: 'window tinting avondale az, window tinting avondale arizona, window tinting near avondale, best window tinting service avondale arizona, residential window tinting avondale, commercial window tinting avondale',
@@ -3703,7 +3702,7 @@ const allBlogData = [
       },
       {
         question: 'Does Avondale qualify for the SRP rebate?',
-        answer: 'Avondale is on APS service territory, not SRP. APS does not currently offer a residential window film rebate program comparable to SRP. The economic case for film in Avondale rests on energy savings (typically 12–22% summer cooling reduction on filmed elevations) and comfort, not utility incentive. Commercial buildings in Avondale on APS commercial rates may qualify for APS-specific commercial energy programs — we coordinate documentation case-by-case.'
+        answer: 'Avondale is on APS service territory, not SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. The economic case for film in Avondale rests on energy savings (typically 12–22% summer cooling reduction on filmed elevations) and comfort, not utility incentive.'
       },
       {
         question: 'How much does window tinting cost in Avondale?',
@@ -3764,8 +3763,8 @@ const allBlogData = [
     <h2>5. APS Rebate Reality for Avondale</h2>
     <p>Avondale is on APS service territory, not SRP. The practical impact:</p>
     <ul>
-      <li><strong>Residential</strong> — APS does not offer a comparable window film rebate to SRP's residential program. The economic case rests on energy savings and comfort, not utility incentive. Typical payback in Avondale residential is 4–7 years on energy savings alone.</li>
-      <li><strong>Commercial</strong> — APS offers commercial energy programs that can include envelope improvements case-by-case. We coordinate documentation when a commercial customer wants to pursue APS commercial program participation.</li>
+      <li><strong>Residential</strong> — APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. The economic case rests on energy savings and comfort, not utility incentive. Typical payback in Avondale residential is 4–7 years on energy savings alone.</li>
+      <li><strong>Commercial</strong> — The same applies to commercial projects. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</li>
     </ul>
     <p>This is one place Avondale differs meaningfully from <a href="/blog/window-tinting-goodyear-az-guide">Goodyear (which is split SRP/APS)</a> and from East Valley cities on full SRP territory.</p>
 
@@ -3813,7 +3812,7 @@ const allBlogData = [
       </div>
       <div>
         <h3>Does Avondale qualify for the SRP rebate?</h3>
-        <p>No — Avondale is APS territory. APS does not offer a comparable residential window film rebate. Payback rests on energy savings (4–7 years typical).</p>
+        <p>No — Avondale is APS territory. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Payback rests on energy savings (4–7 years typical).</p>
       </div>
       <div>
         <h3>How much does window tinting cost in Avondale?</h3>
@@ -4152,7 +4151,7 @@ const allBlogData = [
       },
       {
         question: 'Is EnerLogic eligible for the SRP rebate?',
-        answer: 'Yes — EnerLogic 70 and the rest of the EnerLogic line meet SRP residential window film rebate criteria for solar control films on owner-occupied single-family homes. The film qualifies based on its SHGC reduction; the winter insulation benefit is a bonus that does not change rebate eligibility. We provide the manufacturer-stamped spec sheet the SRP application requires. APS does not currently offer a comparable rebate. See our SRP rebate guide for current 2026 amounts.'
+        answer: 'Yes — EnerLogic 70 and the rest of the EnerLogic line meet SRP residential window film rebate criteria for solar control films on owner-occupied single-family homes. The film qualifies based on its SHGC reduction; the winter insulation benefit is a bonus that does not change rebate eligibility. We provide the manufacturer-stamped spec sheet the SRP application requires. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. See our SRP rebate guide for current 2026 amounts.'
       },
       {
         question: 'Where does EnerLogic make the most sense?',
@@ -4211,8 +4210,8 @@ const allBlogData = [
     </ul>
     <p>For northern Arizona homes, EnerLogic is the obvious answer. For Phoenix homes, the choice between EnerLogic 70 and premium ceramic comes down to price and brand preference more than performance.</p>
 
-    <h2>6. SRP / APS Rebate Eligibility</h2>
-    <p>EnerLogic 70 qualifies for the SRP residential window film rebate on owner-occupied single-family homes. The film's SHGC reduction meets SRP criteria; the Low-E benefit is a bonus that does not change rebate eligibility. APS does not currently offer a comparable rebate. See our <a href="/blog/srp-rebate-window-film-2026">SRP rebate window film 2026 guide</a> for current amounts.</p>
+    <h2>6. SRP Rebate Eligibility &amp; APS Credit</h2>
+    <p>EnerLogic 70 qualifies for the SRP residential window film rebate on owner-occupied single-family homes. The film's SHGC reduction meets SRP criteria; the Low-E benefit is a bonus that does not change rebate eligibility. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. See our <a href="/blog/srp-rebate-window-film-2026">SRP rebate window film 2026 guide</a> for current amounts.</p>
 
     <h2>7. EnerLogic vs Premium Ceramic — Honest Comparison</h2>
     <table>
@@ -4258,7 +4257,7 @@ const allBlogData = [
       </div>
       <div>
         <h3>Is EnerLogic eligible for the SRP rebate?</h3>
-        <p>Yes — meets SRP residential window film rebate criteria. We provide manufacturer spec sheet for the application. APS does not have a comparable rebate.</p>
+        <p>Yes — meets SRP residential window film rebate criteria. We provide manufacturer spec sheet for the application. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
       </div>
       <div>
         <h3>Where does EnerLogic make the most sense?</h3>
@@ -4579,7 +4578,7 @@ const allBlogData = [
       },
       {
         question: 'How do I qualify for the SRP residential window film rebate in Queen Creek?',
-        answer: 'SRP offers $0.75–$1.00 per square foot rebates for qualifying ceramic window film installations in Queen Creek. We provide NFRC-rated spec sheets required for rebate applications. Homeowners submit directly to SRP after installation. Rebate approval depends on film specifications and SRP program availability.'
+        answer: 'SRP offers $1 per sq ft rebates for qualifying ceramic window film installations in Queen Creek. We provide NFRC-rated spec sheets required for rebate applications. Homeowners submit directly to SRP after installation. Rebate approval depends on film specifications and SRP program availability.'
       },
       {
         question: 'What residential window film is best for Queen Creek heat?',
@@ -4637,7 +4636,7 @@ const allBlogData = [
 <p>No guesswork. No assumptions. Every Queen Creek residential project is specified for the actual glass type in your home.</p>
 
 <h2>SRP Residential Window Film Rebate Eligibility</h2>
-<p>Salt River Project (SRP) offers residential energy efficiency rebates for qualifying window film installations in Queen Creek. Current rebate rates are $0.75–$1.00 per square foot for ceramic solar films meeting NFRC performance standards.</p>
+<p>Salt River Project (SRP) offers residential energy efficiency rebates for qualifying window film installations in Queen Creek. The current rebate rate is $1 per sq ft for ceramic solar films meeting NFRC performance standards.</p>
 
 <p>Arizona House of Film provides NFRC-rated spec sheets required for SRP rebate applications. Homeowners submit rebate applications directly to SRP after installation. Rebate approval depends on:</p>
 

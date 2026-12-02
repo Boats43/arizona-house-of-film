@@ -81,7 +81,7 @@ const categories = [
   {
     id: 'commercial',
     heading: 'Commercial Solar Control & Energy Optimization',
-    body: 'Large-footprint commercial installations require films with documented SHGC ratings, NFRC certification, and LEED-compatible performance data. These manufacturers provide the technical documentation required for COMcheck compliance, SRP/APS rebate applications, and green building certification submissions.',
+    body: 'Large-footprint commercial installations require films with documented SHGC ratings, NFRC certification, and LEED-compatible performance data. These manufacturers provide the technical documentation required for COMcheck compliance, SRP rebate applications, and green building certification submissions.',
     arizonaNote: 'We provide NFRC data sheets and performance specs across this entire category for GC and architect specifications — relevant for projects with Willmeng, FCI Constructors, and Renaissance Companies.',
     brandNames: [
       { display: 'Eastman', slug: 'eastman' },

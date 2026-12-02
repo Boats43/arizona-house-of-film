@@ -38,7 +38,7 @@ export const supportingPagesData = {
     faqs: [
       { "@type": "Question", "name": "How much can a business really save with window film in Arizona?", "acceptedAnswer": { "@type": "Answer", "text": "Businesses in Arizona can realistically expect to save 15-30% on their annual cooling costs. The exact savings depend on factors like glass type, building orientation, and the specific film chosen, but the ROI is typically very rapid." } },
       { "@type": "Question", "name": "Does energy-saving film make the office look dark?", "acceptedAnswer": { "@type": "Answer", "text": "Not at all. Modern solar control films are designed to be virtually clear, allowing for high visible light transmission. You get maximum heat rejection without sacrificing the natural light that makes a workspace feel open and bright." } },
-      { "@type": "Question", "name": "Are there any utility rebates available for installing window film?", "acceptedAnswer": { "@type": "Answer", "text": "Some local utility providers in Arizona, like SRP and APS, occasionally offer rebates for energy-efficient upgrades, which can include window film. We can help you identify any available incentives for your project." } }
+      { "@type": "Question", "name": "Are there any utility rebates available for installing window film?", "acceptedAnswer": { "@type": "Answer", "text": "SRP offers rebates for energy-efficient upgrades, which can include window film. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We can help you identify any available incentives for your project." } }
     ]
   },
   "commercial-window-tinting/enhanced-privacy": {
@@ -180,8 +180,7 @@ export const supportingPagesData = {
     `,
     faqs: [
         { "@type": "Question", "name": "Is window film more cost-effective than new windows?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, significantly. Window film can provide similar or even better solar performance than new double-pane windows at a fraction of the cost, typically 10-20% of the price of full window replacement." } },
-        { "@type": "Question", "name": "Will a dark, mirrored film save more energy?", "acceptedAnswer": { "@type": "Answer", "text": "While darker films do reject more heat, modern ceramic and spectrally-selective films can offer incredible heat rejection without a dark or reflective appearance, preserving your home's natural light and views." } },
-        { "@type": "Question", "name": "Are there any tax credits for installing energy-saving window film?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, certain qualifying energy-efficient window films are eligible for federal tax credits under the Inflation Reduction Act. We can provide you with the necessary documentation for eligible products." } }
+        { "@type": "Question", "name": "Will a dark, mirrored film save more energy?", "acceptedAnswer": { "@type": "Answer", "text": "While darker films do reject more heat, modern ceramic and spectrally-selective films can offer incredible heat rejection without a dark or reflective appearance, preserving your home's natural light and views." } }
     ]
   },
   "residential-window-tinting/enhanced-privacy": {

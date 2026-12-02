@@ -589,8 +589,7 @@ Phoenix, Scottsdale, Mesa, Chandler, Gilbert, Peoria, Glendale, Tempe, Queen Cre
 
 REBATES — mention as a potential benefit only if asked, never push proactively:
 - SRP customers may qualify for rebates on qualifying solar films
-- APS customers may qualify for energy efficiency credits
-- Federal tax credit may apply up to $600
+- APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.
 - Note: Rebates require paperwork and utility approval — mention as 'worth exploring' not guaranteed savings
 - Never lead with rebates — only mention if customer asks about cost savings or incentives
 

@@ -41,7 +41,7 @@ const SolarGardPage = () => {
     },
     {
       question: 'Does Solar Gard qualify for SRP/APS rebates?',
-      answer: 'Yes. Qualifying Solar Gard solar control films with SHGC of 0.45 or lower meet SRP residential rebate requirements of $1 per square foot. Commercial SRP customers qualify for $0.60 per square foot. APS customers may qualify for energy efficiency credits. Arizona House of Film provides all required NFRC documentation for rebate applications.',
+      answer: 'Yes. Qualifying Solar Gard solar control films with SHGC of 0.45 or lower meet SRP residential rebate requirements of $1 per square foot. SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Arizona House of Film provides all required NFRC documentation for SRP rebate applications.',
     },
     {
       question: 'How long does Solar Gard film last in Arizona?',
@@ -296,7 +296,7 @@ const SolarGardPage = () => {
                 { title: 'Armorcoat Security', desc: 'Full security film line from 4mil to 12mil. GSA and school safety compliant for blast mitigation and forced entry resistance.' },
                 { title: 'Dual-Pane Safe', desc: 'CDA adhesive is approved for dual-pane insulated glass units when properly specified \u2014 no thermal stress risk.' },
                 { title: '99.9% UV Rejection', desc: 'Panorama series blocks 99.9% of UV rays \u2014 protecting skin, furniture, flooring, and artwork from sun damage.' },
-                { title: 'NFRC Certified', desc: 'Films carry NFRC ratings required for SRP and APS rebate applications in Arizona.' },
+                { title: 'NFRC Certified', desc: 'Films carry NFRC ratings required for SRP rebate applications in Arizona.' },
               ].map((item, i) => (
                 <div key={i} className="border-l-4 border-green-500 p-6 bg-white">
                   <h3 className="font-black text-slate-950 text-sm uppercase mb-2">{item.title}</h3>
@@ -366,7 +366,7 @@ const SolarGardPage = () => {
               {[
                 { title: 'Licensed', desc: 'ROC #314088 \u2014 Arizona licensed window film contractor since 2017.' },
                 { title: '713+ Projects', desc: 'Verified installations for Coca-Cola, Frank Lloyd Wright Foundation, U.S. Navy, and commercial clients across Arizona.' },
-                { title: 'NFRC Documentation', desc: 'We provide all technical documentation required for SRP and APS rebate applications.' },
+                { title: 'NFRC Documentation', desc: 'We provide all technical documentation required for SRP rebate applications.' },
                 { title: 'Free Assessment', desc: 'On-site measurement, glass compatibility check, and film recommendation \u2014 no obligation.' },
               ].map((item, i) => (
                 <div key={i} className="border-l-4 border-green-500 p-6 bg-slate-50">

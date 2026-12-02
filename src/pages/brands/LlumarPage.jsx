@@ -51,7 +51,7 @@ const LlumarPage = () => {
         name: 'Does LLumar window film qualify for SRP or APS rebates in Arizona?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. Qualifying LLumar solar control film installations meet SRP Business Solutions and APS energy efficiency rebate requirements. Arizona House of Film provides NFRC-rated data sheets for rebate applications. Customers submit directly to their utility provider.',
+          text: 'Yes. Qualifying LLumar solar control film installations meet SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Arizona House of Film provides NFRC-rated data sheets for rebate applications. Customers submit directly to SRP.',
         },
       },
       {
@@ -200,7 +200,7 @@ const LlumarPage = () => {
               LLumar Solar Control Film for Arizona
             </h2>
             <p className="text-slate-700 text-lg leading-relaxed max-w-4xl">
-              LLumar solar control film is SRP and APS rebate eligible for qualifying Arizona installations. We provide NFRC documentation required for rebate applications. Customers submit directly to their utility provider. LLumar ceramic CTX series rejects up to 84% of solar heat without metallic content — compatible with GPS, WiFi, and cell signals.
+              LLumar solar control film is SRP rebate eligible for qualifying Arizona installations. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC documentation required for rebate applications. Customers submit directly to SRP. LLumar ceramic CTX series rejects up to 84% of solar heat without metallic content — compatible with GPS, WiFi, and cell signals.
             </p>
           </div>
         </section>

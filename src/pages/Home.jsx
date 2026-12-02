@@ -38,7 +38,7 @@ const Home = () => {
       { "@type": "Question", name: "Is window film worth it in Arizona?", acceptedAnswer: { "@type": "Answer", text: "For most Arizona properties, window film pays for itself within 2–4 years through reduced cooling costs alone — before counting UV protection and security benefits." } },
       { "@type": "Question", name: "How much does window tinting cost in Phoenix?", acceptedAnswer: { "@type": "Answer", text: "Residential projects typically range from $600 to $2,500 depending on film type and window count. Commercial projects are quoted by square footage — ROI typically covers installation cost within 2-4 years through energy savings alone." } },
       { "@type": "Question", name: "Is ceramic film worth it in Arizona?", acceptedAnswer: { "@type": "Answer", text: "Yes — more than anywhere else in the country. In a 115°F climate, ceramic film is the only technology that blocks up to 84% of infrared heat without interfering with GPS signals or darkening glass. The payback period in Phoenix is 2-4 years versus 8-12 years in northern climates." } },
-      { "@type": "Question", name: "Do you help with SRP or APS rebates?", acceptedAnswer: { "@type": "Answer", text: "Yes. We provide the NFRC-rated technical data sheets required for SRP Business Solutions and APS energy-efficiency rebate applications. We provide NFRC-rated data sheets required for SRP and APS rebate applications. Customers submit directly to their utility provider." } },
+      { "@type": "Question", name: "Do you help with SRP or APS rebates?", acceptedAnswer: { "@type": "Answer", text: "Yes. We provide the NFRC-rated technical data sheets required for SRP Business Solutions rebate applications. Customers submit directly to SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice." } },
     ],
   };
 
@@ -215,7 +215,7 @@ const Home = () => {
           {/* Core specs */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
             {[
-              { label: 'SRP & APS Rebate Ready', icon: '⚡' },
+              { label: 'SRP Rebate · APS Credit', icon: '⚡' },
               { label: '99.9% UV Protection', icon: '☀️' },
               { label: 'Glare Mitigation', icon: '🔆' },
               { label: 'Dual-Pane Safe', icon: '🪟' },
@@ -236,7 +236,7 @@ const Home = () => {
                   category: 'Solar Control Films',
                   films: ['Nano-Ceramic', 'Spectrally Selective', 'Low-E', 'Carbon Film', 'Dual-Reflective'],
                   link: '/residential-window-tinting',
-                  desc: 'Reject 50–84% solar heat. SRP/APS rebate eligible.',
+                  desc: 'Reject 50–84% solar heat. SRP rebate eligible.',
                 },
                 {
                   category: 'Security & Safety Films',
@@ -360,7 +360,7 @@ const Home = () => {
             {[
               { title: "Beat 115°F Heat", body: "Ceramic films block up to 84% of solar heat, keeping interiors 10–15°F cooler without darkening your rooms." },
               { title: "Block 99.9% UV", body: "Arizona's UV index regularly hits 11 (extreme). Our films block 99.9% of UV rays, protecting furniture, flooring, and skin." },
-              { title: "Cut Cooling Costs 30%", body: "SRP and APS utility rebates available for qualifying energy-saving film installations." },
+              { title: "Cut Cooling Costs 30%", body: "SRP rebates for qualifying film. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice." },
               { title: "Protect Against Break-ins", body: "Security films hold shattered glass in place, making forced entry significantly harder." },
             ].map((card, i) => (
               <div key={i} className="p-8 border border-gray-100 bg-gray-50 hover:shadow-lg transition-all">
@@ -383,7 +383,7 @@ const Home = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             {[
               { icon: Shield, title: "Military & Government Grade", body: "Trusted for high-security federal and educational installations. Documented work for U.S. Navy Recruitment Centers and State of Arizona facilities. We understand compliance, clearance, and documentation requirements." },
-              { icon: Zap, title: "Utility Rebate Authorized", body: "SRP Business Solutions and APS Peak Player rebate-ready installations. We provide NFRC-rated data sheets required for SRP and APS rebate applications. Customers submit directly to their utility provider." },
+              { icon: Zap, title: "Utility Rebate Authorized", body: "SRP Business Solutions rebate-ready installations. We provide NFRC-rated data sheets required for SRP rebate applications. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice." },
               { icon: CheckSquare, title: "Architectural Compliance", body: "LEED credit documentation, SHGC-compliant film specifications, and COMcheck support for general contractors and architects. Frequent subcontractor for Wespac, Willmeng, and FCI Constructors." },
               { icon: Lock, title: "Advanced Security Systems", body: "C-Bond certified glass strengthening and wet-glaze anchoring specialists. Industrial-grade security for schools, dispensaries, government facilities, and high-value retail." },
             ].map((card, i) => (
@@ -409,7 +409,7 @@ const Home = () => {
               { q: "Is window film worth it in Arizona?", a: "For most Arizona properties, window film pays for itself within 2–4 years through reduced cooling costs alone — before counting UV protection and security benefits." },
               { q: "How much does window tinting cost in Phoenix?", a: "Residential projects typically range from $600 to $2,500 depending on film type and window count. Commercial projects are quoted by square footage — ROI typically covers installation cost within 2-4 years through energy savings alone." },
               { q: "Is ceramic film worth it in Arizona?", a: "Yes — more than anywhere else in the country. In a 115°F climate, ceramic film is the only technology that blocks up to 84% of infrared heat without interfering with GPS signals or darkening glass. The payback period in Phoenix is 2-4 years versus 8-12 years in northern climates." },
-              { q: "Do you help with SRP or APS rebates?", a: "Yes. We provide the NFRC-rated technical data sheets required for SRP Business Solutions and APS energy-efficiency rebate applications. We provide NFRC-rated data sheets required for SRP and APS rebate applications. Customers submit directly to their utility provider." },
+              { q: "Do you help with SRP or APS rebates?", a: "Yes. We provide the NFRC-rated technical data sheets required for SRP Business Solutions rebate applications. Customers submit directly to SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice." },
               { q: "Is window tinting safe for dual-pane windows?", a: "Yes — we use Arizona-engineered ceramic and spectrally selective films designed for high thermal load. We assess your glass type before recommending a film to ensure no risk of thermal stress cracking." },
               { q: "What is the difference between ceramic and regular window film?", a: "Ceramic films block heat through infrared rejection rather than darkness, maintaining natural light while rejecting up to 84% of solar heat. Standard dyed films fade over time and work primarily through light reduction. We recommend ceramic for Arizona conditions." },
             ].map((faq, i) => (

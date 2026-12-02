@@ -104,7 +104,7 @@ const RestaurantWindowFilm = () => {
         name: 'Does window film help reduce restaurant cooling costs?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. Solar control window film can reduce cooling costs by 15-30% in Arizona restaurants by blocking solar heat before it enters the building. Restaurants with large west and south-facing glass see the biggest savings. SRP and APS energy efficiency rebates may apply to qualifying installations.',
+          text: 'Yes. Solar control window film can reduce cooling costs by 15-30% in Arizona restaurants by blocking solar heat before it enters the building. Restaurants with large west and south-facing glass see the biggest savings. SRP energy efficiency rebates may apply to qualifying installations. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.',
         },
       },
       {
@@ -423,7 +423,7 @@ const RestaurantWindowFilm = () => {
                 <div className="text-sm text-slate-600">Full building wrap, franchise rollout across multiple locations, custom specification per location. Centralized project management and invoicing.</div>
               </div>
             </div>
-            <p className="text-slate-600 text-sm">SRP Business Solutions and APS energy efficiency rebates available for qualifying restaurant window film installations. We provide NFRC-rated documentation. Customers submit directly to their utility provider.</p>
+            <p className="text-slate-600 text-sm">SRP Business Solutions energy efficiency rebates available for qualifying restaurant window film installations. We provide NFRC-rated documentation. Customers submit directly to SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
           </div>
         </section>
 

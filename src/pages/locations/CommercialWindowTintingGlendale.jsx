@@ -47,7 +47,7 @@ export default function CommercialWindowTintingGlendale() {
         name: 'Does commercial window film in Glendale qualify for APS rebates?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Yes. Glendale commercial properties served by APS may qualify for energy efficiency rebates on qualifying window film installations. We provide NFRC data sheets and assist with rebate applications during your free estimate.',
+          text: 'APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC data sheets during your free estimate.',
         },
       },
     ],
@@ -171,7 +171,7 @@ export default function CommercialWindowTintingGlendale() {
                   <h3 className="text-base font-black text-slate-950 uppercase">Energy Rebates</h3>
                 </div>
                 <p className="text-slate-600 text-sm leading-relaxed">
-                  Glendale commercial properties served by APS may qualify for energy efficiency rebates on qualifying window film installations. We provide NFRC-rated data sheets and assist with rebate applications — documenting projected energy savings for your building.
+                  APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC-rated data sheets — documenting projected energy savings for your building.
                 </p>
               </div>
               <div className="bg-slate-50 border-l-4 border-green-500 p-8">

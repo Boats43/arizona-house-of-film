@@ -64,7 +64,7 @@ const CommercialPhoenix = () => {
         name: 'Does commercial window film qualify for energy rebates in Arizona?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Some Arizona utility providers offer commercial energy efficiency rebates for qualifying window film installations. APS and SRP have had programs in the past. We can provide documentation of film specs and projected energy savings to support rebate applications.',
+          text: 'Some Arizona utility providers offer commercial energy efficiency rebates for qualifying window film installations. SRP has had programs in the past. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We can provide documentation of film specs and projected energy savings to support rebate applications.',
         },
       },
       {
@@ -135,7 +135,7 @@ const CommercialPhoenix = () => {
     { icon: Sun,         title: 'Industrial & Warehouse',     body: 'Large-format solar control for loading areas, mezzanine glass, and office-warehouse transitions.' },
     { icon: Eye,         title: 'Medical & Professional',     body: 'Privacy film for patient areas, HIPAA-sensitive zones, and professional office environments.' },
     { icon: Shield,      title: 'Government & Institutional', body: 'Security and blast-mitigation film. GSA-spec options. Schools, municipal buildings, courthouses.' },
-    { icon: Zap,         title: 'Energy Efficiency Projects', body: 'Documented heat rejection for APS/SRP rebate applications. LEED support documentation available. All Solyx® decorative films are Intertek Clean Air Gold certified and LEED-compliant — we provide full documentation for green building submissions.' },
+    { icon: Zap,         title: 'Energy Efficiency Projects', body: 'Documented heat rejection for SRP rebate applications. LEED support documentation available. All Solyx® decorative films are Intertek Clean Air Gold certified and LEED-compliant — we provide full documentation for green building submissions.' },
   ];
 
   return (

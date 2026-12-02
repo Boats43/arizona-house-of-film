@@ -430,7 +430,7 @@ const OfficePartitionFilm = () => {
                 <div className="text-sm text-slate-600">Multi-floor corporate office, full building glass partition program, custom specification and phased installation schedule.</div>
               </div>
             </div>
-            <p className="text-slate-600 text-sm">SRP Business Solutions and APS energy efficiency rebates may apply to qualifying office partition film installations that include solar control properties. We provide NFRC documentation. Customers submit directly to their utility provider.</p>
+            <p className="text-slate-600 text-sm">SRP Business Solutions energy efficiency rebates may apply to qualifying office partition film installations that include solar control properties. We provide NFRC documentation. Customers submit directly to SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
           </div>
         </section>
 

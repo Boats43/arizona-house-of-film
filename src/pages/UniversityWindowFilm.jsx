@@ -104,7 +104,7 @@ const UniversityWindowFilm = () => {
         name: 'Does campus window film qualify for energy rebates or tax credits?',
         acceptedAnswer: {
           '@type': 'Answer',
-          text: 'Qualifying solar control window film installations may be eligible for SRP Business Solutions and APS energy efficiency rebates. Educational institutions may also qualify for federal energy tax credits under Section 179D for energy-efficient commercial building improvements. We provide NFRC-rated data sheets required for rebate applications. Customers submit directly to their utility provider or tax advisor.',
+          text: 'Qualifying solar control window film installations may be eligible for SRP Business Solutions energy efficiency rebates. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC-rated data sheets required for rebate applications. Customers submit directly to their utility provider.',
         },
       },
       {
@@ -420,7 +420,7 @@ const UniversityWindowFilm = () => {
                 <div className="text-sm text-slate-600">Full campus specification. Multi-year rollout plan. Custom procurement, scheduling, and building-by-building documentation.</div>
               </div>
             </div>
-            <p className="text-slate-600 text-sm">SRP Business Solutions and APS energy efficiency rebates available for qualifying campus installations. Educational institutions may also qualify for federal energy tax credits under Section 179D for energy-efficient building improvements. We provide NFRC documentation. Customers submit directly to their utility provider or tax advisor.</p>
+            <p className="text-slate-600 text-sm">SRP Business Solutions energy efficiency rebates available for qualifying campus installations. We provide NFRC documentation. Customers submit directly to SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
           </div>
         </section>
 

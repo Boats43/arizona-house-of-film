@@ -84,7 +84,7 @@ Privacy is essential for sensitive government operations. One-way and frosted fi
     icon: Hotel,
     content: `Arizona's extreme summer heat — regularly exceeding 115°F — makes west and south-facing hotel rooms uncomfortable for guests without the right solar protection. Arizona House of Film provides commercial-grade ceramic window film for hotels, resorts, and hospitality properties across Phoenix, Scottsdale, and the broader Arizona market.
 
-Our solar control films reduce room temperatures by 10–15°F on sun-facing exposures, eliminating guest complaints about heat and glare without requiring blackout curtains that block the premium views guests expect. HVAC systems run less frequently, and SRP and APS utility rebate programs may be available for qualifying hotel installations, improving your overall return on investment.
+Our solar control films reduce room temperatures by 10–15°F on sun-facing exposures, eliminating guest complaints about heat and glare without requiring blackout curtains that block the premium views guests expect. HVAC systems run less frequently, and SRP utility rebate programs may be available for qualifying hotel installations, improving your overall return on investment. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.
 
 For spa facilities, bathrooms, fitness centers, and glass-walled amenity spaces, our decorative frosted and etched films create privacy and a luxury aesthetic while maintaining natural light. Custom patterns can be matched to your existing décor for seamless integration across the property.
 
@@ -181,7 +181,7 @@ const seoOverrides = {
   },
   'hotels-hospitality': {
     pageTitle: 'Hotel Window Film Phoenix AZ | Guest Comfort & Energy Savings | ROC #314088',
-    metaDescription: 'Window film for Arizona hotels — 10–15°F room temperature reduction, decorative spa and amenity films, SRP/APS rebate eligible, phased installation around occupancy. ROC #314088. Free estimate.',
+    metaDescription: 'Window film for Arizona hotels — 10–15°F room temperature reduction, decorative spa and amenity films, SRP rebate eligible, phased installation around occupancy. ROC #314088. Free estimate.',
     h1: 'Hotel & Hospitality Window Film Phoenix AZ — Guest Comfort Without Blackout Curtains',
   },
   'warehouses': {

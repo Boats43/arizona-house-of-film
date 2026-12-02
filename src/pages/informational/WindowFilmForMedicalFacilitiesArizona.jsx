@@ -21,7 +21,7 @@ export default function WindowFilmForMedicalFacilitiesArizona() {
       {
         "@type": "Question",
         "name": "Does medical facility window film qualify for SRP or APS rebates in Arizona?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying solar control film on Arizona medical buildings meets SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Medical facilities with large glass footprints can realize substantial rebate amounts. We provide NFRC documentation during your free estimate." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying solar control film on Arizona medical buildings meets SRP Business Solutions energy efficiency rebate requirements. APS customers: $1 per sq ft credit from Arizona House of Film. Medical facilities with large glass footprints can realize substantial rebate amounts. We provide NFRC documentation during your free estimate." }
       },
       {
         "@type": "Question",

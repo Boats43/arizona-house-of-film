@@ -21,7 +21,7 @@ export default function WindowFilmForSchoolsArizona() {
       {
         "@type": "Question",
         "name": "Does school window film qualify for SRP or APS rebates in Arizona?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying solar control film installations on Arizona school buildings meet SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC documentation for rebate applications. Educational institutions with large glass footprints can realize significant rebate amounts." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying solar control film installations on Arizona school buildings meet SRP Business Solutions energy efficiency rebate requirements. APS customers: $1 per sq ft credit from Arizona House of Film. We provide NFRC documentation for rebate applications. Educational institutions with large glass footprints can realize significant rebate amounts." }
       },
       {
         "@type": "Question",

@@ -21,7 +21,7 @@ export default function WindowFilmForWarehousesArizona() {
       {
         "@type": "Question",
         "name": "Does warehouse window film qualify for SRP or APS energy rebates?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying solar control film on Arizona industrial and warehouse facilities meets SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Rebate amounts scale with square footage — large warehouse installations can generate substantial rebates. We provide NFRC documentation during your free estimate." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying solar control film on Arizona industrial and warehouse facilities meets SRP Business Solutions energy efficiency rebate requirements. APS customers: $1 per sq ft credit from Arizona House of Film. Rebate amounts scale with square footage — large warehouse installations can generate substantial rebates. We provide NFRC documentation during your free estimate." }
       },
       {
         "@type": "Question",

@@ -21,7 +21,7 @@ export default function ReduceHeatPhoenixWindows() {
       {
         "@type": "Question",
         "name": "Does window film for heat reduction qualify for SRP or APS rebates in Phoenix?",
-        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying nano-ceramic and spectrally selective window film installations meet SRP Business Solutions energy efficiency rebate requirements. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We provide NFRC-rated data sheets for rebate applications during your free estimate. Call (480) 788-1591." }
+        "acceptedAnswer": { "@type": "Answer", "text": "Yes. Qualifying nano-ceramic and spectrally selective window film installations meet SRP Business Solutions energy efficiency rebate requirements. APS customers: $1 per sq ft credit from Arizona House of Film. We provide NFRC-rated data sheets for rebate applications during your free estimate. Call (480) 788-1591." }
       },
       {
         "@type": "Question",

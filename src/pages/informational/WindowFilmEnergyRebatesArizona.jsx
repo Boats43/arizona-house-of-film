@@ -16,7 +16,7 @@ const faqSchema = {
       name: "Do I qualify for a window film rebate in Arizona?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Yes — if you are an SRP customer and install qualifying window film on west, south, or east-facing windows. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Films must meet SHGC performance thresholds. North-facing windows do not qualify. Arizona House of Film identifies eligible windows and films during your free assessment.",
+        text: "Yes — if you are an SRP customer and install qualifying window film on west, south, or east-facing windows. APS customers: $1 per sq ft credit from Arizona House of Film. Films must meet SHGC performance thresholds. North-facing windows do not qualify. Arizona House of Film identifies eligible windows and films during your free assessment.",
       },
     },
     {
@@ -32,7 +32,7 @@ const faqSchema = {
       name: "Does APS offer a window film rebate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. This applies to both residential and commercial customers.",
+        text: "APS customers: $1 per sq ft credit from Arizona House of Film. This applies to both residential and commercial customers.",
       },
     },
     {
@@ -251,7 +251,7 @@ export default function WindowFilmEnergyRebatesArizona() {
               </div>
               {customerType === "commercial" && (
                 <p className="text-sm text-slate-500 mt-3">
-                  SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.
+                  SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP. APS customers: $1 per sq ft credit from Arizona House of Film.
                 </p>
               )}
             </div>

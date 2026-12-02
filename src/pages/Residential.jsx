@@ -479,7 +479,7 @@ const Residential = () => {
             <div>
               <h3 className="text-2xl font-black uppercase tracking-tight mb-2">SRP Rebate &amp; APS Credit</h3>
               <p className="text-white/90 font-medium leading-relaxed max-w-2xl">
-                SRP offers rebates for energy-saving window film installations on qualifying residential properties. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Ask us about current rebate eligibility during your free estimate.
+                SRP offers rebates for energy-saving window film installations on qualifying residential properties. APS customers: $1 per sq ft credit from Arizona House of Film. Ask us about current rebate eligibility during your free estimate.
               </p>
             </div>
             <Button asChild size="lg" className="bg-white text-green-700 hover:bg-slate-900 hover:text-white font-black shrink-0 rounded-none px-8 h-14">
@@ -589,7 +589,7 @@ const Residential = () => {
               </div>
             </div>
             <p className="text-gray-700 mb-2">Average Phoenix home (15–20 windows, 2,000 sq ft): <strong>$1,200–$2,800</strong>. All residential projects include manufacturer warranty and ROC #314088 guarantee. <a href="/window-film-cost-estimator" className="text-blue-600 underline">Use our cost estimator</a> for a personalized range.</p>
-            <p className="text-gray-700">Qualifying ceramic and spectrally selective installations may be eligible for SRP energy rebates — reducing effective project cost. We provide NFRC documentation. Customers submit directly to SRP. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
+            <p className="text-gray-700">Qualifying ceramic and spectrally selective installations may be eligible for SRP energy rebates — reducing effective project cost. We provide NFRC documentation. Customers submit directly to SRP. APS customers: $1 per sq ft credit from Arizona House of Film.</p>
           </div>
         </section>
 

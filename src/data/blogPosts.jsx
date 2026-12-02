@@ -710,7 +710,7 @@ const allBlogData = [
       },
       {
         question: 'Does APS offer a window film rebate in 2026?',
-        answer: 'APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.'
+        answer: 'APS customers: $1 per sq ft credit from Arizona House of Film.'
       },
       {
         question: 'How do I apply for the SRP window film rebate?',
@@ -790,7 +790,7 @@ const allBlogData = [
       </div>
       <div>
         <h3>Does APS offer a window film rebate in 2026?</h3>
-        <p>APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice.</p>
+        <p>APS customers: $1 per sq ft credit from Arizona House of Film.</p>
       </div>
       <div>
         <h3>How do I apply for the SRP window film rebate?</h3>
@@ -3812,7 +3812,7 @@ const allBlogData = [
       </div>
       <div>
         <h3>Does Avondale qualify for the SRP rebate?</h3>
-        <p>No — Avondale is APS territory. APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. Payback rests on energy savings (4–7 years typical).</p>
+        <p>No — Avondale is APS territory. APS customers: $1 per sq ft credit from Arizona House of Film. Payback rests on energy savings (4–7 years typical).</p>
       </div>
       <div>
         <h3>How much does window tinting cost in Avondale?</h3>

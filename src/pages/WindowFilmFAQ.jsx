@@ -109,7 +109,7 @@ const sections = [
     faqs: [
       {
         q: 'What is the SRP window film rebate?',
-        a: <>SRP Business Solutions offers <strong>$1 per square foot</strong> on qualifying solar film installations for commercial properties. Film must meet SHGC ≤ 0.45 and be NFRC-rated. Arizona House of Film provides the required NFRC technical data sheets for rebate applications. Current deadline: installed by April 30, 2027; submit within 6 months of installation. Learn more on our <Link to="/window-film-energy-rebates-arizona" className="text-blue-700 underline hover:text-blue-900">energy rebates page</Link>.</>,
+        a: <>SRP offers <strong>$1 per square foot</strong> to residential customers on qualifying solar film (SHGC ≤ 0.45). SRP Business Solutions rebates qualifying commercial window film at $0.75 per sq ft or more (maximum SHGC 0.35). Amounts change by program year; confirm with SRP. Film must be NFRC-rated. Arizona House of Film provides the required NFRC technical data sheets for rebate applications. Current deadline: installed by April 30, 2027; submit within 6 months of installation. Learn more on our <Link to="/window-film-energy-rebates-arizona" className="text-blue-700 underline hover:text-blue-900">energy rebates page</Link>.</>,
       },
       {
         q: 'Does window film qualify for APS rebates?',

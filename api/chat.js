@@ -1117,17 +1117,25 @@ ${(leadData.summary || 'No summary')}`.trim();
 
     let currentMessages = [...trimmedMessages.slice(-10)];
     let finalResponse = '';
-    const maxTokens = projectEstimate ? 2048 : 1024;
+    const maxTokens = 16000; // ceiling for thinking plus reply
 
     // Agentic loop — handles tool calls
     while (true) {
       const response = await client.messages.create({
-        model: 'claude-sonnet-4-5-20250929',
+        model: 'claude-sonnet-5-5',
         max_tokens: maxTokens,
+        thinking: { type: 'adaptive' },
+        output_config: { effort: 'low' },
         system: SYSTEM_PROMPT,
         tools: tools,
         messages: currentMessages,
       });
+
+      // A declined request is a 200 with no usable reply
+      if (response.stop_reason === 'refusal') {
+        finalResponse = "I can't help with that here. Please call (480) 788-1591 or email arizonahouseoffilm@gmail.com.";
+        break;
+      }
 
       // Process content blocks
       for (const block of response.content) {
@@ -1151,8 +1159,10 @@ ${(leadData.summary || 'No summary')}`.trim();
             // Web search via Anthropic's built-in capability
             try {
               const searchResult = await client.messages.create({
-                model: 'claude-sonnet-4-5-20250929',
-                max_tokens: 512,
+                model: 'claude-sonnet-5-5',
+                max_tokens: 16000,
+                thinking: { type: 'adaptive' },
+                output_config: { effort: 'low' },
                 tools: [{ type: "web_search_20250305", name: "web_search" }],
                 messages: [{ role: 'user', content: `Search for: ${toolUse.input.query}. Return only the key facts in 2-3 sentences.` }]
               });

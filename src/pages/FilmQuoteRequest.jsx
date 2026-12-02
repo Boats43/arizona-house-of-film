@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link, useNavigate } from 'react-router-dom';
 import { useToast } from '@/components/ui/use-toast';
@@ -26,6 +26,8 @@ const FilmQuoteRequest = () => {
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [selectedCategory, setSelectedCategory] = useState('');
   const [windows, setWindows] = useState([emptyWindow()]);
+  const [categoryError, setCategoryError] = useState(false);
+  const categoryLabelRef = useRef(null);
 
   const pageTitle = 'Get a Window Film Quote | Arizona House of Film | ROC #314088';
   const metaDescription = 'Request a window film quote from Arizona House of Film. Select your film type, enter measurements, and get a detailed quote within 24 hours. ROC #314088.';
@@ -77,6 +79,11 @@ const FilmQuoteRequest = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
+    if (!selectedCategory) {
+      setCategoryError(true);
+      categoryLabelRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
     setIsSubmitting(true);
     const form = e.target;
     const fd = new FormData(form);
@@ -260,13 +267,16 @@ const FilmQuoteRequest = () => {
                 <h2 className="text-xl font-black text-slate-950 uppercase tracking-tight mb-6 border-b border-slate-200 pb-3">
                   2. Film Selection
                 </h2>
-                <label className={labelClass + ' mb-3'}>Film Category *</label>
+                <label ref={categoryLabelRef} className={labelClass + ' mb-3'}>Film Category *</label>
+                {categoryError && (
+                  <p role="alert" className="text-sm font-bold text-red-600 mb-3">Choose a film category to continue.</p>
+                )}
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mb-6">
                   {filmCategories.map((cat) => (
                     <button
                       key={cat.id}
                       type="button"
-                      onClick={() => setSelectedCategory(cat.id)}
+                      onClick={() => { setSelectedCategory(cat.id); setCategoryError(false); }}
                       className={`text-left border rounded-lg p-3 transition-all ${
                         selectedCategory === cat.id
                           ? 'border-green-500 bg-green-50 ring-2 ring-green-500'
@@ -309,6 +319,7 @@ const FilmQuoteRequest = () => {
                         <input
                           type="number"
                           min="1"
+                          step="any"
                           value={w.width}
                           onChange={(e) => updateWindow(w.id, 'width', e.target.value)}
                           className={inputClass}
@@ -319,6 +330,7 @@ const FilmQuoteRequest = () => {
                         <input
                           type="number"
                           min="1"
+                          step="any"
                           value={w.height}
                           onChange={(e) => updateWindow(w.id, 'height', e.target.value)}
                           className={inputClass}
@@ -434,7 +446,7 @@ const FilmQuoteRequest = () => {
               <div className="text-center">
                 <Button
                   type="submit"
-                  disabled={isSubmitting || !selectedCategory}
+                  disabled={isSubmitting}
                   className="bg-green-600 hover:bg-green-700 text-white px-12 h-16 text-xl font-black rounded-none transition-all shadow-xl disabled:opacity-50"
                 >
                   {isSubmitting ? (

@@ -11,25 +11,29 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'Invalid email' });
   }
 
-  // Name validation — reject gibberish / bot names
+  // Content checks never drop a lead — a failure only tags the email subject
+  let possibleSpam = false;
+
+  // Name validation — flag gibberish / bot names
   const nameStr = (req.body.name || '').trim();
-  if (nameStr.length > 80 || /[^a-zA-Z\s\-'.]/.test(nameStr)) {
-    return res.status(200).json({ success: true }); // silent accept
+  if (nameStr.length > 100 || /[^\p{L}\p{M}\s\-.'’‘]/u.test(nameStr)) {
+    possibleSpam = true;
   }
 
-  // Phone validation — reject if contains letters
+  // Phone validation — flag anything beyond phone characters and an extension marker
   const phoneStr = (req.body.phone || '').trim();
-  if (phoneStr && /[a-zA-Z]/.test(phoneStr)) {
-    return res.status(200).json({ success: true }); // silent accept
+  const phoneWithoutExt = phoneStr.replace(/(?:ext\.?|x)\s*(?=\d)/gi, '');
+  if (/[^\d\s+().\-]/.test(phoneWithoutExt)) {
+    possibleSpam = true;
   }
 
-  // Message entropy check — reject random character strings
+  // Message entropy check — flag random character strings
   const msgStr = (req.body.message || req.body.notes || '').trim();
   if (msgStr.length > 0) {
     const words = msgStr.split(/\s+/);
     const avgWordLength = msgStr.replace(/\s/g, '').length / words.length;
     if (avgWordLength > 12) {
-      return res.status(200).json({ success: true }); // silent accept
+      possibleSpam = true;
     }
   }
 
@@ -68,7 +72,7 @@ Source: ${d.source || 'website'}
         from: 'noreply@arizonahouseoffilm.com',
         to: 'arizonahouseoffilm@gmail.com',
         reply_to: d.email || 'arizonahouseoffilm@gmail.com',
-        subject: `🏠 New Inquiry — ${d.name || 'Unknown'} — ${d.propertyType || 'Website Contact'}`,
+        subject: `${possibleSpam ? '[Possible spam] ' : ''}🏠 New Inquiry — ${d.name || 'Unknown'} — ${d.propertyType || 'Website Contact'}`,
         text,
         html: `
 <!DOCTYPE html>

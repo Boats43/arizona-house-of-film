@@ -41,9 +41,9 @@ const EnergySaving = () => {
     { q: "Does energy-saving film work in winter too?", a: "Yes. Low-e films also retain interior heat in winter, making them beneficial year-round even in Arizona." },
     { q: "Does window film actually pay for itself in Arizona?", a: "Yes — and faster than anywhere else in the country. For a 10,000 sq ft commercial facility, energy savings alone typically cover installation cost within 18–36 months. When you factor in extended HVAC equipment life from reduced duty cycles, the total ROI is significantly higher. Arizona homeowners typically see payback in 2–4 years versus 8–12 years in northern climates." },
     { q: "How do SRP and APS rebates work for window film?", a: "SRP recognizes window film as a qualifying energy upgrade. APS customers: $1 per sq ft credit from Arizona House of Film. We are familiar with SRP Business Solutions program requirements. We identify qualifying films based on SHGC ratings, provide the required technical data sheets, and assist with the rebate application process. Ask about current rebate amounts during your free estimate — eligibility and amounts change seasonally." },
-    { q: "What is the most energy-efficient window film?", a: "Spectrally selective films deliver the highest energy efficiency for commercial applications (75-79% TSER with 50-70% visible light transmission). For residential, ceramic nano-particle films offer 80-84% TSER with excellent optical clarity. Both technologies are NFRC certified and qualify for SRP energy rebates. APS customers: $1 per sq ft credit from Arizona House of Film. We specify film based on glass type, orientation, and whether you prioritize heat rejection or natural light preservation." },
+    { q: "What is the most energy-efficient window film?", a: "Spectrally selective films deliver the highest energy efficiency for commercial applications (75-79% TSER with 50-70% visible light transmission). For residential, ceramic nano-particle films offer 80-84% TSER with excellent optical clarity. Both technologies are NFRC certified and qualify for SRP energy rebates. We specify film based on glass type, orientation, and whether you prioritize heat rejection or natural light preservation." },
     { q: "Does window film work better than window replacement?", a: "Window film costs 90% less than replacement windows and delivers comparable heat rejection performance. Replacing dual-pane windows in a Phoenix home runs $800-$1,200 per window installed. High-performance ceramic film runs $6-$14 per square foot — typically $800-$2,500 for an entire home. Film installs in hours with zero construction disruption. Replacement windows require weeks of scheduling and construction mess." },
-    { q: "What is NFRC certification for window film?", a: "NFRC (National Fenestration Rating Council) independently tests and certifies window film thermal performance including SHGC (Solar Heat Gain Coefficient), VLT (Visible Light Transmission), and U-factor. NFRC certification is required for SRP utility rebate eligibility. APS customers: $1 per sq ft credit from Arizona House of Film. All ceramic and spectrally selective films we install carry NFRC certification. We provide NFRC labels and data sheets with every installation for rebate documentation." },
+    { q: "What is NFRC certification for window film?", a: "NFRC (National Fenestration Rating Council) independently tests and certifies window film thermal performance including SHGC (Solar Heat Gain Coefficient), VLT (Visible Light Transmission), and U-factor. NFRC certification is required for SRP utility rebate eligibility. All ceramic and spectrally selective films we install carry NFRC certification. We provide NFRC labels and data sheets with every installation for rebate documentation." },
     { q: "Can I get both UV and heat rejection in one film?", a: "Yes. All ceramic and spectrally selective energy-saving films block 99.9% UV radiation while simultaneously rejecting 70-84% of solar heat. UV protection prevents furniture, flooring, and window treatment fading. Heat rejection lowers cooling costs. Both benefits are delivered in a single film application — no separate UV film required." },
   ];
 
@@ -226,7 +226,7 @@ const EnergySaving = () => {
               </table>
             </div>
             <p className="text-slate-500 text-sm text-center">
-              All film types shown block 99%+ UV and qualify for SRP rebates when NFRC-certified. APS customers: $1 per sq ft credit from Arizona House of Film. Arizona House of Film provides NFRC documentation for all installations.
+              All film types shown block 99%+ UV and qualify for SRP rebates when NFRC-certified. Arizona House of Film provides NFRC documentation for all installations.
             </p>
           </div>
         </section>
@@ -253,7 +253,7 @@ const EnergySaving = () => {
                   <strong>SRP (Salt River Project):</strong> $1 per sq ft for qualifying NFRC-certified residential film installations. Commercial installations also qualify.
                 </p>
                 <p className="text-white/90 text-sm mb-4">
-                  <strong>APS (Arizona Public Service):</strong> APS customers: $1 per sq ft credit from Arizona House of Film. We serve both SRP and APS territory across Phoenix metro.
+                  <strong>APS (Arizona Public Service):</strong> no utility rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. We serve both SRP and APS territory across Phoenix metro.
                 </p>
                 <p className="text-white/90 text-sm">
                   Arizona House of Film provides all NFRC documentation, manufacturer spec sheets, and installation verification required for SRP rebate applications. Homeowners and commercial property owners submit directly to SRP.

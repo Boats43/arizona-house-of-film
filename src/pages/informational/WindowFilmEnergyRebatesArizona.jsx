@@ -32,7 +32,7 @@ const faqSchema = {
       name: "Does APS offer a window film rebate?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "APS customers: $1 per sq ft credit from Arizona House of Film. This applies to both residential and commercial customers.",
+        text: "APS does not offer a window film rebate. Arizona House of Film gives APS customers a $1 per sq ft credit on the invoice. This applies to both residential and commercial customers.",
       },
     },
     {

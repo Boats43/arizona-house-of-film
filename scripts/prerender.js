@@ -68,6 +68,8 @@ const ROUTES = [
   '/safety/french-doors', '/safety/basement-windows',
   '/safety/storefronts', '/safety/office-buildings',
   '/safety/schools', '/safety/government-facilities',
+  '/energy-saving-window-films/lower-ac-bills', '/energy-saving-window-films/improve-indoor-comfort',
+  '/energy-saving-window-films/reduce-glare-and-fading', '/energy-saving-window-films/increase-hvac-efficiency',
   '/industries/office-buildings', '/industries/retail-stores',
   '/industries/restaurants', '/industries/medical-facilities',
   '/industries/educational-institutions', '/industries/government-buildings',

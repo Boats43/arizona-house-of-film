@@ -221,7 +221,7 @@ const allBlogData = [
   {
     slug: 'arizona-hb-2342-shade-structure-bill-2026',
     title: 'Arizona Shade Structure Bill 2026',
-    h1: 'Arizona\'s HB 2342 Shade Structure Bill — And the Heat Fix HOAs Can Never Block',
+    h1: 'Arizona\'s HB 2342 Shade Structure Bill — And the Heat Fix HOAs Rarely Restrict',
     excerpt: 'Arizona HB 2342 was signed into law June 4, 2026 — HOAs can no longer ban backyard shade structures. Here\'s what it means, and the heat fix that works indoors too. ROC #314088.',
     canonicalUrl: '/blog/arizona-hb-2342-shade-structure-bill-2026',
     date: '2026-06-04',
@@ -255,7 +255,7 @@ const allBlogData = [
     ],
     ctaCity: 'Phoenix',
     customContent: `
-<p>Arizona HB 2342 passed the legislature with bipartisan support and was signed into law June 4, 2026. The law prohibits HOAs from banning backyard shade structures — a first-of-its-kind measure in the United States. But while shade structures solve outdoor heat, there's a critical gap they don't address: heat transfer through your windows. Here's what the bill does, what it doesn't, and the indoor heat solution HOAs can't restrict.</p>
+<p>Arizona HB 2342 passed the legislature with bipartisan support and was signed into law June 4, 2026. The law prohibits HOAs from banning backyard shade structures — a first-of-its-kind measure in the United States. But while shade structures solve outdoor heat, there's a critical gap they don't address: heat transfer through your windows. Here's what the bill does, what it doesn't, and an indoor heat solution HOAs rarely restrict.</p>
 
 <h2>What HB 2342 Actually Does</h2>
 

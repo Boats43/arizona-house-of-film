@@ -165,7 +165,8 @@ const BlogPage = () => {
                       {new Date(entry.date).toLocaleDateString("en-US", {
                         year: "numeric",
                         month: "long",
-                        day: "numeric"
+                        day: "numeric",
+                        timeZone: "UTC"
                       })}
                     </p>
                     <h2 className="text-2xl font-bold text-gray-900 mb-3 flex-grow">

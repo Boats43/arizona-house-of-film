@@ -85,7 +85,7 @@ const BlogPost = () => {
               {pageH1}
             </h1>
             <p className="text-md text-gray-500 flex items-center">
-              <Calendar className="w-4 h-4 mr-2" /> Published on {new Date(date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
+              <Calendar className="w-4 h-4 mr-2" /> Published on {new Date(date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}
             </p>
             {dateModified && (
               <p className="text-md text-gray-500 mt-1">

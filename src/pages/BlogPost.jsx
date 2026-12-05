@@ -15,7 +15,7 @@ const BlogPost = () => {
   const canonicalUrl = post.canonicalUrl
     ? `https://arizonahouseoffilm.com${post.canonicalUrl}`
     : `https://arizonahouseoffilm.com/blog/${post.slug}`;
-  const { title, h1, date, content, blogSchema, faqPageSchema, excerpt } = post;
+  const { title, h1, date, dateModified, content, blogSchema, faqPageSchema, excerpt } = post;
 
   const pageTitle = title;
   const pageH1 = h1 || title;
@@ -87,6 +87,11 @@ const BlogPost = () => {
             <p className="text-md text-gray-500 flex items-center">
               <Calendar className="w-4 h-4 mr-2" /> Published on {new Date(date).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}
             </p>
+            {dateModified && (
+              <p className="text-md text-gray-500 mt-1">
+                Updated {new Date(dateModified).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' })}
+              </p>
+            )}
           </header>
 
           <div

@@ -154,7 +154,7 @@ export default function WindowTintingGilbert() {
               'Licensed ROC #314088 — bonded & insured',
               'Films we install: Solyx, LLumar, 3M, Huper Optik, Madico, Solar Gard',
               'Named clients: Coca-Cola, Starbucks, LA Fitness, AutoZone',
-              '4.7 Google rating across 30 reviews',
+              '4.7 Google rating across 27 reviews',
               'Commercial and residential — same licensed crew',
               'No subcontractors — direct install by our team',
               'Same-week scheduling available',

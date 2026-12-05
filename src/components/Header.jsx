@@ -303,12 +303,17 @@ const Header = () => {
 
             {/* Desktop CTA */}
             <div className="hidden lg:flex items-center space-x-4">
-              <div className="flex items-center text-sm mr-2 bg-gray-100 px-3 py-1 rounded-full border border-gray-200">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Arizona+House+of+Film+Phoenix"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center text-sm mr-2 bg-gray-100 px-3 py-1 rounded-full border border-gray-200"
+              >
                 <Star fill="#B45309" className="w-3.5 h-3.5 text-amber-700" />
                 <span className="ml-1.5 text-gray-900 font-bold">
                   4.7 Google Rating
                 </span>
-              </div>
+              </a>
               <Button
                 asChild
                 className="bg-blue-800 hover:bg-blue-900 font-bold shadow-md px-6"

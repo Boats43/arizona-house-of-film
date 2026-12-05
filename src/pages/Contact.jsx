@@ -24,13 +24,13 @@ const Contact = () => {
         {
           "@type": "OpeningHoursSpecification",
           dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          opens: "07:00",
-          closes: "18:00",
+          opens: "09:00",
+          closes: "17:00",
         },
         {
           "@type": "OpeningHoursSpecification",
           dayOfWeek: ["Saturday"],
-          opens: "08:00",
+          opens: "09:00",
           closes: "14:00",
         },
       ],
@@ -100,7 +100,7 @@ const Contact = () => {
                   <a href="tel:480-788-1591" className="text-xl font-black text-slate-900 hover:text-green-600 transition-colors">
                     480-788-1591
                   </a>
-                  <p className="text-sm text-slate-500 mt-0.5">Mon–Fri 7am–6pm · Sat 8am–2pm</p>
+                  <p className="text-sm text-slate-500 mt-0.5">Mon-Fri 9am-5pm · Sat 9am-2pm · Closed Sunday</p>
                 </div>
               </div>
 

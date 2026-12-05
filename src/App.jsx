@@ -180,7 +180,7 @@ const globalLocalBusinessSchema = {
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "4.7",
-    reviewCount: "30",
+    reviewCount: "27",
     bestRating: "5",
   },
   sameAs: [
@@ -196,8 +196,8 @@ const globalLocalBusinessSchema = {
     "Surprise, AZ", "Avondale, AZ", "Tolleson, AZ",
   ],
   openingHours: [
-    "Mo-Fr 07:00-17:00",
-    "Sa 08:00-14:00",
+    "Mo-Fr 09:00-17:00",
+    "Sa 09:00-14:00",
   ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",

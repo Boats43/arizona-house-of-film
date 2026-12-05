@@ -41,6 +41,7 @@
     "postbuild": "node scripts/prerender.js && node scripts/generate-sitemaps.js",
     "preview": "vite preview --host :: --port 3000",
     "lint": "eslint . --quiet",
+    "indexnow": "node scripts/indexnow.js",
     "validate": "echo '✅ Build, schema, and sitemap validation complete.'",
     "compress": "npx terser 'dist/assets/*.js' --compress --mangle --output 'dist/assets/'",
     "analyze": "vite build --mode analyze"
